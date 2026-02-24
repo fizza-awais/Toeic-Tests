@@ -1,0 +1,655 @@
+{
+  "exam_id": "TOEIC-LR-001",
+  "sections": [
+    {
+      "section": "LISTENING",
+      "parts": [
+        {
+          "part_number": 3,
+          "part_name": "Conversations",
+          "question_count": 39,
+          "items": [
+            {
+              "conversation_number": 1,
+              "speaker_count": 2,
+              "has_graphic": false,
+              "conversation_script": [
+                {
+                  "speaker": "F",
+                  "text": "Hi John, have you prepared the sales report for tomorrow's meeting?"
+                },
+                {
+                  "speaker": "M",
+                  "text": "I'm working on it. I should have it ready by the end of the day."
+                },
+                {
+                  "speaker": "F",
+                  "text": "Great! Please make sure to include the latest figures from the marketing department."
+                },
+                {
+                  "speaker": "M",
+                  "text": "Will do. I'll double-check with them this afternoon."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 32,
+                  "question_text": "What are the speakers mainly discussing?",
+                  "question_type": "main_idea",
+                  "choices": {
+                    "A": "A marketing strategy",
+                    "B": "A product launch",
+                    "C": "A sales report",
+                    "D": "A departmental meeting"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 33,
+                  "question_text": "When does the woman expect the report to be ready?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "By tomorrow morning",
+                    "B": "By the end of the day",
+                    "C": "This afternoon",
+                    "D": "Next week"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 34,
+                  "question_text": "What is the man planning to do this afternoon?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Send the report",
+                    "B": "Verify figures with marketing",
+                    "C": "Attend a meeting",
+                    "D": "Finish his work early"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "sales",
+                "reporting",
+                "meetings"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "American",
+                    "role": "manager"
+                  },
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "British",
+                    "role": "employee"
+                  }
+                ],
+                "pace": "natural"
+              }
+            },
+            {
+              "conversation_number": 2,
+              "speaker_count": 3,
+              "has_graphic": true,
+              "graphic_type": "schedule",
+              "graphic_description": "[TABLE: Conference Room Schedule showing Room A (9am-11am: Marketing), Room B (10am-12pm: Sales), Room C (All day: Maintenance)]",
+              "conversation_script": [
+                {
+                  "speaker": "M",
+                  "text": "Hi team, we're supposed to have our meeting tomorrow morning. Have we booked a room yet?"
+                },
+                {
+                  "speaker": "F",
+                  "text": "I looked at the schedule earlier. Room B is available from 10 to 12."
+                },
+                {
+                  "speaker": "M2",
+                  "text": "Great, let's book it then. Could you send a confirmation to everyone?"
+                },
+                {
+                  "speaker": "F",
+                  "text": "Sure, I'll do that right away."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 35,
+                  "question_text": "What are the speakers trying to arrange?",
+                  "question_type": "main_idea",
+                  "choices": {
+                    "A": "A project deadline",
+                    "B": "A team meeting",
+                    "C": "A lunch reservation",
+                    "D": "A training session"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 36,
+                  "question_text": "Look at the graphic. Which room will the speakers use?",
+                  "question_type": "graphic_reference",
+                  "choices": {
+                    "A": "Room A",
+                    "B": "Room B",
+                    "C": "Room C",
+                    "D": "Room D"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 37,
+                  "question_text": "What will the woman do next?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Book the conference room",
+                    "B": "Send a meeting confirmation",
+                    "C": "Call another department",
+                    "D": "Cancel the meeting"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "meetings",
+                "scheduling",
+                "office"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "Canadian",
+                    "role": "team_lead"
+                  },
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "Australian",
+                    "role": "assistant"
+                  },
+                  {
+                    "id": "M2",
+                    "gender": "male",
+                    "accent": "American",
+                    "role": "project_manager"
+                  }
+                ],
+                "pace": "natural"
+              }
+            },
+            {
+              "conversation_number": 3,
+              "speaker_count": 2,
+              "has_graphic": false,
+              "conversation_script": [
+                {
+                  "speaker": "M",
+                  "text": "Could you help me with the printer? It keeps jamming every time I try to print a document."
+                },
+                {
+                  "speaker": "F",
+                  "text": "Sure, have you tried checking the paper tray? Sometimes it jams when the paper isn't aligned properly."
+                },
+                {
+                  "speaker": "M",
+                  "text": "Let me check... Ah, I see. The paper was misaligned. Thanks for the tip!"
+                },
+                {
+                  "speaker": "F",
+                  "text": "No problem. If it keeps happening, we might need to call IT to have a look."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 38,
+                  "question_text": "What problem is the man experiencing?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "The computer won't start",
+                    "B": "The printer is jamming",
+                    "C": "The phone lines are down",
+                    "D": "The internet is slow"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 39,
+                  "question_text": "What does the woman suggest checking?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "The ink cartridges",
+                    "B": "The paper tray",
+                    "C": "The power cable",
+                    "D": "The software driver"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 40,
+                  "question_text": "What might the woman do if the problem continues?",
+                  "question_type": "inference",
+                  "choices": {
+                    "A": "Call technical support",
+                    "B": "Buy a new printer",
+                    "C": "Reboot the computer",
+                    "D": "Change the paper type"
+                  },
+                  "correct_answer": "A",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "IT_support",
+                "office_equipment",
+                "troubleshooting"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "British",
+                    "role": "employee"
+                  },
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "American",
+                    "role": "IT_support"
+                  }
+                ],
+                "pace": "natural"
+              }
+            },
+            {
+              "conversation_number": 4,
+              "speaker_count": 3,
+              "has_graphic": true,
+              "graphic_type": "map",
+              "graphic_description": "[MAP: Floor plan of an office showing locations of meeting rooms, restrooms, and cafeteria]",
+              "conversation_script": [
+                {
+                  "speaker": "M",
+                  "text": "Do you know where the meeting room is located? I heard it's been moved recently."
+                },
+                {
+                  "speaker": "F",
+                  "text": "Yes, it's now on the second floor, right across from the cafeteria."
+                },
+                {
+                  "speaker": "M2",
+                  "text": "That's convenient. I think I'll grab a coffee before heading in."
+                },
+                {
+                  "speaker": "F",
+                  "text": "Good idea. The restrooms are also nearby if you need them."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 41,
+                  "question_text": "What are the speakers discussing?",
+                  "question_type": "main_idea",
+                  "choices": {
+                    "A": "A new cafeteria menu",
+                    "B": "The location of a meeting room",
+                    "C": "An office renovation",
+                    "D": "A company event"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 42,
+                  "question_text": "Look at the map. Where is the meeting room located?",
+                  "question_type": "graphic_reference",
+                  "choices": {
+                    "A": "Next to the restrooms",
+                    "B": "Across from the cafeteria",
+                    "C": "Beside the main entrance",
+                    "D": "On the first floor"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 43,
+                  "question_text": "What does the man plan to do before the meeting?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Check his emails",
+                    "B": "Grab a coffee",
+                    "C": "Visit the restroom",
+                    "D": "Meet with a client"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "office",
+                "navigation",
+                "floor_plan"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "Canadian",
+                    "role": "employee"
+                  },
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "British",
+                    "role": "assistant"
+                  },
+                  {
+                    "id": "M2",
+                    "gender": "male",
+                    "accent": "American",
+                    "role": "manager"
+                  }
+                ],
+                "pace": "natural"
+              }
+            },
+            {
+              "conversation_number": 5,
+              "speaker_count": 2,
+              "has_graphic": false,
+              "conversation_script": [
+                {
+                  "speaker": "F",
+                  "text": "I heard you just returned from the conference in Berlin. How did it go?"
+                },
+                {
+                  "speaker": "M",
+                  "text": "It was fantastic. I met a lot of potential clients and attended some great workshops."
+                },
+                {
+                  "speaker": "F",
+                  "text": "That's great to hear. Do you think any of those leads will turn into business opportunities?"
+                },
+                {
+                  "speaker": "M",
+                  "text": "Definitely. I've already scheduled a few follow-up calls for next week."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 44,
+                  "question_text": "Where did the man recently travel to?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Paris",
+                    "B": "London",
+                    "C": "Berlin",
+                    "D": "Rome"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 45,
+                  "question_text": "What did the man do at the conference?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Gave a presentation",
+                    "B": "Met potential clients",
+                    "C": "Launched a new product",
+                    "D": "Visited a trade show"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 46,
+                  "question_text": "What is the man's plan for next week?",
+                  "question_type": "inference",
+                  "choices": {
+                    "A": "Finalize a report",
+                    "B": "Prepare for another conference",
+                    "C": "Call potential clients",
+                    "D": "Take a vacation"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "business_travel",
+                "networking",
+                "conferences"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "Australian",
+                    "role": "colleague"
+                  },
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "American",
+                    "role": "sales_representative"
+                  }
+                ],
+                "pace": "natural"
+              }
+            }
+          ]
+        },
+        {
+          "part_number": 4,
+          "part_name": "Talks",
+          "question_count": 30,
+          "items": [
+            {
+              "talk_number": 1,
+              "talk_type": "announcement",
+              "has_graphic": false,
+              "talk_script": "Good morning, everyone. I'd like to remind you that the company's annual health and wellness fair will take place next Friday, starting at 10 A.M. in the main conference hall. We have invited several health experts to provide free consultations and tips on maintaining a healthy lifestyle. There will also be a variety of fitness classes and health screenings available throughout the day. All employees are encouraged to attend and take advantage of these resources. Thank you, and we look forward to seeing you there.",
+              "questions": [
+                {
+                  "question_number": 71,
+                  "question_text": "What event is being announced?",
+                  "question_type": "main_purpose",
+                  "choices": {
+                    "A": "A company picnic",
+                    "B": "A health and wellness fair",
+                    "C": "A training workshop",
+                    "D": "A fundraising gala"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 72,
+                  "question_text": "What will be offered at the event?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Free lunch",
+                    "B": "Fitness classes",
+                    "C": "Product samples",
+                    "D": "Concert tickets"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 73,
+                  "question_text": "Where will the event be held?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "In the employee cafeteria",
+                    "B": "In the main conference hall",
+                    "C": "In the outdoor plaza",
+                    "D": "In the office gym"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "health",
+                "events",
+                "corporate_communication"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "male",
+                  "accent": "British",
+                  "role": "HR_manager"
+                },
+                "pace": "clear_moderate",
+                "total_duration_seconds": 60
+              }
+            },
+            {
+              "talk_number": 2,
+              "talk_type": "voicemail",
+              "has_graphic": true,
+              "graphic_type": "form",
+              "graphic_description": "[FORM: Order Confirmation Form showing Customer Name, Order Number, Shipping Date, and Total Amount]",
+              "talk_script": "Hello, this message is for Jessica at the shipping department. This is Alan from Tech Supplies. I'm calling to confirm the order placed yesterday. The order number is 5674, and it is set to ship on the 15th of this month. Please ensure all items are packed and ready by then. If you need any assistance with the order details, feel free to reach out. Thank you.",
+              "questions": [
+                {
+                  "question_number": 74,
+                  "question_text": "What is the purpose of the message?",
+                  "question_type": "main_purpose",
+                  "choices": {
+                    "A": "To request a new order",
+                    "B": "To confirm an order",
+                    "C": "To cancel a shipment",
+                    "D": "To update pricing"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 75,
+                  "question_text": "Look at the form. When is the order set to ship?",
+                  "question_type": "graphic_reference",
+                  "choices": {
+                    "A": "On the 10th",
+                    "B": "On the 15th",
+                    "C": "On the 20th",
+                    "D": "On the 25th"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 76,
+                  "question_text": "Who is the intended recipient of the message?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "The sales manager",
+                    "B": "The shipping department",
+                    "C": "The accounting team",
+                    "D": "The customer service officer"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "orders",
+                "shipping",
+                "communication"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "male",
+                  "accent": "Canadian",
+                  "role": "supplier"
+                },
+                "pace": "clear_moderate",
+                "total_duration_seconds": 45
+              }
+            },
+            {
+              "talk_number": 3,
+              "talk_type": "news_report",
+              "has_graphic": false,
+              "talk_script": "In local news, the downtown area is set to undergo major renovations starting next month. The city council has approved a budget of two million dollars for the project, which will include the installation of new streetlights, expanded pedestrian walkways, and improved public transportation facilities. The renovations are expected to be completed by the end of the year, aiming to enhance the overall accessibility and safety of the city center. Residents are advised to plan for possible disruptions during the construction period.",
+              "questions": [
+                {
+                  "question_number": 77,
+                  "question_text": "What is the main topic of the news report?",
+                  "question_type": "main_purpose",
+                  "choices": {
+                    "A": "A local election",
+                    "B": "A city renovation project",
+                    "C": "A festival announcement",
+                    "D": "A new traffic regulation"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 78,
+                  "question_text": "What improvements are planned for the downtown area?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "New business developments",
+                    "B": "Additional parking spaces",
+                    "C": "Improved transportation facilities",
+                    "D": "Increased police patrols"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 79,
+                  "question_text": "By when are the renovations expected to be completed?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "By the end of next month",
+                    "B": "By the start of summer",
+                    "C": "By the end of the year",
+                    "D": "By next spring"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "city_planning",
+                "public_infrastructure",
+                "news"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "female",
+                  "accent": "Australian",
+                  "role": "news_reporter"
+                },
+                "pace": "clear_moderate",
+                "total_duration_seconds": 55
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

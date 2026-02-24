@@ -1,0 +1,1049 @@
+{
+  "exam_id": "TOEIC-LR-003",
+  "exam_type": "TOEIC_LISTENING",
+  "generated_at": "2026-02-24T00:00:00Z",
+  "sections": [
+    {
+      "section": "LISTENING",
+      "time_minutes": 45,
+      "total_questions": 31,
+      "parts": [
+        {
+          "part_number": 1,
+          "part_name": "Photographs",
+          "question_count": 6,
+          "items": [
+            {
+              "question_number": 1,
+              "image_description": "A man is sitting at a desk, typing on a laptop. There are papers scattered on the desk, and a coffee cup is placed to the right of the laptop.",
+              "audio_script": {
+                "A": "A man is sitting at a table reading a newspaper.",
+                "B": "A man is typing on a laptop at a desk.",
+                "C": "A man is holding a phone to his ear.",
+                "D": "A man is standing by a printer."
+              },
+              "correct_answer": "B",
+              "distractor_strategies": {
+                "A": "wrong_action",
+                "C": "wrong_object",
+                "D": "wrong_location"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "office",
+                "technology",
+                "workplace"
+              ],
+              "audio_direction": {
+                "speaker": "male",
+                "accent": "American",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              }
+            },
+            {
+              "question_number": 2,
+              "image_description": "Two women are standing in a kitchen, one is stirring a pot on the stove while the other is chopping vegetables on a cutting board.",
+              "audio_script": {
+                "A": "A woman is pouring water into a glass.",
+                "B": "A woman is stirring a pot on the stove.",
+                "C": "A woman is washing dishes.",
+                "D": "A woman is sweeping the floor."
+              },
+              "correct_answer": "B",
+              "distractor_strategies": {
+                "A": "wrong_action",
+                "C": "completely_wrong_action",
+                "D": "completely_wrong_location"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "cooking",
+                "kitchen",
+                "domestic"
+              ],
+              "audio_direction": {
+                "speaker": "female",
+                "accent": "British",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              }
+            },
+            {
+              "question_number": 3,
+              "image_description": "A construction site where a man in a hard hat is using a jackhammer on the pavement while another man is holding a stop sign to control traffic.",
+              "audio_script": {
+                "A": "A man is using a jackhammer on the pavement.",
+                "B": "A man is painting lines on the road.",
+                "C": "A man is driving a bulldozer.",
+                "D": "A man is fixing a traffic light."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_action",
+                "C": "wrong_vehicle",
+                "D": "completely_different_action"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "construction",
+                "traffic",
+                "safety"
+              ],
+              "audio_direction": {
+                "speaker": "male",
+                "accent": "Australian",
+                "pace": "slow",
+                "pause_between_options": "5_seconds"
+              }
+            },
+            {
+              "question_number": 4,
+              "image_description": "An outdoor cafe scene where a waiter is serving coffee to a group of three people sitting at a table.",
+              "audio_script": {
+                "A": "A waiter is writing an order.",
+                "B": "A waiter is serving coffee.",
+                "C": "A waiter is clearing dishes.",
+                "D": "A waiter is bringing menus."
+              },
+              "correct_answer": "B",
+              "distractor_strategies": {
+                "A": "wrong_action",
+                "C": "wrong_object",
+                "D": "plausible_but_unseen"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "cafe",
+                "service",
+                "hospitality"
+              ],
+              "audio_direction": {
+                "speaker": "female",
+                "accent": "Canadian",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              }
+            },
+            {
+              "question_number": 5,
+              "image_description": "A person is sitting on a park bench reading a book while a dog is lying on the grass nearby.",
+              "audio_script": {
+                "A": "A person is feeding pigeons at the park.",
+                "B": "A person is sleeping on a park bench.",
+                "C": "A person is reading a book on a bench.",
+                "D": "A person is jogging past a bench."
+              },
+              "correct_answer": "C",
+              "distractor_strategies": {
+                "A": "wrong_action",
+                "B": "plausible_but_unseen",
+                "D": "completely_different_action"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "park",
+                "leisure",
+                "outdoor"
+              ],
+              "audio_direction": {
+                "speaker": "male",
+                "accent": "British",
+                "pace": "slow",
+                "pause_between_options": "5_seconds"
+              }
+            },
+            {
+              "question_number": 6,
+              "image_description": "A conference room where several people are sitting around a table, and a woman is standing at the front giving a presentation with a projector screen behind her.",
+              "audio_script": {
+                "A": "A woman is handing out documents.",
+                "B": "A woman is speaking at a podium.",
+                "C": "A woman is giving a presentation.",
+                "D": "A woman is setting up a projector."
+              },
+              "correct_answer": "C",
+              "distractor_strategies": {
+                "A": "wrong_action",
+                "B": "wrong_location",
+                "D": "plausible_but_unseen"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "office",
+                "presentation",
+                "business"
+              ],
+              "audio_direction": {
+                "speaker": "female",
+                "accent": "American",
+                "pace": "fast",
+                "pause_between_options": "5_seconds"
+              }
+            }
+          ],
+          "feedback_bundle": {
+            "explanations_count": 6,
+            "includes_distractor_analysis": true,
+            "includes_skill_tags": true,
+            "includes_tips": true,
+            "ai_coach_ready": true
+          }
+        },
+        {
+          "part_number": 2,
+          "part_name": "Question-Response",
+          "question_count": 25,
+          "items": [
+            {
+              "question_number": 7,
+              "audio_script": {
+                "question": "Where is the nearest train station?",
+                "A": "It's just down the street.",
+                "B": "Yes, I can train you.",
+                "C": "The next session starts at ten."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "similar_sound_train",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "directions",
+                "transportation"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 8,
+              "audio_script": {
+                "question": "Did you receive my email with the documents?",
+                "A": "No, I haven't checked my inbox yet.",
+                "B": "I emailed the documents yesterday.",
+                "C": "Yes, the meeting is at three."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "unrelated_answer"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "communication",
+                "documents"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 9,
+              "audio_script": {
+                "question": "Why don't we take a break now?",
+                "A": "That sounds like a good idea.",
+                "B": "There is a break in the wall.",
+                "C": "The brakes are working fine."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "similar_sound_break",
+                "C": "wrong_topic"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "meeting",
+                "suggestion"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 10,
+              "audio_script": {
+                "question": "How did the presentation go?",
+                "A": "It went very well, thank you.",
+                "B": "I presented the report yesterday.",
+                "C": "The projector is over there."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "presentation",
+                "performance"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_British_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 11,
+              "audio_script": {
+                "question": "Can you join us for lunch tomorrow?",
+                "A": "Yes, I'd love to.",
+                "B": "Lunch is my favorite meal.",
+                "C": "I joined the company last year."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "invitation",
+                "schedule"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_Australian_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 12,
+              "audio_script": {
+                "question": "Who's responsible for the new marketing campaign?",
+                "A": "I think it's Sarah.",
+                "B": "The campaign is next week.",
+                "C": "Marketing is very important."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_topic",
+                "C": "vague_response"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "responsibility",
+                "marketing"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 13,
+              "audio_script": {
+                "question": "When is the deadline for the project?",
+                "A": "It's due next Friday.",
+                "B": "The project is very complex.",
+                "C": "You should use a line graph."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "timeline",
+                "project"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 14,
+              "audio_script": {
+                "question": "Would you like some help with those boxes?",
+                "A": "Yes, that would be great.",
+                "B": "The boxes are in the corner.",
+                "C": "I helped him yesterday."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_topic",
+                "C": "topic_shift"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "offer",
+                "assistance"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_British_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 15,
+              "audio_script": {
+                "question": "Why was the meeting postponed?",
+                "A": "The manager is on a business trip.",
+                "B": "The post office is closed today.",
+                "C": "I'll post the letter tomorrow."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "similar_sound_post",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "meeting",
+                "schedule_change"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_Australian_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 16,
+              "audio_script": {
+                "question": "Where should I submit the report?",
+                "A": "You can drop it off at my office.",
+                "B": "The report is very detailed.",
+                "C": "I submitted mine online."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "submission",
+                "report"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 17,
+              "audio_script": {
+                "question": "How often do you have team meetings?",
+                "A": "We meet every Monday morning.",
+                "B": "Yes, we're a great team.",
+                "C": "The meetings are in room 3."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "vague_response",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "meetings",
+                "frequency"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 18,
+              "audio_script": {
+                "question": "Is the cafeteria open today?",
+                "A": "No, it's closed for maintenance.",
+                "B": "I opened the window this morning.",
+                "C": "The café serves lunch at noon."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "similar_sound_opened",
+                "C": "wrong_topic"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "facilities",
+                "availability"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_British_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 19,
+              "audio_script": {
+                "question": "What time is your appointment with Dr. Lee?",
+                "A": "It's at three this afternoon.",
+                "B": "I had lunch with her yesterday.",
+                "C": "The doctor will see you now."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_topic",
+                "C": "unrelated_answer"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "appointment",
+                "schedule"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 20,
+              "audio_script": {
+                "question": "Why did you call the IT department?",
+                "A": "The server was down.",
+                "B": "I called them yesterday.",
+                "C": "The meeting was in room 4."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "vague_time_reference",
+                "C": "wrong_topic"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "issue"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 21,
+              "audio_script": {
+                "question": "Have you finished the report yet?",
+                "A": "I'm almost done.",
+                "B": "I reported it yesterday.",
+                "C": "Yes, I have a finished report."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "similar_sound_report",
+                "C": "awkward_phrasing"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "report",
+                "completion"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 22,
+              "audio_script": {
+                "question": "Where can I find the financial records?",
+                "A": "They're in the filing cabinet in the office.",
+                "B": "I found it very interesting.",
+                "C": "The records were updated last month."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_topic",
+                "C": "topic_shift"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "finance",
+                "location"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_British_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 23,
+              "audio_script": {
+                "question": "Did you hear about the new policy?",
+                "A": "Yes, it was announced yesterday.",
+                "B": "The new policy sounds interesting.",
+                "C": "I hear the train approaching."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "similar_sound_hear"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "policy",
+                "news"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_Australian_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 24,
+              "audio_script": {
+                "question": "Who is going to lead the meeting?",
+                "A": "I believe John will.",
+                "B": "The meeting is in the conference room.",
+                "C": "We'll meet at noon."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "leadership",
+                "meeting"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 25,
+              "audio_script": {
+                "question": "What should we do about the broken copier?",
+                "A": "We should call the repair service.",
+                "B": "The copies are on my desk.",
+                "C": "The copier was purchased last year."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "equipment",
+                "problem_solving"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 26,
+              "audio_script": {
+                "question": "Is there a room available for a meeting at two?",
+                "A": "Yes, room 302 is open.",
+                "B": "The meeting will be about two hours.",
+                "C": "I met him yesterday afternoon."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "unrelated_answer"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "room_availability",
+                "schedule"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_British_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 27,
+              "audio_script": {
+                "question": "Where did you leave the keys?",
+                "A": "They're on my desk.",
+                "B": "The leaves are turning red.",
+                "C": "I left the office at six."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "similar_sound_leaves",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "location",
+                "objects"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 28,
+              "audio_script": {
+                "question": "Can you explain this chart to me?",
+                "A": "Sure, it's a sales performance chart.",
+                "B": "The chart starts at the bottom.",
+                "C": "No, I can't chart a course."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "vague_response",
+                "C": "similar_sound_chart"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "explanation",
+                "charts"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 29,
+              "audio_script": {
+                "question": "When did the shipment arrive?",
+                "A": "It arrived yesterday afternoon.",
+                "B": "I shifted the schedule.",
+                "C": "The trip was very long."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "similar_sound_shipment",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "logistics",
+                "timing"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_Australian_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 30,
+              "audio_script": {
+                "question": "Who is responsible for organizing the event?",
+                "A": "That would be Maria.",
+                "B": "The event is in the main hall.",
+                "C": "We'll organize it next month."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "organization",
+                "responsibility"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_British_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "question_number": 31,
+              "audio_script": {
+                "question": "How can I improve my presentation skills?",
+                "A": "You could take a public speaking course.",
+                "B": "The presentation is on my desk.",
+                "C": "I'll present it later today."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "skills",
+                "improvement"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_Canadian_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            }
+          ],
+          "feedback_bundle": {
+            "explanations_count": 25,
+            "includes_distractor_analysis": true,
+            "includes_skill_tags": true,
+            "includes_tips": true,
+            "ai_coach_ready": true
+          }
+        }
+      ]
+    }
+  ],
+  "audio_manifest": {
+    "total_tracks": 31,
+    "full_exam_track": "TOEIC-LR-003_LISTENING_FULL.mp3",
+    "individual_tracks": [
+      "TOEIC-LR-003_P1_Q01.mp3",
+      "TOEIC-LR-003_P1_Q02.mp3",
+      "TOEIC-LR-003_P1_Q03.mp3",
+      "TOEIC-LR-003_P1_Q04.mp3",
+      "TOEIC-LR-003_P1_Q05.mp3",
+      "TOEIC-LR-003_P1_Q06.mp3",
+      "TOEIC-LR-003_P2_Q07.mp3",
+      "TOEIC-LR-003_P2_Q08.mp3",
+      "TOEIC-LR-003_P2_Q09.mp3",
+      "TOEIC-LR-003_P2_Q10.mp3",
+      "TOEIC-LR-003_P2_Q11.mp3",
+      "TOEIC-LR-003_P2_Q12.mp3",
+      "TOEIC-LR-003_P2_Q13.mp3",
+      "TOEIC-LR-003_P2_Q14.mp3",
+      "TOEIC-LR-003_P2_Q15.mp3",
+      "TOEIC-LR-003_P2_Q16.mp3",
+      "TOEIC-LR-003_P2_Q17.mp3",
+      "TOEIC-LR-003_P2_Q18.mp3",
+      "TOEIC-LR-003_P2_Q19.mp3",
+      "TOEIC-LR-003_P2_Q20.mp3",
+      "TOEIC-LR-003_P2_Q21.mp3",
+      "TOEIC-LR-003_P2_Q22.mp3",
+      "TOEIC-LR-003_P2_Q23.mp3",
+      "TOEIC-LR-003_P2_Q24.mp3",
+      "TOEIC-LR-003_P2_Q25.mp3",
+      "TOEIC-LR-003_P2_Q26.mp3",
+      "TOEIC-LR-003_P2_Q27.mp3",
+      "TOEIC-LR-003_P2_Q28.mp3",
+      "TOEIC-LR-003_P2_Q29.mp3",
+      "TOEIC-LR-003_P2_Q30.mp3",
+      "TOEIC-LR-003_P2_Q31.mp3"
+    ],
+    "accent_distribution": {
+      "american": 10,
+      "british": 7,
+      "canadian": 7,
+      "australian": 7
+    },
+    "total_duration_estimate_seconds": 2050
+  },
+  "metadata": {
+    "difficulty_distribution": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "topic_tags": [
+      "office",
+      "communication",
+      "presentation",
+      "meeting",
+      "schedule",
+      "finance",
+      "responsibility",
+      "technology",
+      "equipment",
+      "skills"
+    ],
+    "generation_seed": "unique-seed-for-reproducibility"
+  }
+}

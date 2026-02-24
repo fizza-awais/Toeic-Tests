@@ -1,0 +1,1229 @@
+{
+  "exam_id": "TOEIC-LR-002",
+  "exam_type": "TOEIC_LISTENING_READING",
+  "generated_at": "2023-10-05T00:00:00Z",
+  "sections": [
+    {
+      "section": "READING",
+      "time_minutes": 75,
+      "total_questions": 46,
+      "parts": [
+        {
+          "part_number": 5,
+          "part_name": "Incomplete Sentences",
+          "question_count": 30,
+          "items": [
+            {
+              "question_number": 101,
+              "category": "vocabulary",
+              "sentence": "The team was able to ------- the project ahead of schedule.",
+              "blank_position": "verb_after_to",
+              "choices": {
+                "A": "complete",
+                "B": "completion",
+                "C": "completing",
+                "D": "completes"
+              },
+              "correct_answer": "A",
+              "explanation": "After 'to', the base form of the verb 'complete' is required.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "project_management",
+                "scheduling"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "The correct verb form after 'to' is the base form, so 'complete' fits appropriately.",
+                  "grammar_point": "infinitive"
+                },
+                "distractor_analysis": {
+                  "B": "Completion is a noun, not a verb.",
+                  "C": "Completing is the gerund form, which doesn't fit here.",
+                  "D": "Completes is the present tense form that doesn't fit after 'to'."
+                }
+              }
+            },
+            {
+              "question_number": 102,
+              "category": "word_form",
+              "sentence": "The ------- of the new policy will be discussed in tomorrow's meeting.",
+              "blank_position": "noun_after_determiner",
+              "choices": {
+                "A": "implement",
+                "B": "implemented",
+                "C": "implementing",
+                "D": "implementation"
+              },
+              "correct_answer": "D",
+              "explanation": "The noun 'implementation' is needed to complete the sentence after 'the'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate_policy",
+                "meetings"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "The noun 'implementation' fits after 'the' for discussing a topic.",
+                  "grammar_point": "noun usage"
+                },
+                "distractor_analysis": {
+                  "A": "Implement is a verb, not a noun.",
+                  "B": "Implemented is a verb form, not a noun.",
+                  "C": "Implementing is a gerund, not suitable after 'the'."
+                }
+              }
+            },
+            {
+              "question_number": 103,
+              "category": "prepositions",
+              "sentence": "Employees are encouraged to register ------- the new training program by Friday.",
+              "blank_position": "after_verb",
+              "choices": {
+                "A": "to",
+                "B": "for",
+                "C": "at",
+                "D": "in"
+              },
+              "correct_answer": "B",
+              "explanation": "The correct preposition is 'for' when signing up for an event or program.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "training",
+                "employee_development"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Register for' is the correct phrase when joining a program.",
+                  "grammar_point": "prepositional phrases"
+                },
+                "distractor_analysis": {
+                  "A": "'Register to' is incorrect; 'to' is used with infinitives.",
+                  "C": "'Register at' is unconventional in this context.",
+                  "D": "'Register in' is not used with this context."
+                }
+              }
+            },
+            {
+              "question_number": 104,
+              "category": "verb_tense",
+              "sentence": "By the time the manager returned, the report ------- already been submitted.",
+              "blank_position": "after_auxiliary",
+              "choices": {
+                "A": "have",
+                "B": "had",
+                "C": "has",
+                "D": "was"
+              },
+              "correct_answer": "B",
+              "explanation": "The past perfect 'had been' is needed to indicate an action completed before another past event.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "reporting",
+                "office_tasks"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Had been' properly indicates the sequence of past actions.",
+                  "grammar_point": "past perfect tense"
+                },
+                "distractor_analysis": {
+                  "A": "'Have been' is present perfect, not suitable here.",
+                  "C": "'Has been' is incorrect tense.",
+                  "D": "'Was been' is grammatically incorrect."
+                }
+              }
+            },
+            {
+              "question_number": 105,
+              "category": "conjunctions",
+              "sentence": "The project will be delayed ------- the supply chain issues are resolved.",
+              "blank_position": "connector",
+              "choices": {
+                "A": "once",
+                "B": "until",
+                "C": "when",
+                "D": "as"
+              },
+              "correct_answer": "B",
+              "explanation": "'Until' is the correct conjunction to indicate the project will continue after the issues are resolved.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "supply_chain",
+                "project_management"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Until' signifies the condition that must be met for change.",
+                  "grammar_point": "subordinating conjunctions"
+                },
+                "distractor_analysis": {
+                  "A": "'Once' implies immediacy not present here.",
+                  "C": "'When' does not fit the ongoing condition.",
+                  "D": "'As' suggests simultaneity, which is incorrect."
+                }
+              }
+            },
+            {
+              "question_number": 106,
+              "category": "pronouns",
+              "sentence": "Each team member must submit ------- own report by the end of the week.",
+              "blank_position": "possessive_pronoun",
+              "choices": {
+                "A": "his",
+                "B": "their",
+                "C": "its",
+                "D": "our"
+              },
+              "correct_answer": "B",
+              "explanation": "'Their' is correct as it is gender-neutral and matches 'each team member'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "reporting",
+                "team_work"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Their' is used as a singular gender-neutral pronoun.",
+                  "grammar_point": "singular they"
+                },
+                "distractor_analysis": {
+                  "A": "'His' excludes female team members.",
+                  "C": "'Its' refers to non-humans.",
+                  "D": "'Our' is plural and incorrect."
+                }
+              }
+            },
+            {
+              "question_number": 107,
+              "category": "comparatives",
+              "sentence": "The new software is ------- than the previous version.",
+              "blank_position": "after_comparative",
+              "choices": {
+                "A": "efficient",
+                "B": "more efficient",
+                "C": "most efficient",
+                "D": "efficiency"
+              },
+              "correct_answer": "B",
+              "explanation": "'More efficient' is the correct comparative form.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "technology",
+                "software"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'More efficient' properly forms the comparative for comparing two items.",
+                  "grammar_point": "comparatives"
+                },
+                "distractor_analysis": {
+                  "A": "'Efficient' is not comparative.",
+                  "C": "'Most efficient' is superlative.",
+                  "D": "'Efficiency' is a noun."
+                }
+              }
+            },
+            {
+              "question_number": 108,
+              "category": "vocabulary",
+              "sentence": "The client's feedback was extremely ------- and helped us improve our product.",
+              "blank_position": "adjective",
+              "choices": {
+                "A": "constructive",
+                "B": "construct",
+                "C": "constructed",
+                "D": "construction"
+              },
+              "correct_answer": "A",
+              "explanation": "'Constructive' is an adjective that fits to describe feedback that helps improve.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "customer_feedback",
+                "product_development"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Constructive' means helpful and positive.",
+                  "grammar_point": "adjective use"
+                },
+                "distractor_analysis": {
+                  "B": "'Construct' is a verb.",
+                  "C": "'Constructed' is past tense.",
+                  "D": "'Construction' is a noun."
+                }
+              }
+            },
+            {
+              "question_number": 109,
+              "category": "word_form",
+              "sentence": "Our recent advertising campaign has led to a significant ------- in sales.",
+              "blank_position": "noun_after_adjective",
+              "choices": {
+                "A": "increase",
+                "B": "increases",
+                "C": "increasing",
+                "D": "increased"
+              },
+              "correct_answer": "A",
+              "explanation": "'Increase' is the noun form needed to follow 'a significant'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "sales",
+                "advertising"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Increase' fits as a noun after 'significant'.",
+                  "grammar_point": "noun usage"
+                },
+                "distractor_analysis": {
+                  "B": "'Increases' is plural but doesn't fit here.",
+                  "C": "'Increasing' is a gerund.",
+                  "D": "'Increased' is past tense."
+                }
+              }
+            },
+            {
+              "question_number": 110,
+              "category": "prepositions",
+              "sentence": "Please review the document ------- detail before our next meeting.",
+              "blank_position": "after_verb",
+              "choices": {
+                "A": "in",
+                "B": "on",
+                "C": "at",
+                "D": "by"
+              },
+              "correct_answer": "A",
+              "explanation": "'In detail' is the correct prepositional phrase.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "meetings",
+                "documentation"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'In detail' is a common phrase used to mean thoroughly.",
+                  "grammar_point": "prepositional phrases"
+                },
+                "distractor_analysis": {
+                  "B": "'On detail' is incorrect.",
+                  "C": "'At detail' doesn't work.",
+                  "D": "'By detail' is not a recognized phrase."
+                }
+              }
+            },
+            {
+              "question_number": 111,
+              "category": "subject-verb_agreement",
+              "sentence": "The number of participants ------- increasing each year.",
+              "blank_position": "verb_agreement",
+              "choices": {
+                "A": "is",
+                "B": "are",
+                "C": "was",
+                "D": "were"
+              },
+              "correct_answer": "A",
+              "explanation": "'Is' agrees with the singular noun 'number'.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "events",
+                "statistics"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Is' ensures subject-verb agreement with 'number'.",
+                  "grammar_point": "subject-verb agreement"
+                },
+                "distractor_analysis": {
+                  "B": "'Are' would agree with 'participants', not 'number'.",
+                  "C": "'Was' is past tense.",
+                  "D": "'Were' is both plural and past tense."
+                }
+              }
+            },
+            {
+              "question_number": 112,
+              "category": "vocabulary",
+              "sentence": "To ensure the ------- of our operations, we have implemented new guidelines.",
+              "blank_position": "noun_after_determiner",
+              "choices": {
+                "A": "efficiency",
+                "B": "efficient",
+                "C": "efficiently",
+                "D": "efficacy"
+              },
+              "correct_answer": "A",
+              "explanation": "'Efficiency' is the noun that fits the context.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "operations",
+                "guidelines"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Efficiency' is the correct noun for operational smoothness.",
+                  "grammar_point": "noun usage"
+                },
+                "distractor_analysis": {
+                  "B": "'Efficient' is an adjective.",
+                  "C": "'Efficiently' is an adverb.",
+                  "D": "'Efficacy' refers to effectiveness, but doesn't fit here."
+                }
+              }
+            },
+            {
+              "question_number": 113,
+              "category": "word_form",
+              "sentence": "The HR department is responsible for the ------- process.",
+              "blank_position": "noun_after_adjective",
+              "choices": {
+                "A": "hiring",
+                "B": "hired",
+                "C": "hire",
+                "D": "hireable"
+              },
+              "correct_answer": "A",
+              "explanation": "'Hiring' is a gerund/noun form suitable for process description.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "human_resources",
+                "recruitment"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Hiring' fits as a noun describing the process.",
+                  "grammar_point": "gerund/noun usage"
+                },
+                "distractor_analysis": {
+                  "B": "'Hired' is past participle.",
+                  "C": "'Hire' is a verb form.",
+                  "D": "'Hireable' is an adjective."
+                }
+              }
+            },
+            {
+              "question_number": 114,
+              "category": "pronouns",
+              "sentence": "Neither of the managers believed that ------- proposal would be accepted.",
+              "blank_position": "possessive_pronoun",
+              "choices": {
+                "A": "their",
+                "B": "his",
+                "C": "her",
+                "D": "its"
+              },
+              "correct_answer": "A",
+              "explanation": "'Their' is used as a singular gender-neutral pronoun here.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "management",
+                "corporate_decision"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Their' works here to refer to the singular 'neither'.",
+                  "grammar_point": "singular they"
+                },
+                "distractor_analysis": {
+                  "B": "'His' excludes female managers.",
+                  "C": "'Her' excludes male managers.",
+                  "D": "'Its' is not used for people."
+                }
+              }
+            },
+            {
+              "question_number": 115,
+              "category": "comparatives",
+              "sentence": "This proposal seems more ------- than the last one.",
+              "blank_position": "adjective",
+              "choices": {
+                "A": "feasible",
+                "B": "feasibly",
+                "C": "feasibility",
+                "D": "feasibles"
+              },
+              "correct_answer": "A",
+              "explanation": "'More feasible' is the correct comparative form.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "proposals",
+                "business_strategy"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'More feasible' correctly compares two proposals.",
+                  "grammar_point": "comparatives"
+                },
+                "distractor_analysis": {
+                  "B": "'Feasibly' is the adverb form.",
+                  "C": "'Feasibility' is a noun.",
+                  "D": "'Feasibles' is not a word."
+                }
+              }
+            },
+            {
+              "question_number": 116,
+              "category": "vocabulary",
+              "sentence": "The company has decided to ------- the product line due to declining sales.",
+              "blank_position": "verb",
+              "choices": {
+                "A": "expand",
+                "B": "discontinue",
+                "C": "launch",
+                "D": "promote"
+              },
+              "correct_answer": "B",
+              "explanation": "'Discontinue' means to stop production, fitting the context of declining sales.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "products",
+                "sales"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Discontinue' means to cease production and matches the context.",
+                  "grammar_point": "vocabulary meaning"
+                },
+                "distractor_analysis": {
+                  "A": "'Expand' is opposite to the context.",
+                  "C": "'Launch' is about beginning an offering.",
+                  "D": "'Promote' involves advertising."
+                }
+              }
+            },
+            {
+              "question_number": 117,
+              "category": "verb_tense",
+              "sentence": "By the end of this fiscal year, the company ------- to have doubled its revenues.",
+              "blank_position": "verb_prediction",
+              "choices": {
+                "A": "expects",
+                "B": "expect",
+                "C": "expected",
+                "D": "will expect"
+              },
+              "correct_answer": "A",
+              "explanation": "'Expects' is present simple tense for a planned future outcome.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "finance",
+                "predictions"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Expects' matches the company's planned expectation.",
+                  "grammar_point": "present simple for future"
+                },
+                "distractor_analysis": {
+                  "B": "'Expect' lacks subject agreement.",
+                  "C": "'Expected' is past tense.",
+                  "D": "'Will expect' is unnecessarily future."
+                }
+              }
+            },
+            {
+              "question_number": 118,
+              "category": "word_form",
+              "sentence": "The system upgrade is scheduled for ------- completion by next month.",
+              "blank_position": "noun_after_adjective",
+              "choices": {
+                "A": "full",
+                "B": "fully",
+                "C": "fulfill",
+                "D": "fulfillment"
+              },
+              "correct_answer": "A",
+              "explanation": "'Full' is an adjective that modifies the noun 'completion'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "upgrades"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Full' is an adjective used to describe 'completion'.",
+                  "grammar_point": "adjective usage"
+                },
+                "distractor_analysis": {
+                  "B": "'Fully' is an adverb, incorrect here.",
+                  "C": "'Fulfill' is a verb.",
+                  "D": "'Fulfillment' is a noun not suitable here."
+                }
+              }
+            },
+            {
+              "question_number": 119,
+              "category": "prepositions",
+              "sentence": "The new employee will start ------- Monday.",
+              "blank_position": "before_day",
+              "choices": {
+                "A": "at",
+                "B": "on",
+                "C": "in",
+                "D": "by"
+              },
+              "correct_answer": "B",
+              "explanation": "'On' is the correct preposition to use before days of the week.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "employment",
+                "scheduling"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'On' is used with days of the week.",
+                  "grammar_point": "prepositional usage"
+                },
+                "distractor_analysis": {
+                  "A": "'At' is used for times or locations.",
+                  "C": "'In' is used for periods of time, not specific days.",
+                  "D": "'By' indicates a deadline, not a start date."
+                }
+              }
+            },
+            {
+              "question_number": 120,
+              "category": "vocabulary",
+              "sentence": "The keynote speaker will ------- the conference with a speech about innovation.",
+              "blank_position": "verb_initiating",
+              "choices": {
+                "A": "conclude",
+                "B": "initiate",
+                "C": "commence",
+                "D": "finalize"
+              },
+              "correct_answer": "C",
+              "explanation": "'Commence' means to begin, fitting the context of starting the conference.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "conferences",
+                "speeches"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Commence' means to start, suitable for initiating the conference.",
+                  "grammar_point": "vocabulary meaning"
+                },
+                "distractor_analysis": {
+                  "A": "'Conclude' means to end.",
+                  "B": "'Initiate' is similar but less formal than 'commence'.",
+                  "D": "'Finalize' means to make final, not to start."
+                }
+              }
+            },
+            {
+              "question_number": 121,
+              "category": "word_form",
+              "sentence": "The ------- of the new system is scheduled for the end of the quarter.",
+              "blank_position": "noun_after_determiner",
+              "choices": {
+                "A": "install",
+                "B": "installs",
+                "C": "installation",
+                "D": "installed"
+              },
+              "correct_answer": "C",
+              "explanation": "'Installation' is the noun form needed to describe the process.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "technology",
+                "implementation"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Installation' describes the process scheduled.",
+                  "grammar_point": "noun usage"
+                },
+                "distractor_analysis": {
+                  "A": "'Install' is a verb.",
+                  "B": "'Installs' is a verb form.",
+                  "D": "'Installed' is a past participle."
+                }
+              }
+            },
+            {
+              "question_number": 122,
+              "category": "pronouns",
+              "sentence": "The director and the manager have both submitted ------- proposals.",
+              "blank_position": "possessive_pronoun_plural",
+              "choices": {
+                "A": "his",
+                "B": "her",
+                "C": "its",
+                "D": "their"
+              },
+              "correct_answer": "D",
+              "explanation": "'Their' correctly refers to two people.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "management",
+                "proposals"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Their' is the plural possessive pronoun for two or more people.",
+                  "grammar_point": "plural possession"
+                },
+                "distractor_analysis": {
+                  "A": "'His' is singular.",
+                  "B": "'Her' is singular.",
+                  "C": "'Its' is for non-humans."
+                }
+              }
+            },
+            {
+              "question_number": 123,
+              "category": "comparatives",
+              "sentence": "This quarter's performance is ------- than we expected.",
+              "blank_position": "adjective_comparative",
+              "choices": {
+                "A": "better",
+                "B": "good",
+                "C": "best",
+                "D": "worse"
+              },
+              "correct_answer": "A",
+              "explanation": "'Better' is the comparative form of 'good'.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "finance",
+                "performance"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Better' compares two periods of performance.",
+                  "grammar_point": "comparatives"
+                },
+                "distractor_analysis": {
+                  "B": "'Good' is not comparative.",
+                  "C": "'Best' is superlative.",
+                  "D": "'Worse' is used for negative comparisons."
+                }
+              }
+            },
+            {
+              "question_number": 124,
+              "category": "vocabulary",
+              "sentence": "The CEO will ------- the new corporate strategy at the board meeting.",
+              "blank_position": "verb",
+              "choices": {
+                "A": "reveal",
+                "B": "conceal",
+                "C": "ignore",
+                "D": "mislead"
+              },
+              "correct_answer": "A",
+              "explanation": "'Reveal' means to make known, fitting the context of sharing a strategy.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "strategy",
+                "corporate"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Reveal' means to disclose information.",
+                  "grammar_point": "vocabulary meaning"
+                },
+                "distractor_analysis": {
+                  "B": "'Conceal' means to hide.",
+                  "C": "'Ignore' means to overlook.",
+                  "D": "'Mislead' means to give false information."
+                }
+              }
+            },
+            {
+              "question_number": 125,
+              "category": "verb_tense",
+              "sentence": "If the weather ------- better tomorrow, the event will be held outdoors.",
+              "blank_position": "condition",
+              "choices": {
+                "A": "is",
+                "B": "was",
+                "C": "will be",
+                "D": "were"
+              },
+              "correct_answer": "A",
+              "explanation": "'If' clauses for future use present simple, so 'is' is correct.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "events",
+                "weather"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Is' fits the zero conditional structure.",
+                  "grammar_point": "conditional tense"
+                },
+                "distractor_analysis": {
+                  "B": "'Was' is past tense, not suitable here.",
+                  "C": "'Will be' is incorrect in 'if' clauses for future.",
+                  "D": "'Were' is used with subjunctive mood, not future conditionals."
+                }
+              }
+            },
+            {
+              "question_number": 126,
+              "category": "word_form",
+              "sentence": "To meet production demands, the factory has ------- its workforce.",
+              "blank_position": "verb",
+              "choices": {
+                "A": "expanded",
+                "B": "expansion",
+                "C": "expand",
+                "D": "expanding"
+              },
+              "correct_answer": "A",
+              "explanation": "'Expanded' is the past participle form needed to match 'has'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "manufacturing",
+                "workforce"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Expanded' fits with 'has' to form past perfect.",
+                  "grammar_point": "past perfect tense"
+                },
+                "distractor_analysis": {
+                  "B": "'Expansion' is a noun.",
+                  "C": "'Expand' is present tense.",
+                  "D": "'Expanding' is a continuous form."
+                }
+              }
+            },
+            {
+              "question_number": 127,
+              "category": "prepositions",
+              "sentence": "The document is due ------- Friday.",
+              "blank_position": "before_day",
+              "choices": {
+                "A": "in",
+                "B": "on",
+                "C": "by",
+                "D": "at"
+              },
+              "correct_answer": "C",
+              "explanation": "'By' indicates a deadline, suitable here.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "deadlines",
+                "documentation"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'By' is used to indicate the latest time for something to happen.",
+                  "grammar_point": "preposition for deadlines"
+                },
+                "distractor_analysis": {
+                  "A": "'In' is not used for deadlines.",
+                  "B": "'On' indicates the day itself, not the deadline.",
+                  "D": "'At' is used for specific times, not days."
+                }
+              }
+            },
+            {
+              "question_number": 128,
+              "category": "pronouns",
+              "sentence": "Everyone should check ------- email for the latest updates.",
+              "blank_position": "possessive_pronoun",
+              "choices": {
+                "A": "their",
+                "B": "his",
+                "C": "her",
+                "D": "its"
+              },
+              "correct_answer": "A",
+              "explanation": "'Their' is correctly used as gender-neutral singular.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "communication",
+                "updates"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Their' refers to each individual in a gender-neutral manner.",
+                  "grammar_point": "singular they"
+                },
+                "distractor_analysis": {
+                  "B": "'His' excludes females.",
+                  "C": "'Her' excludes males.",
+                  "D": "'Its' is not used for people."
+                }
+              }
+            },
+            {
+              "question_number": 129,
+              "category": "comparatives",
+              "sentence": "The new process is considerably ------- than the old one.",
+              "blank_position": "adjective_comparative",
+              "choices": {
+                "A": "faster",
+                "B": "fastest",
+                "C": "fastly",
+                "D": "fast"
+              },
+              "correct_answer": "A",
+              "explanation": "'Faster' is the comparative form, suitable for comparing two items.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "processes",
+                "efficiency"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Faster' compares the speed of two processes.",
+                  "grammar_point": "comparatives"
+                },
+                "distractor_analysis": {
+                  "B": "'Fastest' is superlative.",
+                  "C": "'Fastly' is not a word.",
+                  "D": "'Fast' is not comparative."
+                }
+              }
+            },
+            {
+              "question_number": 130,
+              "category": "vocabulary",
+              "sentence": "The board has decided to ------- the annual general meeting until further notice.",
+              "blank_position": "verb",
+              "choices": {
+                "A": "postpone",
+                "B": "advance",
+                "C": "schedule",
+                "D": "announce"
+              },
+              "correct_answer": "A",
+              "explanation": "'Postpone' means to delay, which fits the context of delaying a meeting.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "meetings",
+                "corporate_decision"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "'Postpone' is the correct verb for delaying an event.",
+                  "grammar_point": "vocabulary usage"
+                },
+                "distractor_analysis": {
+                  "B": "'Advance' means to move forward.",
+                  "C": "'Schedule' means to set a time.",
+                  "D": "'Announce' means to make known."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "part_number": 6,
+          "part_name": "Text Completion",
+          "question_count": 16,
+          "items": [
+            {
+              "text_number": 1,
+              "text_type": "email",
+              "text_with_blanks": "To: All Staff\nFrom: HR Department\nSubject: Updated Parking Policy\n\nDear colleagues,\n\nWe are writing to inform you of changes to our parking policy that will take _______(131) on March 1st. Due to the ongoing construction of the new office wing, the number of available parking spaces will be _______(132) reduced.\n\nStarting next month, employees who wish to use the parking garage must register their vehicles through the online portal. _______(133) Please note that priority will be given to employees who carpool.\n\nWe understand this may cause some _______(134), and we appreciate your patience during the construction period.\n\nBest regards,\nHR Department",
+              "questions": [
+                {
+                  "question_number": 131,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "effect",
+                    "B": "effort",
+                    "C": "offer",
+                    "D": "affect"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "The phrase 'take effect' means to become operational. 'Take effort/offer/affect' are not standard English collocations.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The phrase 'take effect' is correct and means to start or begin."
+                  }
+                },
+                {
+                  "question_number": 132,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "signify",
+                    "B": "significant",
+                    "C": "significantly",
+                    "D": "significance"
+                  },
+                  "correct_answer": "C",
+                  "explanation": "An adverb is needed to modify the verb 'reduced'. 'Significantly' (adverb) correctly modifies the past participle.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "The adverb 'significantly' is needed to describe the degree of reduction."
+                  }
+                },
+                {
+                  "question_number": 133,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The construction project is expected to be completed by December.",
+                    "B": "Registration will be available starting February 15th.",
+                    "C": "Our company was founded over twenty years ago.",
+                    "D": "The parking garage has three levels."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "This sentence logically follows the statement about registering vehicles through the portal by providing the specific start date for registration. A is about construction (off-topic at this point). C is completely unrelated. D is irrelevant detail.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The sentence 'Registration will be available starting February 15th.' provides necessary information about when the registration begins."
+                  }
+                },
+                {
+                  "question_number": 134,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "inconvenience",
+                    "B": "incidence",
+                    "C": "independence",
+                    "D": "intelligence"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Inconvenience' fits the context of apologizing for difficulty caused by parking changes. The expression 'cause some inconvenience' is a standard business phrase.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "'Inconvenience' is the standard term for describing minor difficulties experienced."
+                  }
+                }
+              ]
+            },
+            {
+              "text_number": 2,
+              "text_type": "memo",
+              "text_with_blanks": "To: Marketing Team\nFrom: Director of Marketing\nSubject: Q2 Campaign Strategy\n\nTeam,\n\nAs we prepare for our second-quarter campaign, it is vital that we allocate our resources _______(135) to maximize outreach and return on investment. This means prioritizing channels that have historically _______(136) profitable.\n\nFurthermore, we should consider _______(137) social media influencers to expand our reach to younger demographics.\n\nIn summary, I expect each of you to submit a proposal by the end of the month, outlining your individual strategy and anticipated budget needs. _______(138) Let's aim for a record-breaking quarter.\n\nBest regards,\nDirector",
+              "questions": [
+                {
+                  "question_number": 135,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "efficiently",
+                    "B": "efficiency",
+                    "C": "efficient",
+                    "D": "inefficiently"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Efficiently' is needed here as an adverb modifying 'allocate'.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The adverb 'efficiently' correctly modifies how resources should be allocated."
+                  }
+                },
+                {
+                  "question_number": 136,
+                  "blank_type": "verb_form",
+                  "choices": {
+                    "A": "been",
+                    "B": "are",
+                    "C": "is",
+                    "D": "being"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Have been' is the correct past perfect form, indicating completed actions up to now.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "The perfect form 'have been' is needed to describe the profitability of channels until now."
+                  }
+                },
+                {
+                  "question_number": 137,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "engage",
+                    "B": "engagement",
+                    "C": "engaging",
+                    "D": "engaged"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Engage' is the base form of the verb needed after 'consider'.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The infinitive 'engage' follows 'consider' to indicate action."
+                  }
+                },
+                {
+                  "question_number": 138,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "I will be on vacation the last week of March.",
+                    "B": "Please review past campaigns for reference.",
+                    "C": "Thank you for your hard work and dedication.",
+                    "D": "Our competitors are planning aggressive campaigns."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "The sentence 'Please review past campaigns for reference.' logically concludes the instructions to prepare proposals and aligns with the goal of achieving a record-breaking quarter.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The sentence 'Please review past campaigns for reference.' encourages the team to learn from previous successes."
+                  }
+                }
+              ]
+            },
+            {
+              "text_number": 3,
+              "text_type": "advertisement",
+              "text_with_blanks": "Looking for a challenging and rewarding career in digital marketing? Join our team at Innovate Worldwide! We are seeking a creative and driven Marketing Specialist to join our expanding team. You will work with industry leaders and gain _______(139) experience in cutting-edge marketing technologies.\n\nResponsibilities:\n- Develop and implement marketing strategies\n- Analyze market trends and adjust strategies accordingly\n- Collaborate with _______(140) across various departments\n\nQualifications:\n- Bachelor's degree in Marketing or related field\n- Minimum 3 years of experience in digital marketing\n- Proficient with Google Analytics and SEO tools\n\nApply today and start your career with us!\n\nPlease send your resume and cover letter to careers@innovateworldwide.com. _______(141)\n\nInnovate Worldwide is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.\n\n_______(142)\nThis position will be based at our headquarters in Chicago, with opportunities for remote work.",
+              "questions": [
+                {
+                  "question_number": 139,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "valuable",
+                    "B": "available",
+                    "C": "valid",
+                    "D": "volatile"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Valuable' is the correct adjective to describe experience that is beneficial.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The adjective 'valuable' describes experience that is beneficial and worthwhile."
+                  }
+                },
+                {
+                  "question_number": 140,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "colleagues",
+                    "B": "competitors",
+                    "C": "customers",
+                    "D": "clients"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Colleagues' is correct as it refers to working with others in the company.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "The noun 'colleagues' is suitable for describing people you work with in various departments."
+                  }
+                },
+                {
+                  "question_number": 141,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "We look forward to receiving your application.",
+                    "B": "Our office is located in downtown Chicago.",
+                    "C": "Our marketing team is the best in the industry.",
+                    "D": "You can also apply via our website."
+                  },
+                  "correct_answer": "A",
+                  "explanation": "The sentence 'We look forward to receiving your application.' logically follows the call to action to submit a resume and cover letter, creating a smooth transition to the next section.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The sentence 'We look forward to receiving your application.' creates a welcoming tone and concludes the call to action smoothly."
+                  }
+                },
+                {
+                  "question_number": 142,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Additionally",
+                    "B": "Contrarily",
+                    "C": "Ironically",
+                    "D": "Unlikely"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Additionally' is the correct adverb to introduce an additional piece of information that follows logically from the prior sentence.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "'Additionally' provides a logical transition for introducing new information about the position location."
+                  }
+                }
+              ]
+            },
+            {
+              "text_number": 4,
+              "text_type": "report",
+              "text_with_blanks": "Quarterly Financial Summary\n\nThe second quarter of 2023 has seen a robust growth of 15% in our total revenue compared to the previous quarter. This growth is attributed to the successful launch of three new products and a substantial increase in our online sales platform.\n\nOperating expenses have remained stable, allowing us to maintain a steady profit margin.\n\nLooking forward, we aim to continue this momentum into the next quarter by expanding our marketing efforts and enhancing our customer service experience. _______(143) The implementation of a new customer relationship management system is expected to streamline operations and improve customer satisfaction.\n\nIn conclusion, our financial outlook remains positive, and we are committed to sustaining profitable growth throughout the year. _______(144)\n\nFor a detailed breakdown of financial data, please refer to the attached appendix.\n\n_______(145)\nThis report was prepared by the Financial Analysis Department and approved by the CFO.",
+              "questions": [
+                {
+                  "question_number": 143,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "We are also looking to hire additional staff in our logistics department.",
+                    "B": "Additionally, we have increased our advertising budget by 20%.",
+                    "C": "Our competition has also launched similar products.",
+                    "D": "Our stock price has increased by 5% this month."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "The sentence about increasing the advertising budget logically supports the ongoing efforts to expand marketing efforts.",
+                  "difficulty": "hard",
+                  "feedback": {
+                    "correct_answer_explanation": "The sentence 'Additionally, we have increased our advertising budget by 20%.' aligns with the marketing effort expansion."
+                  }
+                },
+                {
+                  "question_number": 144,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "hence",
+                    "B": "therefore",
+                    "C": "however",
+                    "D": "furthermore"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Therefore' correctly follows the conclusion drawn from the positive financial outlook.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "'Therefore' is a conjunction used to indicate a logical conclusion or result."
+                  }
+                },
+                {
+                  "question_number": 145,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Please",
+                    "B": "Thus",
+                    "C": "Meanwhile",
+                    "D": "Whether"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Please' is a polite request to review the appendix, fitting the context.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "'Please' is used for polite requests, like asking someone to review a document."
+                  }
+                },
+                {
+                  "question_number": 146,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Additionally",
+                    "B": "However",
+                    "C": "Otherwise",
+                    "D": "Furthermore"
+                  },
+                  "correct_answer": "D",
+                  "explanation": "'Furthermore' adds to the final remarks about the report preparation.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "'Furthermore' continues adding information, fitting after the final summary."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "difficulty_distribution": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "topic_tags": [
+      "project_management",
+      "corporate_policy",
+      "finance",
+      "human_resources",
+      "strategy",
+      "technology",
+      "advertising"
+    ],
+    "generation_seed": "unique-seed-for-reproducibility"
+  }
+}

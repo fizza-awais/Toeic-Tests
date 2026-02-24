@@ -1,0 +1,412 @@
+================================================================================
+TOEIC EXAM AUDIT REPORT
+================================================================================
+Total files: 52  |  FULL: 10  |  Parts: 41  |  Other: 1
+Non-JSON files: ['TOEIC-LR-001_LISTENING_RAW.txt']
+
+================================================================================
+FULL EXAM ANALYSIS
+================================================================================
+
+--- TOEIC-LR-001_FULL.json ---
+  Part 1 (Photographs): 6 Qs, Q1-Q6
+    OK
+  Part 2 (Question-Response): 25 Qs, Q7-Q31
+    OK
+  Part 3 (Conversations): 39 Qs, Q32-Q70
+    OK
+  Part 4 (Talks): 30 Qs, Q71-Q100
+    OK
+  Part 5 (Incomplete Sentences): 30 Qs, Q101-Q130
+    OK
+  Part 6 (Text Completion): 16 Qs, Q131-Q146
+    OK
+  Part 7 (Reading Comprehension): 54 Qs, Q147-Q200
+    OK
+  TOTAL: 200/200
+
+--- TOEIC-LR-002_FULL.json ---
+  Part 1 (Photographs): 6 Qs, Q1-Q6
+    OK
+  Part 2 (Question-Response): 25 Qs, Q7-Q31
+    OK
+  Part 3 (Conversations): 39 Qs, Q32-Q70
+    OK
+  Part 4 (Talks): 30 Qs, Q71-Q100
+    OK
+  Part 5 (Incomplete Sentences): 30 Qs, Q101-Q130
+    OK
+  Part 6 (Text Completion): 16 Qs, Q131-Q146
+    OK
+  Part 7 (Reading Comprehension): 54 Qs, Q147-Q200
+    OK
+  TOTAL: 200/200
+
+--- TOEIC-LR-003_FULL.json ---
+  Part 1 (Photographs): 6 Qs, Q1-Q6
+    OK
+  Part 2 (Question-Response): 25 Qs, Q7-Q31
+    OK
+  Part 3 (Conversations): 39 Qs, Q32-Q70
+    OK
+  Part 4 (Talks): 30 Qs, Q71-Q100
+    OK
+  Part 5 (Incomplete Sentences): 30 Qs, Q101-Q130
+    OK
+  Part 6 (Text Completion): 16 Qs, Q131-Q146
+    OK
+  Part 7 (Reading Comprehension): 54 Qs, Q147-Q200
+    OK
+  TOTAL: 200/200
+
+--- TOEIC-LR-004_FULL.json ---
+  Part 1 (Photographs): 6 Qs, Q1-Q6
+    OK
+  Part 2 (Question-Response): 25 Qs, Q7-Q31
+    OK
+  Part 3 (Conversations): 39 Qs, Q32-Q70
+    OK
+  Part 4 (Talks): 30 Qs, Q71-Q100
+    OK
+  Part 5 (Incomplete Sentences): 30 Qs, Q101-Q130
+    OK
+  Part 6 (Text Completion): 16 Qs, Q131-Q146
+    OK
+  Part 7 (Reading Comprehension): 54 Qs, Q147-Q200
+    OK
+  TOTAL: 200/200
+
+--- TOEIC-LR-005_FULL.json ---
+  Part 1 (Photographs): 6 Qs, Q1-Q6
+    OK
+  Part 2 (Question-Response): 25 Qs, Q7-Q31
+    OK
+  Part 3 (Conversations): 39 Qs, Q32-Q70
+    OK
+  Part 4 (Talks): 30 Qs, Q71-Q100
+    OK
+  Part 5 (Incomplete Sentences): 30 Qs, Q101-Q130
+    OK
+  Part 6 (Text Completion): 16 Qs, Q131-Q146
+    OK
+  Part 7 (Reading Comprehension): 54 Qs, Q147-Q200
+    OK
+  TOTAL: 200/200
+
+--- TOEIC-LR-006_FULL.json ---
+  Part 1 (Photographs): 6 Qs, Q1-Q6
+    OK
+  Part 2 (Question-Response): 25 Qs, Q7-Q31
+    OK
+  Part 3 (Conversations): 39 Qs, Q32-Q70
+    OK
+  Part 4 (Talks): 30 Qs, Q71-Q100
+    OK
+  Part 5 (Incomplete Sentences): 30 Qs, Q101-Q130
+    OK
+  Part 6 (Text Completion): 16 Qs, Q131-Q146
+    OK
+  Part 7 (Reading Comprehension): 54 Qs, Q147-Q200
+    OK
+  TOTAL: 200/200
+
+--- TOEIC-LR-007_FULL.json ---
+  Part 1 (Photographs): 6 Qs, Q1-Q6
+    OK
+  Part 2 (Question-Response): 25 Qs, Q7-Q31
+    OK
+  Part 3 (Conversations): 39 Qs, Q32-Q70
+    OK
+  Part 4 (Talks): 30 Qs, Q71-Q100
+    OK
+  Part 5 (Incomplete Sentences): 30 Qs, Q101-Q130
+    OK
+  Part 6 (Text Completion): 16 Qs, Q131-Q146
+    OK
+  Part 7 (Reading Comprehension): 54 Qs, Q147-Q200
+    OK
+  TOTAL: 200/200
+
+--- TOEIC-LR-008_FULL.json ---
+  Part 1 (Photographs): 6 Qs, Q1-Q6
+    OK
+  Part 2 (Question-Response): 25 Qs, Q7-Q31
+    OK
+  Part 3 (Conversations): 39 Qs, Q32-Q70
+    OK
+  Part 4 (Talks): 30 Qs, Q71-Q100
+    OK
+  Part 5 (Incomplete Sentences): 30 Qs, Q101-Q130
+    OK
+  Part 6 (Text Completion): 16 Qs, Q131-Q146
+    OK
+  Part 7 (Reading Comprehension): 54 Qs, Q147-Q200
+    OK
+  TOTAL: 200/200
+
+--- TOEIC-LR-009_FULL.json ---
+  Part 1 (Photographs): 6 Qs, Q1-Q6
+    OK
+  Part 2 (Question-Response): 25 Qs, Q7-Q31
+    OK
+  Part 3 (Conversations): 39 Qs, Q32-Q70
+    OK
+  Part 4 (Talks): 30 Qs, Q71-Q100
+    OK
+  Part 5 (Incomplete Sentences): 30 Qs, Q101-Q130
+    OK
+  Part 6 (Text Completion): 16 Qs, Q131-Q146
+    OK
+  Part 7 (Reading Comprehension): 54 Qs, Q147-Q200
+    OK
+  TOTAL: 200/200
+
+--- TOEIC-LR-010_FULL.json ---
+  Part 1 (Photographs): 6 Qs, Q1-Q6
+    OK
+  Part 2 (Question-Response): 25 Qs, Q7-Q31
+    OK
+  Part 3 (Conversations): 39 Qs, Q32-Q70
+    OK
+  Part 4 (Talks): 30 Qs, Q71-Q100
+    OK
+  Part 5 (Incomplete Sentences): 30 Qs, Q101-Q130
+    OK
+  Part 6 (Text Completion): 16 Qs, Q131-Q146
+    OK
+  Part 7 (Reading Comprehension): 54 Qs, Q147-Q200
+    OK
+  TOTAL: 200/200
+
+================================================================================
+PART FILES ANALYSIS
+================================================================================
+  TOEIC-LR-001_LISTENING_P1_P2.json: P1=6Qs (Q1-Q6) OK
+  TOEIC-LR-001_LISTENING_P1_P2.json: P2=25Qs (Q7-Q31) OK
+  TOEIC-LR-001_LISTENING_P3_P4.json: P3=15Qs (Q32-Q46) ISSUE
+    >> Count: 15 (expected 39)
+    >> Ends at Q46 (expected Q70)
+    >> Missing Qs: [47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+  TOEIC-LR-001_LISTENING_P3_P4.json: P4=9Qs (Q71-Q79) ISSUE
+    >> Count: 9 (expected 30)
+    >> Ends at Q79 (expected Q100)
+    >> Missing Qs: [80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+  TOEIC-LR-001_READING_P5_P6.json: P5=30Qs (Q101-Q130) OK
+  TOEIC-LR-001_READING_P5_P6.json: P6=12Qs (Q131-Q142) ISSUE
+    >> Count: 12 (expected 16)
+    >> Ends at Q142 (expected Q146)
+    >> Missing Qs: [143, 144, 145, 146]
+  TOEIC-LR-001_READING_P7.json: P7=9Qs (Q147-Q155) ISSUE
+    >> Count: 9 (expected 54)
+    >> Ends at Q155 (expected Q200)
+    >> Missing Qs: [156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-002_LISTENING_P1_P2.json: P1=6Qs (Q1-Q6) OK
+  TOEIC-LR-002_LISTENING_P1_P2.json: P2=25Qs (Q7-Q31) OK
+  TOEIC-LR-002_LISTENING_P3_P4.json: P3=39Qs (Q32-Q70) OK
+  TOEIC-LR-002_LISTENING_P3_P4.json: P4=30Qs (Q71-Q100) OK
+  TOEIC-LR-002_READING_P5_P6.json: P5=30Qs (Q101-Q130) OK
+  TOEIC-LR-002_READING_P5_P6.json: P6=16Qs (Q131-Q146) OK
+  TOEIC-LR-002_READING_P7.json: P7=50Qs (Q147-Q196) ISSUE
+    >> Count: 50 (expected 54)
+    >> Ends at Q196 (expected Q200)
+    >> Missing Qs: [197, 198, 199, 200]
+  TOEIC-LR-003_LISTENING_P1_P2.json: P1=6Qs (Q1-Q6) OK
+  TOEIC-LR-003_LISTENING_P1_P2.json: P2=25Qs (Q7-Q31) OK
+  TOEIC-LR-003_LISTENING_P3_P4.json: P3=39Qs (Q32-Q70) OK
+  TOEIC-LR-003_LISTENING_P3_P4.json: P4=30Qs (Q71-Q100) OK
+  TOEIC-LR-003_READING_P5_P6.json: P5=30Qs (Q101-Q130) OK
+  TOEIC-LR-003_READING_P5_P6.json: P6=9Qs (Q131-Q139) ISSUE
+    >> Count: 9 (expected 16)
+    >> Ends at Q139 (expected Q146)
+    >> Missing Qs: [140, 141, 142, 143, 144, 145, 146]
+  TOEIC-LR-003_READING_P7.json: P7=34Qs (Q147-Q180) ISSUE
+    >> Count: 34 (expected 54)
+    >> Ends at Q180 (expected Q200)
+    >> Missing Qs: [181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-004_LISTENING_P1_P2.json: P1=6Qs (Q1-Q6) OK
+  TOEIC-LR-004_LISTENING_P1_P2.json: P2=25Qs (Q7-Q31) OK
+  TOEIC-LR-004_LISTENING_P3_P4.json: P3=6Qs (Q32-Q37) ISSUE
+    >> Count: 6 (expected 39)
+    >> Ends at Q37 (expected Q70)
+    >> Missing Qs: [38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+  TOEIC-LR-004_LISTENING_P3_P4.json: P4=6Qs (Q71-Q76) ISSUE
+    >> Count: 6 (expected 30)
+    >> Ends at Q76 (expected Q100)
+    >> Missing Qs: [77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+  TOEIC-LR-004_READING_P5_P6.json: P5=30Qs (Q101-Q130) OK
+  TOEIC-LR-004_READING_P5_P6.json: P6=16Qs (Q131-Q146) OK
+  TOEIC-LR-004_READING_P7.json: P7=34Qs (Q147-Q180) ISSUE
+    >> Count: 34 (expected 54)
+    >> Ends at Q180 (expected Q200)
+    >> Missing Qs: [181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-005_LISTENING_P1_P2.json: P1=6Qs (Q1-Q6) OK
+  TOEIC-LR-005_LISTENING_P1_P2.json: P2=25Qs (Q7-Q31) OK
+  TOEIC-LR-005_LISTENING_P3_P4.json: P3=39Qs (Q32-Q70) OK
+  TOEIC-LR-005_LISTENING_P3_P4.json: P4=30Qs (Q71-Q100) OK
+  TOEIC-LR-005_READING_P5_P6.json: P5=30Qs (Q101-Q130) OK
+  TOEIC-LR-005_READING_P5_P6.json: P6=16Qs (Q131-Q146) OK
+  TOEIC-LR-005_READING_P7.json: P7=9Qs (Q147-Q197) ISSUE
+    >> Count: 9 (expected 54)
+    >> Ends at Q197 (expected Q200)
+    >> Missing Qs: [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 188, 189, 190, 191, 192, 193, 194, 198, 199, 200]
+  TOEIC-LR-006_LISTENING_P1_P2.json: P1=6Qs (Q1-Q6) OK
+  TOEIC-LR-006_LISTENING_P1_P2.json: P2=25Qs (Q7-Q31) OK
+  TOEIC-LR-006_LISTENING_P3_P4.json: P3=9Qs (Q32-Q40) ISSUE
+    >> Count: 9 (expected 39)
+    >> Ends at Q40 (expected Q70)
+    >> Missing Qs: [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+  TOEIC-LR-006_LISTENING_P3_P4.json: P4=9Qs (Q71-Q79) ISSUE
+    >> Count: 9 (expected 30)
+    >> Ends at Q79 (expected Q100)
+    >> Missing Qs: [80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+  TOEIC-LR-006_READING_P5_P6.json: P5=30Qs (Q101-Q130) OK
+  TOEIC-LR-006_READING_P5_P6.json: P6=10Qs (Q131-Q140) ISSUE
+    >> Count: 10 (expected 16)
+    >> Ends at Q140 (expected Q146)
+    >> Missing Qs: [141, 142, 143, 144, 145, 146]
+  TOEIC-LR-006_READING_P7.json: P7=34Qs (Q147-Q180) ISSUE
+    >> Count: 34 (expected 54)
+    >> Ends at Q180 (expected Q200)
+    >> Missing Qs: [181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-007_LISTENING_P1_P2.json: P1=6Qs (Q1-Q6) OK
+  TOEIC-LR-007_LISTENING_P1_P2.json: P2=25Qs (Q7-Q31) OK
+  TOEIC-LR-007_LISTENING_P3_P4.json: P3=39Qs (Q32-Q70) OK
+  TOEIC-LR-007_LISTENING_P3_P4.json: P4=30Qs (Q71-Q100) OK
+  TOEIC-LR-007_READING_P5_P6.json: P5=30Qs (Q101-Q130) OK
+  TOEIC-LR-007_READING_P5_P6.json: P6=16Qs (Q131-Q146) OK
+  TOEIC-LR-007_READING_P7.json: P7=9Qs (Q147-Q155) ISSUE
+    >> Count: 9 (expected 54)
+    >> Ends at Q155 (expected Q200)
+    >> Missing Qs: [156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-008_LISTENING_P1_P2.json: P1=6Qs (Q1-Q6) OK
+  TOEIC-LR-008_LISTENING_P1_P2.json: P2=25Qs (Q7-Q31) OK
+  TOEIC-LR-008_LISTENING_P3_P4.json: P3=6Qs (Q32-Q37) ISSUE
+    >> Count: 6 (expected 39)
+    >> Ends at Q37 (expected Q70)
+    >> Missing Qs: [38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+  TOEIC-LR-008_LISTENING_P3_P4.json: P4=6Qs (Q71-Q76) ISSUE
+    >> Count: 6 (expected 30)
+    >> Ends at Q76 (expected Q100)
+    >> Missing Qs: [77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+  TOEIC-LR-008_READING_P5_P6.json: P5=30Qs (Q101-Q130) OK
+  TOEIC-LR-008_READING_P5_P6.json: P6=16Qs (Q131-Q146) OK
+  TOEIC-LR-008_READING_P7.json: P7=26Qs (Q147-Q172) ISSUE
+    >> Count: 26 (expected 54)
+    >> Ends at Q172 (expected Q200)
+    >> Missing Qs: [173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-009_LISTENING_P1_P2.json: P1=6Qs (Q1-Q6) OK
+  TOEIC-LR-009_LISTENING_P1_P2.json: P2=25Qs (Q7-Q31) OK
+  TOEIC-LR-009_LISTENING_P3_P4.json: P3=6Qs (Q32-Q37) ISSUE
+    >> Count: 6 (expected 39)
+    >> Ends at Q37 (expected Q70)
+    >> Missing Qs: [38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+  TOEIC-LR-009_LISTENING_P3_P4.json: P4=6Qs (Q71-Q76) ISSUE
+    >> Count: 6 (expected 30)
+    >> Ends at Q76 (expected Q100)
+    >> Missing Qs: [77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+  TOEIC-LR-009_READING_P5_P6.json: P5=30Qs (Q101-Q130) OK
+  TOEIC-LR-009_READING_P5_P6.json: P6=16Qs (Q131-Q146) OK
+  TOEIC-LR-009_READING_P7.json: P7=25Qs (Q147-Q171) ISSUE
+    >> Count: 25 (expected 54)
+    >> Ends at Q171 (expected Q200)
+    >> Missing Qs: [172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-010_LISTENING_P1_P2.json: P1=6Qs (Q1-Q6) OK
+  TOEIC-LR-010_LISTENING_P1_P2.json: P2=25Qs (Q7-Q31) OK
+  TOEIC-LR-010_LISTENING_P3_P4.json: P3=39Qs (Q32-Q70) OK
+  TOEIC-LR-010_LISTENING_P3_P4.json: P4=30Qs (Q71-Q100) OK
+  TOEIC-LR-010_READING_P5_P6.json: P5=30Qs (Q101-Q130) OK
+  TOEIC-LR-010_READING_P5_P6.json: P6=16Qs (Q131-Q146) OK
+  TOEIC-LR-010_READING_P7.json: P7=50Qs (Q147-Q194) ISSUE
+    >> DUPLICATES: [147, 150]
+    >> Count: 48 (expected 54)
+    >> Ends at Q194 (expected Q200)
+    >> Missing Qs: [195, 196, 197, 198, 199, 200]
+
+================================================================================
+REDUNDANCY CHECK
+================================================================================
+  TOEIC-LR-001: FULL + 5 parts -> Parts are subsets of FULL (REDUNDANT, can remove parts)
+    Non-JSON: ['TOEIC-LR-001_LISTENING_RAW.txt']
+  TOEIC-LR-002: FULL + 4 parts -> Parts are subsets of FULL (REDUNDANT, can remove parts)
+  TOEIC-LR-003: FULL + 4 parts -> Parts are subsets of FULL (REDUNDANT, can remove parts)
+  TOEIC-LR-004: FULL + 4 parts -> Parts are subsets of FULL (REDUNDANT, can remove parts)
+  TOEIC-LR-005: FULL + 4 parts -> Parts are subsets of FULL (REDUNDANT, can remove parts)
+  TOEIC-LR-006: FULL + 4 parts -> Parts are subsets of FULL (REDUNDANT, can remove parts)
+  TOEIC-LR-007: FULL + 4 parts -> Parts are subsets of FULL (REDUNDANT, can remove parts)
+  TOEIC-LR-008: FULL + 4 parts -> Parts are subsets of FULL (REDUNDANT, can remove parts)
+  TOEIC-LR-009: FULL + 4 parts -> Parts are subsets of FULL (REDUNDANT, can remove parts)
+  TOEIC-LR-010: FULL + 4 parts -> Parts are subsets of FULL (REDUNDANT, can remove parts)
+
+================================================================================
+TOTAL ISSUES: 70
+================================================================================
+  TOEIC-LR-001_LISTENING_P3_P4.json: Part 3: Count: 15 (expected 39)
+  TOEIC-LR-001_LISTENING_P3_P4.json: Part 3: Ends at Q46 (expected Q70)
+  TOEIC-LR-001_LISTENING_P3_P4.json: Part 3: Missing Qs: [47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+  TOEIC-LR-001_LISTENING_P3_P4.json: Part 4: Count: 9 (expected 30)
+  TOEIC-LR-001_LISTENING_P3_P4.json: Part 4: Ends at Q79 (expected Q100)
+  TOEIC-LR-001_LISTENING_P3_P4.json: Part 4: Missing Qs: [80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+  TOEIC-LR-001_READING_P5_P6.json: Part 6: Count: 12 (expected 16)
+  TOEIC-LR-001_READING_P5_P6.json: Part 6: Ends at Q142 (expected Q146)
+  TOEIC-LR-001_READING_P5_P6.json: Part 6: Missing Qs: [143, 144, 145, 146]
+  TOEIC-LR-001_READING_P7.json: Part 7: Count: 9 (expected 54)
+  TOEIC-LR-001_READING_P7.json: Part 7: Ends at Q155 (expected Q200)
+  TOEIC-LR-001_READING_P7.json: Part 7: Missing Qs: [156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-002_READING_P7.json: Part 7: Count: 50 (expected 54)
+  TOEIC-LR-002_READING_P7.json: Part 7: Ends at Q196 (expected Q200)
+  TOEIC-LR-002_READING_P7.json: Part 7: Missing Qs: [197, 198, 199, 200]
+  TOEIC-LR-003_READING_P5_P6.json: Part 6: Count: 9 (expected 16)
+  TOEIC-LR-003_READING_P5_P6.json: Part 6: Ends at Q139 (expected Q146)
+  TOEIC-LR-003_READING_P5_P6.json: Part 6: Missing Qs: [140, 141, 142, 143, 144, 145, 146]
+  TOEIC-LR-003_READING_P7.json: Part 7: Count: 34 (expected 54)
+  TOEIC-LR-003_READING_P7.json: Part 7: Ends at Q180 (expected Q200)
+  TOEIC-LR-003_READING_P7.json: Part 7: Missing Qs: [181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-004_LISTENING_P3_P4.json: Part 3: Count: 6 (expected 39)
+  TOEIC-LR-004_LISTENING_P3_P4.json: Part 3: Ends at Q37 (expected Q70)
+  TOEIC-LR-004_LISTENING_P3_P4.json: Part 3: Missing Qs: [38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+  TOEIC-LR-004_LISTENING_P3_P4.json: Part 4: Count: 6 (expected 30)
+  TOEIC-LR-004_LISTENING_P3_P4.json: Part 4: Ends at Q76 (expected Q100)
+  TOEIC-LR-004_LISTENING_P3_P4.json: Part 4: Missing Qs: [77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+  TOEIC-LR-004_READING_P7.json: Part 7: Count: 34 (expected 54)
+  TOEIC-LR-004_READING_P7.json: Part 7: Ends at Q180 (expected Q200)
+  TOEIC-LR-004_READING_P7.json: Part 7: Missing Qs: [181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-005_READING_P7.json: Part 7: Count: 9 (expected 54)
+  TOEIC-LR-005_READING_P7.json: Part 7: Ends at Q197 (expected Q200)
+  TOEIC-LR-005_READING_P7.json: Part 7: Missing Qs: [150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 188, 189, 190, 191, 192, 193, 194, 198, 199, 200]
+  TOEIC-LR-006_LISTENING_P3_P4.json: Part 3: Count: 9 (expected 39)
+  TOEIC-LR-006_LISTENING_P3_P4.json: Part 3: Ends at Q40 (expected Q70)
+  TOEIC-LR-006_LISTENING_P3_P4.json: Part 3: Missing Qs: [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+  TOEIC-LR-006_LISTENING_P3_P4.json: Part 4: Count: 9 (expected 30)
+  TOEIC-LR-006_LISTENING_P3_P4.json: Part 4: Ends at Q79 (expected Q100)
+  TOEIC-LR-006_LISTENING_P3_P4.json: Part 4: Missing Qs: [80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+  TOEIC-LR-006_READING_P5_P6.json: Part 6: Count: 10 (expected 16)
+  TOEIC-LR-006_READING_P5_P6.json: Part 6: Ends at Q140 (expected Q146)
+  TOEIC-LR-006_READING_P5_P6.json: Part 6: Missing Qs: [141, 142, 143, 144, 145, 146]
+  TOEIC-LR-006_READING_P7.json: Part 7: Count: 34 (expected 54)
+  TOEIC-LR-006_READING_P7.json: Part 7: Ends at Q180 (expected Q200)
+  TOEIC-LR-006_READING_P7.json: Part 7: Missing Qs: [181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-007_READING_P7.json: Part 7: Count: 9 (expected 54)
+  TOEIC-LR-007_READING_P7.json: Part 7: Ends at Q155 (expected Q200)
+  TOEIC-LR-007_READING_P7.json: Part 7: Missing Qs: [156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-008_LISTENING_P3_P4.json: Part 3: Count: 6 (expected 39)
+  TOEIC-LR-008_LISTENING_P3_P4.json: Part 3: Ends at Q37 (expected Q70)
+  TOEIC-LR-008_LISTENING_P3_P4.json: Part 3: Missing Qs: [38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+  TOEIC-LR-008_LISTENING_P3_P4.json: Part 4: Count: 6 (expected 30)
+  TOEIC-LR-008_LISTENING_P3_P4.json: Part 4: Ends at Q76 (expected Q100)
+  TOEIC-LR-008_LISTENING_P3_P4.json: Part 4: Missing Qs: [77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+  TOEIC-LR-008_READING_P7.json: Part 7: Count: 26 (expected 54)
+  TOEIC-LR-008_READING_P7.json: Part 7: Ends at Q172 (expected Q200)
+  TOEIC-LR-008_READING_P7.json: Part 7: Missing Qs: [173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-009_LISTENING_P3_P4.json: Part 3: Count: 6 (expected 39)
+  TOEIC-LR-009_LISTENING_P3_P4.json: Part 3: Ends at Q37 (expected Q70)
+  TOEIC-LR-009_LISTENING_P3_P4.json: Part 3: Missing Qs: [38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+  TOEIC-LR-009_LISTENING_P3_P4.json: Part 4: Count: 6 (expected 30)
+  TOEIC-LR-009_LISTENING_P3_P4.json: Part 4: Ends at Q76 (expected Q100)
+  TOEIC-LR-009_LISTENING_P3_P4.json: Part 4: Missing Qs: [77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+  TOEIC-LR-009_READING_P7.json: Part 7: Count: 25 (expected 54)
+  TOEIC-LR-009_READING_P7.json: Part 7: Ends at Q171 (expected Q200)
+  TOEIC-LR-009_READING_P7.json: Part 7: Missing Qs: [172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+  TOEIC-LR-010_READING_P7.json: Part 7: DUPLICATES: [147, 150]
+  TOEIC-LR-010_READING_P7.json: Part 7: Count: 48 (expected 54)
+  TOEIC-LR-010_READING_P7.json: Part 7: Ends at Q194 (expected Q200)
+  TOEIC-LR-010_READING_P7.json: Part 7: Missing Qs: [195, 196, 197, 198, 199, 200]

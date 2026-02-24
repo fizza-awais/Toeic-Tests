@@ -1,0 +1,845 @@
+{
+  "exam_id": "TOEIC-LR-008",
+  "parts": [
+    {
+      "part_number": 5,
+      "part_name": "Incomplete Sentences",
+      "question_count": 30,
+      "items": [
+        {
+          "question_number": 101,
+          "category": "word_form",
+          "sentence": "The marketing team ------- completed the campaign analysis before the deadline.",
+          "blank_position": "after_adverb",
+          "choices": {
+            "A": "success",
+            "B": "successful",
+            "C": "successfully",
+            "D": "succeed"
+          },
+          "correct_answer": "C",
+          "explanation": "An adverb is needed here to modify the verb 'completed.' 'Successfully' is the correct adverb form.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "marketing",
+            "business_strategy"
+          ]
+        },
+        {
+          "question_number": 102,
+          "category": "vocabulary",
+          "sentence": "The new software update will ------- our security system significantly.",
+          "blank_position": "before_object",
+          "choices": {
+            "A": "enhance",
+            "B": "enhancement",
+            "C": "enhanced",
+            "D": "enhancing"
+          },
+          "correct_answer": "A",
+          "explanation": "'Enhance' is the correct verb to indicate improving the system. The others are incorrect forms for this context.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "technology",
+            "security"
+          ]
+        },
+        {
+          "question_number": 103,
+          "category": "subject_verb_agreement",
+          "sentence": "Either the manager or the assistants ------- responsible for the inventory check.",
+          "blank_position": "before_adjective",
+          "choices": {
+            "A": "is",
+            "B": "are",
+            "C": "being",
+            "D": "be"
+          },
+          "correct_answer": "B",
+          "explanation": "With either/or, the verb agrees with the nearer subject, 'assistants', which is plural.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "retail",
+            "management"
+          ]
+        },
+        {
+          "question_number": 104,
+          "category": "prepositions",
+          "sentence": "The report is due ------- Friday, or you may face a delay in approval.",
+          "blank_position": "before_day",
+          "choices": {
+            "A": "on",
+            "B": "in",
+            "C": "at",
+            "D": "by"
+          },
+          "correct_answer": "D",
+          "explanation": "'By' is used to indicate a deadline, meaning no later than Friday.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "finance",
+            "deadlines"
+          ]
+        },
+        {
+          "question_number": 105,
+          "category": "conjunctions",
+          "sentence": "We will proceed with the plan ------- we receive the necessary approvals.",
+          "blank_position": "before_verb",
+          "choices": {
+            "A": "despite",
+            "B": "unless",
+            "C": "as long as",
+            "D": "although"
+          },
+          "correct_answer": "C",
+          "explanation": "'As long as' indicates the condition needed to proceed with the plan.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "project_management",
+            "approvals"
+          ]
+        },
+        {
+          "question_number": 106,
+          "category": "word_form",
+          "sentence": "His presentation on the new product was very -------.",
+          "blank_position": "after_verb",
+          "choices": {
+            "A": "impression",
+            "B": "impressive",
+            "C": "impress",
+            "D": "impressively"
+          },
+          "correct_answer": "B",
+          "explanation": "An adjective 'impressive' is needed to describe the noun 'presentation'.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "marketing",
+            "presentation"
+          ]
+        },
+        {
+          "question_number": 107,
+          "category": "verb_tense",
+          "sentence": "By the time the meeting -------, the report will have been submitted.",
+          "blank_position": "middle",
+          "choices": {
+            "A": "concludes",
+            "B": "conclude",
+            "C": "concluded",
+            "D": "concluding"
+          },
+          "correct_answer": "A",
+          "explanation": "Present tense 'concludes' fits the structure indicating future completion.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "business_meetings",
+            "reporting"
+          ]
+        },
+        {
+          "question_number": 108,
+          "category": "pronouns",
+          "sentence": "The CEO herself ------- the announcement to the press.",
+          "blank_position": "before_verb",
+          "choices": {
+            "A": "make",
+            "B": "makes",
+            "C": "making",
+            "D": "made"
+          },
+          "correct_answer": "B",
+          "explanation": "Singular verb 'makes' matches the singular subject 'CEO'.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "corporate_communications",
+            "press_release"
+          ]
+        },
+        {
+          "question_number": 109,
+          "category": "comparatives",
+          "sentence": "This year's profits are significantly ------- than last year's.",
+          "blank_position": "before_adjective",
+          "choices": {
+            "A": "high",
+            "B": "higher",
+            "C": "highest",
+            "D": "more high"
+          },
+          "correct_answer": "B",
+          "explanation": "Comparative 'higher' is used to compare profits between two periods.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "finance",
+            "profitability"
+          ]
+        },
+        {
+          "question_number": 110,
+          "category": "vocabulary",
+          "sentence": "The team ------- a detailed analysis of the potential market.",
+          "blank_position": "middle",
+          "choices": {
+            "A": "conducted",
+            "B": "conduct",
+            "C": "conducting",
+            "D": "conducts"
+          },
+          "correct_answer": "A",
+          "explanation": "Past tense 'conducted' matches the context of a completed action.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "market_analysis",
+            "business_strategy"
+          ]
+        },
+        {
+          "question_number": 111,
+          "category": "prepositions",
+          "sentence": "The new policy will be in effect ------- next month.",
+          "blank_position": "before_time",
+          "choices": {
+            "A": "since",
+            "B": "over",
+            "C": "by",
+            "D": "from"
+          },
+          "correct_answer": "D",
+          "explanation": "'From' indicates the starting point in time.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "policy",
+            "implementation"
+          ]
+        },
+        {
+          "question_number": 112,
+          "category": "verb_form",
+          "sentence": "She ------- been preparing for the presentation all week.",
+          "blank_position": "before_verb",
+          "choices": {
+            "A": "has",
+            "B": "have",
+            "C": "having",
+            "D": "had"
+          },
+          "correct_answer": "A",
+          "explanation": "'Has' is the correct auxiliary for the present perfect tense with 'she'.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "presentation",
+            "preparation"
+          ]
+        },
+        {
+          "question_number": 113,
+          "category": "conjunctions",
+          "sentence": "They decided to postpone the event ------- the weather forecast was unfavorable.",
+          "blank_position": "before_clause",
+          "choices": {
+            "A": "so",
+            "B": "and",
+            "C": "since",
+            "D": "although"
+          },
+          "correct_answer": "C",
+          "explanation": "'Since' indicates reason; the event was postponed due to the weather.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "event_planning",
+            "weather"
+          ]
+        },
+        {
+          "question_number": 114,
+          "category": "vocabulary",
+          "sentence": "The director's speech was ------- by all employees.",
+          "blank_position": "middle",
+          "choices": {
+            "A": "applaud",
+            "B": "applauding",
+            "C": "applause",
+            "D": "applauded"
+          },
+          "correct_answer": "D",
+          "explanation": "Past participle 'applauded' fits in passive voice meaning the action was done by employees.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "corporate_events",
+            "employee_engagement"
+          ]
+        },
+        {
+          "question_number": 115,
+          "category": "word_form",
+          "sentence": "The manager provided a ------- explanation of the new policy.",
+          "blank_position": "before_noun",
+          "choices": {
+            "A": "clarity",
+            "B": "clearly",
+            "C": "clearing",
+            "D": "clear"
+          },
+          "correct_answer": "D",
+          "explanation": "An adjective 'clear' is needed to describe the noun 'explanation'.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "policy",
+            "communication"
+          ]
+        },
+        {
+          "question_number": 116,
+          "category": "subject_verb_agreement",
+          "sentence": "Neither the CEO nor the board members ------- satisfied with the proposal.",
+          "blank_position": "before_adjective",
+          "choices": {
+            "A": "is",
+            "B": "are",
+            "C": "was",
+            "D": "were"
+          },
+          "correct_answer": "B",
+          "explanation": "The verb agrees with the nearer subject 'board members' which is plural.",
+          "difficulty": "hard",
+          "topic_tags": [
+            "corporate_management",
+            "decision_making"
+          ]
+        },
+        {
+          "question_number": 117,
+          "category": "comparatives",
+          "sentence": "This version of the product is much ------- than the previous one.",
+          "blank_position": "before_adjective",
+          "choices": {
+            "A": "good",
+            "B": "better",
+            "C": "best",
+            "D": "well"
+          },
+          "correct_answer": "B",
+          "explanation": "Comparative 'better' is used to compare two things.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "product_development",
+            "comparison"
+          ]
+        },
+        {
+          "question_number": 118,
+          "category": "pronouns",
+          "sentence": "Each of the employees must submit ------- timesheet by Friday.",
+          "blank_position": "before_noun",
+          "choices": {
+            "A": "his or her",
+            "B": "their",
+            "C": "its",
+            "D": "our"
+          },
+          "correct_answer": "A",
+          "explanation": "'His or her' is used for singular agreement with 'each'.",
+          "difficulty": "hard",
+          "topic_tags": [
+            "human_resources",
+            "timesheets"
+          ]
+        },
+        {
+          "question_number": 119,
+          "category": "vocabulary",
+          "sentence": "The committee will ------- the results of the survey next week.",
+          "blank_position": "middle",
+          "choices": {
+            "A": "announce",
+            "B": "announced",
+            "C": "announces",
+            "D": "announcing"
+          },
+          "correct_answer": "A",
+          "explanation": "Future action 'will announce' requires the base form of the verb.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "surveys",
+            "announcements"
+          ]
+        },
+        {
+          "question_number": 120,
+          "category": "prepositions",
+          "sentence": "The workshop is scheduled to begin ------- 10 a.m.",
+          "blank_position": "before_time",
+          "choices": {
+            "A": "on",
+            "B": "at",
+            "C": "in",
+            "D": "by"
+          },
+          "correct_answer": "B",
+          "explanation": "'At' is used to specify a particular time.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "workshops",
+            "scheduling"
+          ]
+        },
+        {
+          "question_number": 121,
+          "category": "conjunctions",
+          "sentence": "The project will continue ------- funding is approved.",
+          "blank_position": "before_verb",
+          "choices": {
+            "A": "while",
+            "B": "if",
+            "C": "because",
+            "D": "although"
+          },
+          "correct_answer": "B",
+          "explanation": "'If' indicates a condition that must be met to continue.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "project_management",
+            "funding"
+          ]
+        },
+        {
+          "question_number": 122,
+          "category": "verb_form",
+          "sentence": "The contractor ------- to complete the work by the deadline.",
+          "blank_position": "before_infinitive",
+          "choices": {
+            "A": "agree",
+            "B": "agrees",
+            "C": "agreed",
+            "D": "agreeing"
+          },
+          "correct_answer": "C",
+          "explanation": "Past tense 'agreed' fits the context of a past commitment.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "contracts",
+            "deadlines"
+          ]
+        },
+        {
+          "question_number": 123,
+          "category": "pronouns",
+          "sentence": "Many of the students said ------- enjoyed the lecture.",
+          "blank_position": "before_verb",
+          "choices": {
+            "A": "they",
+            "B": "he",
+            "C": "it",
+            "D": "we"
+          },
+          "correct_answer": "A",
+          "explanation": "Plural pronoun 'they' matches the plural noun 'students'.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "education",
+            "lectures"
+          ]
+        },
+        {
+          "question_number": 124,
+          "category": "comparatives",
+          "sentence": "The new apartment is not only larger but also -------.",
+          "blank_position": "after_conjunction",
+          "choices": {
+            "A": "more expensive",
+            "B": "expensive",
+            "C": "most expensive",
+            "D": "expensively"
+          },
+          "correct_answer": "A",
+          "explanation": "Comparative 'more expensive' fits with 'larger' in a parallel structure.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "real_estate",
+            "comparisons"
+          ]
+        },
+        {
+          "question_number": 125,
+          "category": "word_form",
+          "sentence": "The results of the study were ------- interesting to the researchers.",
+          "blank_position": "before_adjective",
+          "choices": {
+            "A": "particular",
+            "B": "particularly",
+            "C": "particularity",
+            "D": "particulars"
+          },
+          "correct_answer": "B",
+          "explanation": "Adverb 'particularly' modifies the adjective 'interesting'.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "research",
+            "findings"
+          ]
+        },
+        {
+          "question_number": 126,
+          "category": "vocabulary",
+          "sentence": "The board of directors ------- the proposal at the last meeting.",
+          "blank_position": "middle",
+          "choices": {
+            "A": "rejected",
+            "B": "rejecting",
+            "C": "rejects",
+            "D": "reject"
+          },
+          "correct_answer": "A",
+          "explanation": "Past tense 'rejected' matches the context of an action that has already occurred.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "business_decisions",
+            "meetings"
+          ]
+        },
+        {
+          "question_number": 127,
+          "category": "prepositions",
+          "sentence": "The new regulations come into effect ------- July 1st.",
+          "blank_position": "before_date",
+          "choices": {
+            "A": "in",
+            "B": "at",
+            "C": "on",
+            "D": "by"
+          },
+          "correct_answer": "C",
+          "explanation": "'On' is used to specify a date.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "regulations",
+            "implementation"
+          ]
+        },
+        {
+          "question_number": 128,
+          "category": "verb_tense",
+          "sentence": "The manager ------- the team that the deadline had been extended.",
+          "blank_position": "before_clause",
+          "choices": {
+            "A": "inform",
+            "B": "informed",
+            "C": "informing",
+            "D": "informs"
+          },
+          "correct_answer": "B",
+          "explanation": "Past tense 'informed' fits the context of a past action.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "communication",
+            "deadlines"
+          ]
+        },
+        {
+          "question_number": 129,
+          "category": "conjunctions",
+          "sentence": "She arrived early ------- she could help set up the event.",
+          "blank_position": "before_clause",
+          "choices": {
+            "A": "so",
+            "B": "and",
+            "C": "because",
+            "D": "although"
+          },
+          "correct_answer": "A",
+          "explanation": "'So' indicates purpose; arriving early was to help set up.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "event_planning",
+            "time_management"
+          ]
+        },
+        {
+          "question_number": 130,
+          "category": "subject_verb_agreement",
+          "sentence": "A number of issues ------- raised during the meeting.",
+          "blank_position": "before_verb",
+          "choices": {
+            "A": "was",
+            "B": "is",
+            "C": "were",
+            "D": "being"
+          },
+          "correct_answer": "C",
+          "explanation": "'A number of' takes a plural verb, so 'were' is correct.",
+          "difficulty": "hard",
+          "topic_tags": [
+            "business_meetings",
+            "problem_solving"
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 6,
+      "part_name": "Text Completion",
+      "question_count": 16,
+      "text_sets": [
+        {
+          "text_number": 1,
+          "text_type": "email",
+          "text_with_blanks": "To: All Staff\nFrom: HR Department\nSubject: Updated Parking Policy\n\nDear colleagues,\n\nWe are writing to inform you of changes to our parking policy that will take _______(131) on March 1st. Due to the ongoing construction of the new office wing, the number of available parking spaces will be _______(132) reduced.\n\nStarting next month, employees who wish to use the parking garage must register their vehicles through the online portal. _______(133) Please note that priority will be given to employees who carpool.\n\nWe understand this may cause some _______(134), and we appreciate your patience during the construction period.\n\nBest regards,\nHR Department",
+          "questions": [
+            {
+              "question_number": 131,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "effect",
+                "B": "effort",
+                "C": "offer",
+                "D": "affect"
+              },
+              "correct_answer": "A",
+              "explanation": "The phrase 'take effect' means to become operational. 'Take effort/offer/affect' are not standard English collocations.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 132,
+              "blank_type": "grammar_word_form",
+              "choices": {
+                "A": "signify",
+                "B": "significant",
+                "C": "significantly",
+                "D": "significance"
+              },
+              "correct_answer": "C",
+              "explanation": "An adverb is needed to modify the verb 'reduced'. 'Significantly' (adverb) correctly modifies the past participle.",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 133,
+              "blank_type": "sentence_insertion",
+              "choices": {
+                "A": "The construction project is expected to be completed by December.",
+                "B": "Registration will be available starting February 15th.",
+                "C": "Our company was founded over twenty years ago.",
+                "D": "The parking garage has three levels."
+              },
+              "correct_answer": "B",
+              "explanation": "This sentence logically follows the statement about registering vehicles through the portal by providing the specific start date for registration. A is about construction (off-topic at this point). C is completely unrelated. D is irrelevant detail.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 134,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "inconvenience",
+                "B": "incidence",
+                "C": "independence",
+                "D": "intelligence"
+              },
+              "correct_answer": "A",
+              "explanation": "'Inconvenience' fits the context of apologizing for difficulty caused by parking changes. The expression 'cause some inconvenience' is a standard business phrase.",
+              "difficulty": "easy"
+            }
+          ],
+          "topic_tags": [
+            "workplace_policy",
+            "parking",
+            "email_communication"
+          ]
+        },
+        {
+          "text_number": 2,
+          "text_type": "memo",
+          "text_with_blanks": "MEMO\nTo: All Department Heads\nFrom: CEO\nSubject: Annual Performance Review Process\n\nAs we approach the end of the fiscal year, it's time to begin our annual performance review process. All department heads are required to submit their evaluations by the end of March. Evaluations should be based on the criteria outlined in the performance review guidelines _______(135). For convenience, the guidelines have been attached to this memo.\n\nTo ensure a fair and thorough review, please allot enough time to assess each team member's contributions _______(136). We have improved our feedback template _______(137) to streamline the process.\n\nPlease contact HR if you have any questions about the review criteria or submission process. _______(138), we look forward to your cooperation in making this review a success.\n\nBest,\nCEO",
+          "questions": [
+            {
+              "question_number": 135,
+              "blank_type": "sentence_insertion",
+              "choices": {
+                "A": "The reviews should highlight recent achievements.",
+                "B": "This process is crucial for our company growth.",
+                "C": "We are counting on each of you to participate.",
+                "D": "These can be found on our intranet site."
+              },
+              "correct_answer": "D",
+              "explanation": "Since the guidelines are mentioned and attached, stating they can also be found on the intranet complements the information flow.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 136,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "accordingly",
+                "B": "consistently",
+                "C": "individually",
+                "D": "together"
+              },
+              "correct_answer": "C",
+              "explanation": "'Individually' fits as each team member's contributions need to be assessed separately.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 137,
+              "blank_type": "grammar_word_form",
+              "choices": {
+                "A": "further",
+                "B": "furthered",
+                "C": "furthering",
+                "D": "furthermore"
+              },
+              "correct_answer": "A",
+              "explanation": "'Further' as an adverb means to provide additional improvement to the template.",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 138,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "Conclusively",
+                "B": "Ultimately",
+                "C": "Immediately",
+                "D": "Thankfully"
+              },
+              "correct_answer": "B",
+              "explanation": "'Ultimately' is used to indicate the final aspect of the memo, leading to cooperation and success.",
+              "difficulty": "easy"
+            }
+          ],
+          "topic_tags": [
+            "performance_review",
+            "corporate_communication",
+            "human_resources"
+          ]
+        },
+        {
+          "text_number": 3,
+          "text_type": "advertisement",
+          "text_with_blanks": "SALE ANNOUNCEMENT\n\nJoin us for our annual summer sale at Main Street Department Store! Starting July 1st, enjoy discounts of up to 50% on selected items throughout the store. Our sale includes the latest fashion trends, electronics, and home goods. Be sure to visit our website to view the sale catalog and _______(139). Don't miss out on our in-store events, including live demonstrations and prize giveaways!\n\nFor online shoppers, we offer free shipping on all orders over $50. To make the most of this sale, we recommend signing up for our newsletter _______(140). Our store hours during the sale will be extended: Monday to Saturday, 9 AM to 9 PM, and Sunday, 11 AM to 6 PM.\n\nWe look forward to welcoming you and _______(141) your shopping experience at Main Street Department Store. This sale will end on July 31st, so hurry in!\n\n_________(142), visit our customer service desk or call us if you have any questions.\n\nHappy shopping!",
+          "questions": [
+            {
+              "question_number": 139,
+              "blank_type": "sentence_insertion",
+              "choices": {
+                "A": "see what's in store for you.",
+                "B": "get additional coupons.",
+                "C": "find a map to our location.",
+                "D": "read our fashion blog."
+              },
+              "correct_answer": "A",
+              "explanation": "The catalog is mentioned first, so 'see what's in store for you' logically continues the flow about viewing items.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 140,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "currently",
+                "B": "eventually",
+                "C": "immediately",
+                "D": "regularly"
+              },
+              "correct_answer": "D",
+              "explanation": "'Regularly' fits as the newsletter is ongoing, providing continual updates.",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 141,
+              "blank_type": "grammar_word_form",
+              "choices": {
+                "A": "enhance",
+                "B": "enhancing",
+                "C": "enhanced",
+                "D": "enhancement"
+              },
+              "correct_answer": "A",
+              "explanation": "Verb 'enhance' completes the phrase about improving shopping experiences.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 142,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "Once",
+                "B": "Furthermore",
+                "C": "Similarly",
+                "D": "Finally"
+              },
+              "correct_answer": "D",
+              "explanation": "'Finally' is appropriate for concluding the advertisement's details with contact information.",
+              "difficulty": "easy"
+            }
+          ],
+          "topic_tags": [
+            "retail",
+            "promotion",
+            "customer_service"
+          ]
+        },
+        {
+          "text_number": 4,
+          "text_type": "article",
+          "text_with_blanks": "TECHNOLOGY ADVANCEMENT IN BUSINESS\n\nIn recent years, technology has drastically reshaped the business landscape. Companies are leveraging artificial intelligence and big data to improve efficiency and customer experience. One of the key benefits of adopting new technologies is the ability to gather and analyze vast amounts of information quickly. This capability allows businesses to make data-driven decisions that were once impossible. _______(143).\n\nAdditionally, technology has enabled remote work to become more feasible and widespread. Tools like video conferencing and project management software have minimized the need for physical presence in the workplace. As a result, companies can expand their talent pools and offer employees more flexibility. However, with these advancements come challenges, such as maintaining cybersecurity and managing remote teams effectively.\n\nTo stay competitive, businesses must continue to invest in technology and innovate their processes. _______(144), staying informed about emerging trends is crucial for long-term success.\n\n_________(145) adopting these technologies can be costly, the return on investment often justifies the expenditure. _______(146), companies that fail to adapt risk falling behind their more tech-savvy competitors.",
+          "questions": [
+            {
+              "question_number": 143,
+              "blank_type": "sentence_insertion",
+              "choices": {
+                "A": "Many companies are hesitant to adopt these changes.",
+                "B": "This has led to a significant rise in revenue for many businesses.",
+                "C": "As technology evolves, so do consumer expectations.",
+                "D": "Such innovations require substantial financial investment."
+              },
+              "correct_answer": "B",
+              "explanation": "The previous sentence discusses decisions and benefits, leading to financial gain logically fits.",
+              "difficulty": "hard"
+            },
+            {
+              "question_number": 144,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "Therefore",
+                "B": "Nevertheless",
+                "C": "Subsequently",
+                "D": "However"
+              },
+              "correct_answer": "A",
+              "explanation": "'Therefore' is logical, suggesting a natural conclusion to the need for innovation.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 145,
+              "blank_type": "grammar_word_form",
+              "choices": {
+                "A": "Although",
+                "B": "Even",
+                "C": "Despite",
+                "D": "When"
+              },
+              "correct_answer": "A",
+              "explanation": "'Although' introduces contrast between cost and benefit.",
+              "difficulty": "hard"
+            },
+            {
+              "question_number": 146,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "Moreover",
+                "B": "Therefore",
+                "C": "Consequently",
+                "D": "Conversely"
+              },
+              "correct_answer": "C",
+              "explanation": "'Consequently' indicates a result of the failure to adapt.",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "technology",
+            "innovation",
+            "business_strategy"
+          ]
+        }
+      ]
+    }
+  ]
+}

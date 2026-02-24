@@ -1,0 +1,286 @@
+{
+  "exam_id": "TOEIC-LR-001",
+  "part": 7,
+  "total_questions": 54,
+  "passages": [
+    {
+      "passage_set_number": 1,
+      "passage_type": "single",
+      "text_type": "email",
+      "passage": "From: David Chen <d.chen@meridiantech.com>\nTo: All Department Heads\nSubject: Q3 Budget Review Meeting\nDate: September 5\n\nDear colleagues,\n\nI would like to remind you that our quarterly budget review meeting is scheduled for September 12 at 2:00 P.M. in Conference Room A. Each department head is expected to prepare a brief presentation summarizing their Q3 expenditures and any projected adjustments for Q4.\n\nPlease submit your presentation slides to my assistant, Laura Martinez, by September 10 so that she can compile them into a single file for the meeting.\n\nAdditionally, if you have any requests for additional budget allocation, please include a written justification document. We will have limited time for discussion, so concise submissions are appreciated.\n\nThank you for your cooperation.\n\nBest regards,\nDavid Chen\nChief Financial Officer",
+      "questions": [
+        {
+          "question_number": 147,
+          "question_text": "What is the purpose of the email?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a new department head",
+            "B": "To remind staff about an upcoming meeting",
+            "C": "To request a budget increase",
+            "D": "To share quarterly financial results"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The purpose of the email is to remind staff about an upcoming budget review meeting. This is explicitly stated in the first sentence."
+            },
+            "distractor_analysis": {
+              "A": "The email does not announce a new department head.",
+              "C": "The email mentions budget requests but does not directly request an increase.",
+              "D": "The email does not share financial results."
+            },
+            "skill_tested": "Identifying main purpose",
+            "tip": "Focus on the main topic introduced in the first paragraph to determine the purpose."
+          }
+        },
+        {
+          "question_number": 148,
+          "question_text": "What are department heads asked to do by September 10?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Submit a budget request",
+            "B": "Attend a training session",
+            "C": "Send their presentation slides",
+            "D": "Complete a quarterly report"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Department heads are asked to send their presentation slides to Laura Martinez by September 10."
+            },
+            "distractor_analysis": {
+              "A": "While budget requests are mentioned, they are not due by September 10.",
+              "B": "No training session is mentioned.",
+              "D": "The email does not ask for a quarterly report."
+            },
+            "skill_tested": "Identifying specific details",
+            "tip": "Check the due dates and specific tasks mentioned in the email."
+          }
+        },
+        {
+          "question_number": 149,
+          "question_text": "Who is Laura Martinez?",
+          "question_type": "inference",
+          "choices": {
+            "A": "A department head",
+            "B": "The CEO of the company",
+            "C": "Mr. Chen's assistant",
+            "D": "A new employee"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Laura Martinez is referred to as Mr. Chen’s assistant, indicating her role in compiling the presentations."
+            },
+            "distractor_analysis": {
+              "A": "The email does not mention Laura as a department head.",
+              "B": "There is no mention of her being the CEO.",
+              "D": "Her role as an assistant is specified, not as a new employee."
+            },
+            "skill_tested": "Inference",
+            "tip": "Look at how individuals are referenced in emails to infer their roles."
+          }
+        }
+      ],
+      "topic_tags": [
+        "finance",
+        "meetings",
+        "corporate_communication"
+      ]
+    },
+    {
+      "passage_set_number": 2,
+      "passage_type": "single",
+      "text_type": "advertisement",
+      "passage": "Save Big on Your Next Purchase at Tech Haven!\nThis weekend only, enjoy discounts up to 50% on selected electronics. From laptops and tablets to headphones and smartwatches, find the best deals at Tech Haven. Visit our store at 123 Elm Street or shop online at techhaven.com. Plus, receive a free gift with purchases over $200. Offer valid through Sunday, March 15.\nDon’t miss out on these amazing savings!\nTech Haven — Your Technology Destination",
+      "questions": [
+        {
+          "question_number": 150,
+          "question_text": "What is being advertised?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "A new product line at Tech Haven",
+            "B": "A clearance sale on electronic gadgets",
+            "C": "Discounts on electronic repairs",
+            "D": "A new store opening"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The advertisement is promoting discounts up to 50% on selected electronics, which indicates a sale."
+            },
+            "distractor_analysis": {
+              "A": "The ad does not mention a new product line.",
+              "C": "There is no mention of discounts on repairs, just on purchases.",
+              "D": "The ad does not discuss a new store opening."
+            },
+            "skill_tested": "Identifying main purpose",
+            "tip": "Look for keywords that describe the overall message or promotion."
+          }
+        },
+        {
+          "question_number": 151,
+          "question_text": "What extra benefit do customers receive with purchases over $200?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Free delivery",
+            "B": "Extended warranty",
+            "C": "A free gift",
+            "D": "Membership discount"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The ad states that customers receive a free gift with purchases over $200."
+            },
+            "distractor_analysis": {
+              "A": "Free delivery is not mentioned.",
+              "B": "There is no mention of an extended warranty.",
+              "D": "Membership discounts are not discussed."
+            },
+            "skill_tested": "Identifying specific details",
+            "tip": "Pay attention to the conditions attached to promotional offers."
+          }
+        },
+        {
+          "question_number": 152,
+          "question_text": "Where can customers benefit from the offer?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Only at the Elm Street store",
+            "B": "Only online",
+            "C": "Both at the store and online",
+            "D": "Only at select locations"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The advertisement mentions that the discounts are available both at the Elm Street store and online."
+            },
+            "distractor_analysis": {
+              "A": "The ad allows for online shopping as well.",
+              "B": "The store location is included in the offer.",
+              "D": "Select locations are not specified; both options are available."
+            },
+            "skill_tested": "Identifying specific details",
+            "tip": "Identify where services or offers apply by noting locations or modes specified."
+          }
+        }
+      ],
+      "topic_tags": [
+        "retail",
+        "sales",
+        "advertising"
+      ]
+    },
+    {
+      "passage_set_number": 3,
+      "passage_type": "double",
+      "passages": [
+        {
+          "text_type": "job_advertisement",
+          "text": "Position: Senior Software Developer\nCompany: Apex Solutions\nLocation: San Francisco, CA\n\nApex Solutions is seeking an experienced Senior Software Developer to join our dynamic team. The ideal candidate will have at least 5 years of experience in software development, with a strong background in Java and Python. Responsibilities include designing, developing, and maintaining software solutions. Competitive salary and benefits package provided.\n\nTo apply, please submit your resume and cover letter to careers@apexsolutions.com by March 20."
+        },
+        {
+          "text_type": "cover_letter",
+          "text": "To Whom It May Concern,\n\nI am writing to express my interest in the Senior Software Developer position advertised by Apex Solutions. With over six years of experience in software development, including extensive use of Java and Python, I am excited by the opportunity to contribute to your team.\n\nIn my previous role at Tech Innovations, I successfully led a team of developers to create a new platform that improved operational efficiency by 30%.\n\nI have attached my resume for your consideration and look forward to discussing my application in detail.\n\nThank you for your time and consideration.\n\nSincerely,\nEmily Roberts"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 153,
+          "question_text": "What position is being advertised?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Junior Developer",
+            "B": "Project Manager",
+            "C": "Senior Software Developer",
+            "D": "Database Administrator"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The job ad clearly states the position is for a Senior Software Developer."
+            },
+            "distractor_analysis": {
+              "A": "The ad specifies a senior role, not junior.",
+              "B": "Project Manager is not the position advertised.",
+              "D": "Database Administrator is not mentioned."
+            },
+            "skill_tested": "Understanding job advertisements",
+            "tip": "Focus on the job title and key responsibilities listed."
+          }
+        },
+        {
+          "question_number": 154,
+          "question_text": "What does the applicant emphasize as relevant experience?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Leading international projects",
+            "B": "Developing marketing strategies",
+            "C": "Using Java and Python",
+            "D": "Managing HR operations"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The cover letter highlights the applicant's extensive use of Java and Python as relevant experience."
+            },
+            "distractor_analysis": {
+              "A": "International projects are not mentioned.",
+              "B": "The focus is on technical skills, not marketing.",
+              "D": "HR operations are unrelated to the position."
+            },
+            "skill_tested": "Analyzing cover letters for key qualifications",
+            "tip": "Note the skills or experiences that match the job requirements."
+          }
+        },
+        {
+          "question_number": 155,
+          "question_text": "What requirement in Text 1 does the applicant address in Text 2?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "Location preference",
+            "B": "Experience in Java and Python",
+            "C": "Team leadership skills",
+            "D": "Availability to start immediately"
+          },
+          "correct_answer": "B",
+          "difficulty": "hard",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The job ad requires experience in Java and Python, which the applicant confirms in the cover letter."
+            },
+            "distractor_analysis": {
+              "A": "Location is not discussed as part of the applicant’s qualifications.",
+              "C": "While leadership is mentioned, it's not a requirement in the ad.",
+              "D": "Immediate availability is not addressed."
+            },
+            "skill_tested": "Cross-text referencing",
+            "tip": "Look for direct matches of skills or experiences between the job ad and application."
+          }
+        }
+      ],
+      "topic_tags": [
+        "employment",
+        "software_development"
+      ]
+    }
+  ],
+  "topic_domains": [
+    "finance",
+    "retail",
+    "employment"
+  ]
+}

@@ -1,0 +1,231 @@
+=== LISTENING_P3_P4 ===
+Section 0: part=3, keys=['part', 'questions']
+  questions count: 13
+  q[0] keys: ['audio_direction', 'conversation_number', 'conversation_script', 'graphic_description', 'graphic_type', 'has_graphic', 'questions', 'speaker_count', 'topic_tags']
+  q[0] part: ?
+  Type: conversation
+  q[0] speaker_count: 2
+  q[0] has questions sub-array: True
+  q[0].questions count: 3
+  q[0].questions[0] keys: ['choices', 'correct_answer', 'difficulty', 'question_number', 'question_text', 'question_type']
+Section 1: part=4, keys=['part', 'questions']
+  questions count: 10
+  q[0] keys: ['audio_direction', 'has_graphic', 'questions', 'talk_number', 'talk_script', 'talk_type', 'topic_tags']
+  q[0] part: ?
+  Type: talk
+  q[0].questions count: 3
+  q[0].questions[0] keys: ['choices', 'correct_answer', 'difficulty', 'question_number', 'question_text', 'question_type']
+
+=== READING_P7 ===
+Top keys: ['exam_id', 'part', 'total_questions', 'single_passages', 'double_passages', 'triple_passages', 'feedback_bundle', 'metadata']
+
+  single_passages: count=10
+  item[0] keys: ['passage', 'passage_set_number', 'passage_type', 'questions', 'text_type', 'topic_tags']
+  item[0].questions count: 3
+  item[0].questions[0] keys: ['choices', 'correct_answer', 'difficulty', 'question_number', 'question_text', 'question_type']
+
+  double_passages: count=2
+  item[0] keys: ['passage_set_number', 'passage_type', 'passages', 'questions']
+  item[0].questions count: 5
+  item[0].questions[0] keys: ['choices', 'correct_answer', 'difficulty', 'question_number', 'question_text', 'question_type', 'source']
+  item[0].passages count: 2
+  item[0].passages[0] keys: ['label', 'text', 'text_type']
+
+  triple_passages: count=3
+  item[0] keys: ['passage_set_number', 'passage_type', 'passages', 'questions']
+  item[0].questions count: 5
+  item[0].questions[0] keys: ['choices', 'correct_answer', 'difficulty', 'question_number', 'question_text', 'question_type', 'source']
+  item[0].passages count: 3
+  item[0].passages[0] keys: ['label', 'text', 'text_type']
+
+
+=== SAMPLE Part 3 conversation (first item) ===
+{
+  "conversation_number": 1,
+  "speaker_count": 2,
+  "has_graphic": true,
+  "graphic_type": "schedule",
+  "graphic_description": "[TABLE: Weekly Restaurant Reservations showing Monday to Friday, each day with time slots filled or available]",
+  "conversation_script": [
+    {
+      "speaker": "F",
+      "text": "Hello, I'd like to make a reservation for dinner on Thursday."
+    },
+    {
+      "speaker": "M",
+      "text": "Certainly. Let me check our availability. How many people will be in your party?"
+    },
+    {
+      "speaker": "F",
+      "text": "There will be four of us."
+    },
+    {
+      "speaker": "M",
+      "text": "We have an opening at 7 PM and another at 8:30 PM."
+    },
+    {
+      "speaker": "F",
+      "text": "7 PM works perfect for us. Can you please reserve a table?"
+    },
+    {
+      "speaker": "M",
+      "text": "Certainly. Your reservation is confirmed for 7 PM on Thursday."
+    }
+  ],
+  "questions": [
+    {
+      "question_number": 32,
+      "question_text": "What is the woman calling about?",
+      "question_type": "main_idea",
+      "choices": {
+        "A": "Booking a hotel room",
+        "B": "Making a dinner reservation",
+        "C": "Changing a flight schedule",
+        "D": "Requesting a catalog"
+      },
+      "correct_answer": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question_number": 33,
+      "question_text": "Look at the graphic. What time is the reservation made for?",
+      "question_type": "graphic_reference",
+      "choices": {
+        "A": "6:00 PM",
+        "B": "7:00 PM",
+        "C": "8:30 PM",
+        "D": "9:00 PM"
+      },
+      "correct_answer": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question_number": 34,
+      "question_text": "How many people will be in the party?",
+      "question_type": "specific_detail",
+      "choices": {
+        "A": "Two",
+        "B": "Three",
+        "C": "Four",
+        "D": "Five"
+      },
+      "correct_answer": "C",
+      "difficulty": "easy"
+    }
+  ],
+  "topi
+
+
+=== SAMPLE Part 4 talk (first item) ===
+{
+  "talk_number": 1,
+  "talk_type": "announcement",
+  "has_graphic": false,
+  "talk_script": "Good morning, everyone. This is a reminder that the company picnic will be held this Saturday at the Riverside Park. We have arranged for several activities including a barbecue, games, and a raffle draw. Please remember to bring your family and your picnic gear. For those who have not yet signed up, please do so by the end of today. We hope to see you all there for a day of fun and relaxation.",
+  "questions": [
+    {
+      "question_number": 71,
+      "question_text": "What event is being announced?",
+      "question_type": "main_purpose",
+      "choices": {
+        "A": "A team meeting",
+        "B": "A corporate seminar",
+        "C": "A company picnic",
+        "D": "A training session"
+      },
+      "correct_answer": "C",
+      "difficulty": "easy"
+    },
+    {
+      "question_number": 72,
+      "question_text": "Where will the event take place?",
+      "question_type": "specific_detail",
+      "choices": {
+        "A": "At the company headquarters",
+        "B": "In the city park",
+        "C": "At a local restaurant",
+        "D": "In the office cafeteria"
+      },
+      "correct_answer": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question_number": 73,
+      "question_text": "What are employees reminded to bring?",
+      "question_type": "specific_detail",
+      "choices": {
+        "A": "Meeting notes",
+        "B": "Picnic gear",
+        "C": "Office supplies",
+        "D": "Laptop computers"
+      },
+      "correct_answer": "B",
+      "difficulty": "medium"
+    }
+  ],
+  "topic_tags": [
+    "events",
+    "announcements",
+    "corporate_communication"
+  ],
+  "audio_direction": {
+    "speaker": {
+      "gender": "female",
+      "accent": "American",
+      "role": "HR_manager"
+    },
+    "pace": "clear_moderate",
+    "total_duration_seconds": 42
+  }
+}
+
+
+=== SAMPLE Part 7 single passage (first item) ===
+{
+  "passage_set_number": 1,
+  "passage_type": "single",
+  "text_type": "email",
+  "passage": "From: Sarah Mitchell <s.mitchell@greenfieldtech.com>\\nTo: Marketing Team\\nSubject: Quarterly Review Meeting\\nDate: March 15\\n\\nDear Team,\\n\\nI hope this message finds you well. Please be reminded that our quarterly marketing review meeting is scheduled for March 22 at 3:00 P.M. in Conference Room B. We will discuss the performance of our recent campaigns and plan for the upcoming quarter. Kindly prepare a brief presentation summarizing your department's activities and key achievements.\\n\\nPlease confirm your attendance by responding to this email by Friday, March 18.\\n\\nBest regards,\\nSarah Mitchell\\nMarketing Manager",
+  "questions": [
+    {
+      "question_number": 147,
+      "question_text": "What is the main purpose of the email?",
+      "question_type": "main_purpose",
+      "choices": {
+        "A": "To announce a new marketing campaign",
+        "B": "To remind the team about a meeting",
+        "C": "To introduce a new team member",
+        "D": "To provide feedback on a project"
+      },
+      "correct_answer": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question_number": 148,
+      "question_text": "What are team members asked to do by March 18?",
+      "question_type": "specific_detail",
+      "choices": {
+        "A": "Submit a quarterly report",
+        "B": "Confirm their attendance",
+        "C": "Complete a project",
+        "D": "Prepare a marketing plan"
+      },
+      "correct_answer": "B",
+      "difficulty": "easy"
+    },
+    {
+      "question_number": 149,
+      "question_text": "Where will the meeting take place?",
+      "question_type": "specific_detail",
+      "choices": {
+        "A": "Conference Room A",
+        "B": "Conference Room B",
+        "C": "The main auditorium",
+        "D": "The company cafeteria"
+      },
+      "correct_answer": "B",
+      "difficulty": "easy"
+    }
+  ],
+  "topic_tags": [
+    "corporate_communica

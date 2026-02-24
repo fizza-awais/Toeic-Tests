@@ -1,0 +1,767 @@
+{
+  "exam_id": "TOEIC-LR-001",
+  "sections": [
+    {
+      "part_number": 5,
+      "part_name": "Incomplete Sentences",
+      "question_count": 30,
+      "questions": [
+        {
+          "question_number": 101,
+          "category": "vocabulary",
+          "sentence": "The new software update will ------- our system's efficiency by 20%.",
+          "choices": {
+            "A": "decrease",
+            "B": "improve",
+            "C": "resolve",
+            "D": "affect"
+          },
+          "correct_answer": "B",
+          "explanation": "The word 'improve' fits the context of increasing or enhancing efficiency. 'Decrease' would lower efficiency, 'resolve' is not applicable here, and 'affect' is too general.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "technology",
+            "software"
+          ]
+        },
+        {
+          "question_number": 102,
+          "category": "word_form",
+          "sentence": "The manager requested a ------- report on the project's progress.",
+          "choices": {
+            "A": "detail",
+            "B": "detailing",
+            "C": "detailed",
+            "D": "details"
+          },
+          "correct_answer": "C",
+          "explanation": "'Detailed' is the correct adjective form needed to modify 'report'. 'Detail' is a noun, 'detailing' is a verb form, and 'details' is a plural noun.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "business",
+            "project_management"
+          ]
+        },
+        {
+          "question_number": 103,
+          "category": "verb_tense",
+          "sentence": "By the time the team arrives, the presentation ------- ready.",
+          "choices": {
+            "A": "is",
+            "B": "will be",
+            "C": "was",
+            "D": "has been"
+          },
+          "correct_answer": "B",
+          "explanation": "The future perfect tense 'will be' is needed to show that the presentation will be ready by a future point in time.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "business",
+            "meetings"
+          ]
+        },
+        {
+          "question_number": 104,
+          "category": "prepositions",
+          "sentence": "Please submit the completed form ------- Thursday.",
+          "choices": {
+            "A": "on",
+            "B": "by",
+            "C": "in",
+            "D": "at"
+          },
+          "correct_answer": "B",
+          "explanation": "'By' is used to indicate a deadline. 'On' refers to a specific day, 'in' refers to a time period, and 'at' is used for specific times.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "administration",
+            "deadlines"
+          ]
+        },
+        {
+          "question_number": 105,
+          "category": "conjunctions",
+          "sentence": "She received a promotion ------- she demonstrated exceptional performance.",
+          "choices": {
+            "A": "because",
+            "B": "although",
+            "C": "unless",
+            "D": "despite"
+          },
+          "correct_answer": "A",
+          "explanation": "'Because' shows cause and effect, indicating the reason for the promotion. 'Although' and 'despite' are used to show contrast, and 'unless' indicates condition.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "human_resources",
+            "performance"
+          ]
+        },
+        {
+          "question_number": 106,
+          "category": "subject_verb_agreement",
+          "sentence": "The number of participants ------- increased since last year.",
+          "choices": {
+            "A": "has",
+            "B": "have",
+            "C": "is",
+            "D": "are"
+          },
+          "correct_answer": "A",
+          "explanation": "'The number' is a singular subject, so it requires the singular verb 'has'. 'Have', 'is', and 'are' do not agree in number.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "statistics",
+            "events"
+          ]
+        },
+        {
+          "question_number": 107,
+          "category": "comparatives",
+          "sentence": "This quarter's sales figures are ------- than the previous quarter's.",
+          "choices": {
+            "A": "good",
+            "B": "better",
+            "C": "best",
+            "D": "more good"
+          },
+          "correct_answer": "B",
+          "explanation": "The comparative form 'better' is appropriate when comparing two things. 'Good' is the base form, 'best' is the superlative form, and 'more good' is incorrect.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "sales",
+            "analysis"
+          ]
+        },
+        {
+          "question_number": 108,
+          "category": "pronouns",
+          "sentence": "Neither the manager nor the staff members have submitted ------- reports.",
+          "choices": {
+            "A": "their",
+            "B": "his",
+            "C": "its",
+            "D": "our"
+          },
+          "correct_answer": "A",
+          "explanation": "With 'neither...nor', the pronoun should agree with the nearer subject, which is plural ('staff members'), so 'their' is correct.",
+          "difficulty": "hard",
+          "topic_tags": [
+            "grammar",
+            "pronouns"
+          ]
+        },
+        {
+          "question_number": 109,
+          "category": "word_choice",
+          "sentence": "The CEO will ------- the annual report at the shareholders' meeting.",
+          "choices": {
+            "A": "present",
+            "B": "presentation",
+            "C": "presented",
+            "D": "presenting"
+          },
+          "correct_answer": "A",
+          "explanation": "The verb 'present' is needed to complete the phrase 'will present'. 'Presentation' is a noun, and 'presented' and 'presenting' are verb forms not fitting this context.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "corporate",
+            "finance"
+          ]
+        },
+        {
+          "question_number": 110,
+          "category": "vocabulary",
+          "sentence": "It is ------- important to address customer complaints promptly.",
+          "choices": {
+            "A": "critical",
+            "B": "critically",
+            "C": "criticism",
+            "D": "criticize"
+          },
+          "correct_answer": "A",
+          "explanation": "'Critical' fits as an adjective modifying 'important'. 'Critically' is an adverb, 'criticism' is a noun, and 'criticize' is a verb.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "customer_service",
+            "management"
+          ]
+        },
+        {
+          "question_number": 111,
+          "category": "verb_form",
+          "sentence": "The product launch ------- delayed due to unforeseen circumstances.",
+          "choices": {
+            "A": "was",
+            "B": "is",
+            "C": "are",
+            "D": "were"
+          },
+          "correct_answer": "A",
+          "explanation": "The singular noun 'launch' requires a singular verb form. 'Was' is singular past tense and fits the sentence context.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "marketing",
+            "logistics"
+          ]
+        },
+        {
+          "question_number": 112,
+          "category": "conjunctions",
+          "sentence": "The team will continue the project ------- the budget is approved.",
+          "choices": {
+            "A": "since",
+            "B": "as long as",
+            "C": "unlike",
+            "D": "before"
+          },
+          "correct_answer": "B",
+          "explanation": "'As long as' indicates a condition that needs to be met. 'Since' indicates time or cause, 'unlike' indicates contrast, and 'before' indicates time.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "project_management",
+            "budgeting"
+          ]
+        },
+        {
+          "question_number": 113,
+          "category": "prepositions",
+          "sentence": "The report should be completed ------- Friday at the latest.",
+          "choices": {
+            "A": "by",
+            "B": "in",
+            "C": "on",
+            "D": "at"
+          },
+          "correct_answer": "A",
+          "explanation": "'By' is used to indicate a deadline. 'In', 'on', and 'at' do not appropriately convey the necessary timing.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "administration",
+            "deadlines"
+          ]
+        },
+        {
+          "question_number": 114,
+          "category": "vocabulary",
+          "sentence": "The board has decided to ------- the proposal after careful consideration.",
+          "choices": {
+            "A": "accept",
+            "B": "charge",
+            "C": "reject",
+            "D": "postpone"
+          },
+          "correct_answer": "A",
+          "explanation": "To 'accept' fits the positive outcome after consideration. 'Charge', 'reject', and 'postpone' do not match the context.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "corporate",
+            "decision_making"
+          ]
+        },
+        {
+          "question_number": 115,
+          "category": "word_choice",
+          "sentence": "Please ensure that all devices are fully ------- before the presentation begins.",
+          "choices": {
+            "A": "charge",
+            "B": "charges",
+            "C": "charged",
+            "D": "charging"
+          },
+          "correct_answer": "C",
+          "explanation": "The past participle 'charged' is used to indicate completion of the action. 'Charge' is a base form, 'charges' is a plural noun, and 'charging' is a present participle.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "technology",
+            "preparation"
+          ]
+        },
+        {
+          "question_number": 116,
+          "category": "verb_form",
+          "sentence": "If you ------- any issues during the project, please report them immediately.",
+          "choices": {
+            "A": "encounter",
+            "B": "have encountered",
+            "C": "will encounter",
+            "D": "encounters"
+          },
+          "correct_answer": "A",
+          "explanation": "The base form 'encounter' is correct for the present/future possibility in conditional sentences. 'Have encountered' is past perfect, 'will encounter' is future, and 'encounters' is third person singular.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "business",
+            "problem_solving"
+          ]
+        },
+        {
+          "question_number": 117,
+          "category": "pronouns",
+          "sentence": "Neither of the options presented ------- satisfactory.",
+          "choices": {
+            "A": "is",
+            "B": "are",
+            "C": "was",
+            "D": "were"
+          },
+          "correct_answer": "A",
+          "explanation": "'Neither' is singular and takes a singular verb 'is'. 'Are', 'was', and 'were' do not correctly match the singular subject.",
+          "difficulty": "hard",
+          "topic_tags": [
+            "grammar",
+            "agreement"
+          ]
+        },
+        {
+          "question_number": 118,
+          "category": "vocabulary",
+          "sentence": "The ------- of the new system has been widely praised.",
+          "choices": {
+            "A": "implement",
+            "B": "implementation",
+            "C": "implemented",
+            "D": "implementing"
+          },
+          "correct_answer": "B",
+          "explanation": "'Implementation' is the noun form needed in this context. 'Implement' is a verb or noun, 'implemented' is past participle, and 'implementing' is present participle.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "technology",
+            "systems"
+          ]
+        },
+        {
+          "question_number": 119,
+          "category": "word_form",
+          "sentence": "The new procedure was ------- explained to ensure understanding.",
+          "choices": {
+            "A": "clear",
+            "B": "clearly",
+            "C": "clearness",
+            "D": "clearing"
+          },
+          "correct_answer": "B",
+          "explanation": "'Clearly' is an adverb modifying the verb 'explained'. 'Clear' is an adjective, 'clearness' is a noun, and 'clearing' is a verb or noun.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "communication",
+            "instruction"
+          ]
+        },
+        {
+          "question_number": 120,
+          "category": "comparatives",
+          "sentence": "We must choose the ------- efficient option to save costs.",
+          "choices": {
+            "A": "more",
+            "B": "most",
+            "C": "many",
+            "D": "much"
+          },
+          "correct_answer": "B",
+          "explanation": "'Most' is the superlative form used here to indicate the highest degree of efficiency among options.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "finance",
+            "cost_saving"
+          ]
+        },
+        {
+          "question_number": 121,
+          "category": "pronouns",
+          "sentence": "Everyone should submit ------- feedback by the end of the week.",
+          "choices": {
+            "A": "his",
+            "B": "their",
+            "C": "its",
+            "D": "our"
+          },
+          "correct_answer": "B",
+          "explanation": "'Everyone' is singular in form but takes 'their' for inclusive singular use to avoid gender bias. 'His', 'its', and 'our' do not match.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "feedback",
+            "corporate"
+          ]
+        },
+        {
+          "question_number": 122,
+          "category": "vocabulary",
+          "sentence": "The new policy aims to ------- employee productivity.",
+          "choices": {
+            "A": "boost",
+            "B": "boosting",
+            "C": "boosted",
+            "D": "boosts"
+          },
+          "correct_answer": "A",
+          "explanation": "The base form 'boost' fits the structure 'aims to + verb'. 'Boosting' and 'boosted' are not correct forms in this context. 'Boosts' would be incorrect following 'to'.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "human_resources",
+            "productivity"
+          ]
+        },
+        {
+          "question_number": 123,
+          "category": "verb_tense",
+          "sentence": "If the proposal ------- approved, the project can commence immediately.",
+          "choices": {
+            "A": "is",
+            "B": "was",
+            "C": "were",
+            "D": "has been"
+          },
+          "correct_answer": "A",
+          "explanation": "'Is' is used for present indicative conditions. 'Was' and 'were' are past forms, and 'has been' is present perfect.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "business",
+            "projects"
+          ]
+        },
+        {
+          "question_number": 124,
+          "category": "conjunctions",
+          "sentence": "The budget will be increased ------- the company meets its revenue targets.",
+          "choices": {
+            "A": "if",
+            "B": "and",
+            "C": "but",
+            "D": "or"
+          },
+          "correct_answer": "A",
+          "explanation": "'If' indicates a condition. 'And', 'but', and 'or' do not correctly convey the conditional relationship.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "finance",
+            "budgeting"
+          ]
+        },
+        {
+          "question_number": 125,
+          "category": "prepositions",
+          "sentence": "Please fill out the form and return it ------- the end of the day.",
+          "choices": {
+            "A": "by",
+            "B": "at",
+            "C": "on",
+            "D": "in"
+          },
+          "correct_answer": "A",
+          "explanation": "'By' is used to indicate a deadline. 'At', 'on', and 'in' do not fit the context of a specific time frame.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "administration",
+            "deadlines"
+          ]
+        },
+        {
+          "question_number": 126,
+          "category": "vocabulary",
+          "sentence": "The team has shown great ------- in overcoming the challenges.",
+          "choices": {
+            "A": "resilience",
+            "B": "resilient",
+            "C": "resiliency",
+            "D": "resile"
+          },
+          "correct_answer": "A",
+          "explanation": "'Resilience' is the noun form needed. 'Resilient' is an adjective, 'resiliency' is a less common noun form, and 'resile' is a verb.",
+          "difficulty": "hard",
+          "topic_tags": [
+            "teamwork",
+            "problem_solving"
+          ]
+        },
+        {
+          "question_number": 127,
+          "category": "word_form",
+          "sentence": "The ------- of the meeting was delayed by half an hour.",
+          "choices": {
+            "A": "begin",
+            "B": "beginning",
+            "C": "began",
+            "D": "beginner"
+          },
+          "correct_answer": "B",
+          "explanation": "'Beginning' is the noun form needed here. 'Begin' is a verb, 'began' is past tense, and 'beginner' is a noun for a person.",
+          "difficulty": "easy",
+          "topic_tags": [
+            "meetings",
+            "scheduling"
+          ]
+        },
+        {
+          "question_number": 128,
+          "category": "verb_form",
+          "sentence": "The CEO ------- the new initiative at last week's meeting.",
+          "choices": {
+            "A": "announces",
+            "B": "announced",
+            "C": "announce",
+            "D": "announcing"
+          },
+          "correct_answer": "B",
+          "explanation": "'Announced' is past tense, matching 'at last week's meeting'. 'Announces' is present, 'announce' is a base form, and 'announcing' is a present participle.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "corporate",
+            "announcements"
+          ]
+        },
+        {
+          "question_number": 129,
+          "category": "conjunctions",
+          "sentence": "The meeting will proceed as planned, ------- of the weather conditions.",
+          "choices": {
+            "A": "regardless",
+            "B": "because",
+            "C": "although",
+            "D": "unless"
+          },
+          "correct_answer": "A",
+          "explanation": "'Regardless' indicates that the meeting will happen no matter what. 'Because' indicates cause, 'although' indicates contrast, and 'unless' indicates condition.",
+          "difficulty": "hard",
+          "topic_tags": [
+            "meetings",
+            "planning"
+          ]
+        },
+        {
+          "question_number": 130,
+          "category": "prepositions",
+          "sentence": "The report focuses ------- the impact of climate change on agriculture.",
+          "choices": {
+            "A": "on",
+            "B": "in",
+            "C": "at",
+            "D": "with"
+          },
+          "correct_answer": "A",
+          "explanation": "'Focuses on' is the correct prepositional phrase. 'In', 'at', and 'with' do not fit the context.",
+          "difficulty": "medium",
+          "topic_tags": [
+            "environment",
+            "research"
+          ]
+        }
+      ]
+    },
+    {
+      "part_number": 6,
+      "part_name": "Text Completion",
+      "question_count": 16,
+      "texts": [
+        {
+          "text_number": 1,
+          "text_type": "email",
+          "text_with_blanks": "To: All Staff\nFrom: HR Department\nSubject: Updated Parking Policy\n\nDear colleagues,\n\nWe are writing to inform you of changes to our parking policy that will take _______(131) on March 1st. Due to the ongoing construction of the new office wing, the number of available parking spaces will be _______(132) reduced.\n\nStarting next month, employees who wish to use the parking garage must register their vehicles through the online portal. _______(133) Please note that priority will be given to employees who carpool.\n\nWe understand this may cause some _______(134), and we appreciate your patience during the construction period.\n\nBest regards,\nHR Department",
+          "questions": [
+            {
+              "question_number": 131,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "effect",
+                "B": "effort",
+                "C": "offer",
+                "D": "affect"
+              },
+              "correct_answer": "A",
+              "explanation": "The phrase 'take effect' means to become operational. 'Take effort/offer/affect' are not standard English collocations.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 132,
+              "blank_type": "grammar_word_form",
+              "choices": {
+                "A": "signify",
+                "B": "significant",
+                "C": "significantly",
+                "D": "significance"
+              },
+              "correct_answer": "C",
+              "explanation": "An adverb is needed to modify the verb 'reduced'. 'Significantly' (adverb) correctly modifies the past participle.",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 133,
+              "blank_type": "sentence_insertion",
+              "choices": {
+                "A": "The construction project is expected to be completed by December.",
+                "B": "Registration will be available starting February 15th.",
+                "C": "Our company was founded over twenty years ago.",
+                "D": "The parking garage has three levels."
+              },
+              "correct_answer": "B",
+              "explanation": "This sentence logically follows the statement about registering vehicles through the portal by providing the specific start date for registration. A is about construction (off-topic at this point). C is completely unrelated. D is irrelevant detail.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 134,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "inconvenience",
+                "B": "incidence",
+                "C": "independence",
+                "D": "intelligence"
+              },
+              "correct_answer": "A",
+              "explanation": "'Inconvenience' fits the context of apologizing for difficulty caused by parking changes. The expression 'cause some inconvenience' is a standard business phrase.",
+              "difficulty": "easy"
+            }
+          ],
+          "topic_tags": [
+            "workplace_policy",
+            "parking",
+            "email_communication"
+          ],
+          "complete_text_with_answers": "To: All Staff\nFrom: HR Department\nSubject: Updated Parking Policy\n\nDear colleagues,\n\nWe are writing to inform you of changes to our parking policy that will take effect on March 1st. Due to the ongoing construction of the new office wing, the number of available parking spaces will be significantly reduced.\n\nStarting next month, employees who wish to use the parking garage must register their vehicles through the online portal. Registration will be available starting February 15th. Please note that priority will be given to employees who carpool.\n\nWe understand this may cause some inconvenience, and we appreciate your patience during the construction period.\n\nBest regards,\nHR Department"
+        },
+        {
+          "text_number": 2,
+          "text_type": "memo",
+          "text_with_blanks": "NOTICE\n\nTo: All Employees\nFrom: Facilities Management\nSubject: Water Supply Interruption\n\nPlease be aware that there will be a scheduled water supply interruption on Friday, April 28, from 9:00 AM to 5:00 PM. This is due to necessary maintenance work on the building’s plumbing system. _______(135) The maintenance team will be working diligently to ensure that the water service is restored as quickly as possible.\n\nDuring this time, employees are advised to use the restrooms on the first and second floors where water supply will remain unaffected. _______(136) We apologize for any inconvenience this may cause.\n\nAdditionally, please refrain from using kitchen areas on the affected floors. _______(137)\n\nThank you for your understanding and cooperation.\n\nFacilities Management",
+          "questions": [
+            {
+              "question_number": 135,
+              "blank_type": "sentence_insertion",
+              "choices": {
+                "A": "Please contact Facilities Management for further details.",
+                "B": "The maintenance team will begin work early in the morning.",
+                "C": "This maintenance is essential to prevent future issues.",
+                "D": "Building security will be increased during this period."
+              },
+              "correct_answer": "C",
+              "explanation": "The inserted sentence logically explains the reason for the maintenance work. It connects with the reason for the water supply interruption and the maintenance team’s efforts.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 136,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "Therefore",
+                "B": "Meanwhile",
+                "C": "However",
+                "D": "Furthermore"
+              },
+              "correct_answer": "C",
+              "explanation": "'However' indicates a contrast between the inconvenience and unaffected facilities, making it the appropriate transition word.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 137,
+              "blank_type": "grammar_word_form",
+              "choices": {
+                "A": "using",
+                "B": "uses",
+                "C": "used",
+                "D": "use"
+              },
+              "correct_answer": "D",
+              "explanation": "The imperative form 'use' is correct after the directive 'please refrain from'.",
+              "difficulty": "easy"
+            }
+          ],
+          "topic_tags": [
+            "facilities_management",
+            "maintenance",
+            "notices"
+          ],
+          "complete_text_with_answers": "NOTICE\n\nTo: All Employees\nFrom: Facilities Management\nSubject: Water Supply Interruption\n\nPlease be aware that there will be a scheduled water supply interruption on Friday, April 28, from 9:00 AM to 5:00 PM. This is due to necessary maintenance work on the building’s plumbing system. This maintenance is essential to prevent future issues. The maintenance team will be working diligently to ensure that the water service is restored as quickly as possible.\n\nDuring this time, employees are advised to use the restrooms on the first and second floors where water supply will remain unaffected. However, we apologize for any inconvenience this may cause.\n\nAdditionally, please refrain from using kitchen areas on the affected floors.\n\nThank you for your understanding and cooperation.\n\nFacilities Management"
+        },
+        {
+          "text_number": 3,
+          "text_type": "advertisement",
+          "text_with_blanks": "Join Us for the Annual Business Conference!\n\nDate: June 14-16\nLocation: City Center Convention Hall\n\nThis year’s conference promises to be our most exciting yet, with keynote speakers from leading industries and engaging workshops designed to boost your career. _______(138) Whether you are looking to expand your professional network or gain insights into the latest industry trends, this is an event you won’t want to miss.\n\nRegister by May 15 to take advantage of early-bird pricing. _______(139) For more information, visit our website or contact our event coordinator directly.\n\nWe look forward to welcoming you to an incredible experience!\n\nCity Business Events",
+          "questions": [
+            {
+              "question_number": 138,
+              "blank_type": "sentence_insertion",
+              "choices": {
+                "A": "An award ceremony will close the conference.",
+                "B": "Attendees will include top executives and innovators.",
+                "C": "The early registration deadline is approaching.",
+                "D": "This year’s theme is 'Innovation and Growth'."
+              },
+              "correct_answer": "D",
+              "explanation": "This sentence logically complements the excitement and thematic content of the conference described in the preceding sentence.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 139,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "Alternatively",
+                "B": "In addition",
+                "C": "Subsequently",
+                "D": "Initially"
+              },
+              "correct_answer": "B",
+              "explanation": "'In addition' adds information logically following the registration call-to-action, making it the appropriate connector.",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "events",
+            "conferences",
+            "advertisements"
+          ],
+          "complete_text_with_answers": "Join Us for the Annual Business Conference!\n\nDate: June 14-16\nLocation: City Center Convention Hall\n\nThis year’s conference promises to be our most exciting yet, with keynote speakers from leading industries and engaging workshops designed to boost your career. This year’s theme is 'Innovation and Growth'. Whether you are looking to expand your professional network or gain insights into the latest industry trends, this is an event you won’t want to miss.\n\nRegister by May 15 to take advantage of early-bird pricing. In addition, for more information, visit our website or contact our event coordinator directly.\n\nWe look forward to welcoming you to an incredible experience!\n\nCity Business Events"
+        },
+        {
+          "text_number": 4,
+          "text_type": "report_excerpt",
+          "text_with_blanks": "Quarterly Financial Summary Report\n\nThe company's revenue for the third quarter showed a steady increase of 5%, primarily due to the successful launch of our new product line. _______(140) Marketing expenses rose slightly, reflecting increased promotional activities.\n\nLooking ahead, we anticipate continued growth as we expand our market reach and introduce more innovative products. _______(141) Our R&D department is actively working on several promising projects.\n\nIn terms of profitability, net income improved by 3% compared to the previous quarter, despite rising operational costs. _______(142) The company remains committed to maintaining a healthy balance sheet and delivering value to its stakeholders.",
+          "questions": [
+            {
+              "question_number": 140,
+              "blank_type": "sentence_insertion",
+              "choices": {
+                "A": "This was offset by lower administrative costs.",
+                "B": "Improving supply chain efficiency remains a priority.",
+                "C": "These efforts are expected to continue through the next quarter.",
+                "D": "The increase was mainly driven by strong sales performance."
+              },
+              "correct_answer": "D",
+              "explanation": "This sentence logically follows the revenue increase statement by attributing the increase to strong sales, maintaining the logical flow of causation.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 141,
+              "blank_type": "vocabulary",
+              "choices": {
+                "A": "Consequently",
+                "B": "Similarly",
+                "C": "Conversely",
+                "D": "However"
+              },
+              "correct_answer": "B",
+              "explanation": "'Similarly' connects the company's anticipated growth with ongoing development efforts, maintaining the parallel structure of the text.",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 142,
+              "blank_type": "grammar_word_form",
+              "choices": {
+                "A": "maintain",
+                "B": "maintained",
+                "C": "maintaining",
+                "D": "maintains"
+              },
+              "correct_answer": "D",
+              "explanation": "'Maintains' is the correct present tense form for the subject 'the company'.",
+              "difficulty": "easy"
+            }
+          ],
+          "topic_tags": [
+            "finance",
+            "reports",
+            "business"
+          ],
+          "complete_text_with_answers": "Quarterly Financial Summary Report\n\nThe company's revenue for the third quarter showed a steady increase of 5%, primarily due to the successful launch of our new product line. The increase was mainly driven by strong sales performance. Marketing expenses rose slightly, reflecting increased promotional activities.\n\nLooking ahead, we anticipate continued growth as we expand our market reach and introduce more innovative products. Similarly, our R&D department is actively working on several promising projects.\n\nIn terms of profitability, net income improved by 3% compared to the previous quarter, despite rising operational costs. The company remains committed to maintaining a healthy balance sheet and delivering value to its stakeholders."
+        }
+      ]
+    }
+  ]
+}

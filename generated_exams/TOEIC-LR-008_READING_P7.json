@@ -1,0 +1,658 @@
+{
+  "exam_id": "TOEIC-LR-008",
+  "part": 7,
+  "reading_comprehension": {
+    "single_passages": [
+      {
+        "passage_set_number": 1,
+        "passage_type": "single",
+        "text_type": "email",
+        "passage": "From: Jonathan Lee <j.lee@globeinsure.com>\nTo: All Staff\nSubject: Office Renovation Schedule\nDate: October 5\n\nDear Team,\n\nI am writing to inform you that our main office will undergo renovations starting October 15. The work is expected to last for three weeks, affecting the second and third floors. During this period, please ensure that all personal items are cleared from your desks by October 14. Temporary workspaces will be available in the annex building. For any questions, contact the facilities team at facilities@globeinsure.com.\n\nThank you for your cooperation.\n\nBest regards,\nJonathan Lee\nFacilities Manager",
+        "questions": [
+          {
+            "question_number": 147,
+            "question_text": "What is the main purpose of the email?",
+            "question_type": "main_purpose",
+            "choices": {
+              "A": "To announce a new office policy",
+              "B": "To notify staff of an upcoming renovation",
+              "C": "To introduce a new facilities manager",
+              "D": "To request feedback on office renovations"
+            },
+            "correct_answer": "B",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): 'To notify staff of an upcoming renovation.' The email clearly states that the renovations will start on October 15."
+              }
+            }
+          },
+          {
+            "question_number": 148,
+            "question_text": "When should personal items be cleared from desks?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "October 5",
+              "B": "October 14",
+              "C": "October 15",
+              "D": "October 18"
+            },
+            "correct_answer": "B",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): 'October 14.' The email instructs to clear desks by October 14."
+              }
+            }
+          },
+          {
+            "question_number": 149,
+            "question_text": "Who should be contacted for questions?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Jonathan Lee",
+              "B": "The annex team",
+              "C": "The facilities team",
+              "D": "All staff"
+            },
+            "correct_answer": "C",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (C): 'The facilities team.' The email provides the facilities team's email for questions."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "corporate",
+          "facilities_management"
+        ]
+      },
+      {
+        "passage_set_number": 2,
+        "passage_type": "single",
+        "text_type": "notice",
+        "passage": "NOTICE: The company cafeteria will be closed for maintenance from Monday, October 20, to Wednesday, October 22. During this time, employees are encouraged to bring their own meals or visit nearby restaurants. Vending machines with snacks and drinks will remain operational. We apologize for any inconvenience this may cause and appreciate your understanding.",
+        "questions": [
+          {
+            "question_number": 150,
+            "question_text": "What is the notice about?",
+            "question_type": "main_purpose",
+            "choices": {
+              "A": "A new cafeteria menu",
+              "B": "Cafeteria maintenance closure",
+              "C": "Cafeteria expansion",
+              "D": "A staff meeting"
+            },
+            "correct_answer": "B",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): 'Cafeteria maintenance closure.' The notice announces the closure due to maintenance."
+              }
+            }
+          },
+          {
+            "question_number": 151,
+            "question_text": "What can employees do during the closure?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Use the vending machines",
+              "B": "Attend a workshop",
+              "C": "Visit the library",
+              "D": "Take a day off"
+            },
+            "correct_answer": "A",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (A): 'Use the vending machines.' The notice states that vending machines will be operational."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "facilities_management"
+        ]
+      },
+      {
+        "passage_set_number": 3,
+        "passage_type": "single",
+        "text_type": "advertisement",
+        "passage": "Join us for the Annual Tech Expo 2026! Discover the latest innovations in AI and robotics, network with industry leaders, and participate in interactive workshops. Date: November 5-7. Location: Downtown Convention Center. Register now at www.techexpo2026.com and secure your spot today!",
+        "questions": [
+          {
+            "question_number": 152,
+            "question_text": "What is the purpose of the advertisement?",
+            "question_type": "main_purpose",
+            "choices": {
+              "A": "To sell AI equipment",
+              "B": "To promote a tech event",
+              "C": "To hire new staff",
+              "D": "To announce a new product"
+            },
+            "correct_answer": "B",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): 'To promote a tech event.' The ad invites people to attend the Annual Tech Expo."
+              }
+            }
+          },
+          {
+            "question_number": 153,
+            "question_text": "Where will the event take place?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Online",
+              "B": "Tech Plaza",
+              "C": "Downtown Convention Center",
+              "D": "Expo Hall"
+            },
+            "correct_answer": "C",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (C): 'Downtown Convention Center.' The ad specifies this location for the event."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "technology",
+          "events"
+        ]
+      },
+      {
+        "passage_set_number": 4,
+        "passage_type": "single",
+        "text_type": "article",
+        "passage": "Local businesses are preparing for the annual Fall Festival scheduled for October 25. The festival, known for its vibrant parades and artisanal food stalls, is expected to attract thousands of visitors. Last year’s event generated over $1 million in revenue, supporting the local economy. This year, organizers anticipate even greater participation.",
+        "questions": [
+          {
+            "question_number": 154,
+            "question_text": "What is the article mainly about?",
+            "question_type": "main_purpose",
+            "choices": {
+              "A": "The economic impact of the Fall Festival",
+              "B": "The history of the Fall Festival",
+              "C": "New businesses opening this fall",
+              "D": "Local weather forecasts for October"
+            },
+            "correct_answer": "A",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (A): 'The economic impact of the Fall Festival.' The article highlights revenue generation and visitor attraction."
+              }
+            }
+          },
+          {
+            "question_number": 155,
+            "question_text": "How much revenue did last year's event generate?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "$500,000",
+              "B": "$1 million",
+              "C": "$2 million",
+              "D": "$5 million"
+            },
+            "correct_answer": "B",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): '$1 million.' The passage states that last year’s event generated this amount."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "business",
+          "events"
+        ]
+      },
+      {
+        "passage_set_number": 5,
+        "passage_type": "single",
+        "text_type": "form",
+        "passage": "Conference Room Booking Form\nName: ______________________\nDepartment: ________________\nDate of Booking: ____________\nRoom: ______________________\nPurpose: ___________________",
+        "questions": [
+          {
+            "question_number": 156,
+            "question_text": "What is this form used for?",
+            "question_type": "main_purpose",
+            "choices": {
+              "A": "Requesting office supplies",
+              "B": "Booking a conference room",
+              "C": "Registering for a workshop",
+              "D": "Applying for leave"
+            },
+            "correct_answer": "B",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): 'Booking a conference room.' The form title indicates its purpose."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "office",
+          "facilities_management"
+        ]
+      },
+      {
+        "passage_set_number": 6,
+        "passage_type": "single",
+        "text_type": "web_page",
+        "passage": "Welcome to Healthy Bites! Explore our menu featuring fresh, locally-sourced ingredients. Order online for delivery or visit us in person at 123 Green Street. Open Monday-Friday, 8 AM to 9 PM. Check out our daily specials and join our loyalty program for exclusive discounts!",
+        "questions": [
+          {
+            "question_number": 157,
+            "question_text": "What is offered by Healthy Bites?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Catering services",
+              "B": "Online cooking classes",
+              "C": "A menu with fresh ingredients",
+              "D": "Fitness training"
+            },
+            "correct_answer": "C",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (C): 'A menu with fresh ingredients.' The web page highlights fresh, locally-sourced ingredients."
+              }
+            }
+          },
+          {
+            "question_number": 158,
+            "question_text": "What can customers do online?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Make a reservation",
+              "B": "Order delivery",
+              "C": "Sign up for a newsletter",
+              "D": "Attend a virtual event"
+            },
+            "correct_answer": "B",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): 'Order delivery.' The web page invites customers to order online for delivery."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "restaurant",
+          "consumer_services"
+        ]
+      },
+      {
+        "passage_set_number": 7,
+        "passage_type": "single",
+        "text_type": "memo",
+        "passage": "MEMO: To all staff\nSubject: New Telecommuting Policy\nDate: November 1\n\nWe are pleased to announce that starting December 1, all employees will be eligible to work remotely up to two days per week. Please review the attached guidelines and contact your supervisor with any questions.",
+        "questions": [
+          {
+            "question_number": 159,
+            "question_text": "What is announced in the memo?",
+            "question_type": "main_purpose",
+            "choices": {
+              "A": "A new office location",
+              "B": "A telecommuting policy",
+              "C": "A holiday schedule",
+              "D": "A salary increase"
+            },
+            "correct_answer": "B",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): 'A telecommuting policy.' The memo announces a new policy allowing remote work."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "corporate",
+          "policy_updates"
+        ]
+      },
+      {
+        "passage_set_number": 8,
+        "passage_type": "single",
+        "text_type": "text_message_chain",
+        "passage": "John: Hey, are you coming to the team lunch tomorrow?\nSara: Yes, what time does it start?\nJohn: It's at 12:30 PM at the new Italian restaurant on 5th Avenue.\nSara: Great! I'll be there. Thanks for the info!",
+        "questions": [
+          {
+            "question_number": 160,
+            "question_text": "What time is the team lunch scheduled?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "11:30 AM",
+              "B": "12:00 PM",
+              "C": "12:30 PM",
+              "D": "1:00 PM"
+            },
+            "correct_answer": "C",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (C): '12:30 PM.' The text message specifies the lunch time."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "events",
+          "workplace_communication"
+        ]
+      },
+      {
+        "passage_set_number": 9,
+        "passage_type": "single",
+        "text_type": "online_review",
+        "passage": "I recently stayed at the Harmony Hotel and was impressed by the exceptional service. The rooms were clean and well-maintained, and the staff was friendly and attentive. However, the Wi-Fi connection could be improved, as it was slow at times.",
+        "questions": [
+          {
+            "question_number": 161,
+            "question_text": "What aspect did the reviewer criticize?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Room cleanliness",
+              "B": "Staff friendliness",
+              "C": "Wi-Fi connection",
+              "D": "Hotel location"
+            },
+            "correct_answer": "C",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (C): 'Wi-Fi connection.' The review mentions that the Wi-Fi was slow at times."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "hospitality",
+          "consumer_reviews"
+        ]
+      },
+      {
+        "passage_set_number": 10,
+        "passage_type": "single",
+        "text_type": "advertisement",
+        "passage": "Discover the ultimate in relaxation at Oceanview Spa! Enjoy a full range of services, including massages, facials, and body treatments. Book now for our special summer discount - 20% off all services. Visit us at 456 Beach Drive or online at oceanviewspa.com.",
+        "questions": [
+          {
+            "question_number": 162,
+            "question_text": "What special offer is currently available?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Buy one, get one free",
+              "B": "20% off all services",
+              "C": "Free gift with purchase",
+              "D": "Half-price massages"
+            },
+            "correct_answer": "B",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): '20% off all services.' The ad mentions a 20% discount for the summer."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "advertising",
+          "consumer_services"
+        ]
+      }
+    ],
+    "double_passages": [
+      {
+        "passage_set_number": 11,
+        "passage_type": "double",
+        "passages": [
+          {
+            "text_type": "job_advertisement",
+            "text": "Position: Sales Manager\nLocation: Downtown Office\nResponsibilities: Lead sales team, manage client accounts, develop sales strategies\nRequirements: 5+ years of experience, excellent communication skills, bachelor's degree\nApply by: November 15",
+            "label": "Text 1"
+          },
+          {
+            "text_type": "email",
+            "text": "From: Emma Watson <e.watson@careersolutions.com>\nTo: HR Department\nSubject: Application for Sales Manager Position\n\nDear Hiring Team,\n\nI am writing to express my interest in the Sales Manager position advertised on your website. With over six years of experience in sales management and a proven track record of meeting and exceeding targets, I am confident in my ability to contribute effectively to your team. Attached is my resume for your review.\n\nThank you for considering my application.\n\nBest regards,\nEmma Watson",
+            "label": "Text 2"
+          }
+        ],
+        "questions": [
+          {
+            "question_number": 163,
+            "question_text": "What position is Emma Watson applying for?",
+            "source": "text_2_only",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Marketing Manager",
+              "B": "Human Resources Manager",
+              "C": "Sales Manager",
+              "D": "Customer Support Manager"
+            },
+            "correct_answer": "C",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (C): 'Sales Manager.' Emma Watson mentions applying for this role in her email."
+              }
+            }
+          },
+          {
+            "question_number": 164,
+            "question_text": "According to the job ad, what is required for the Sales Manager position?",
+            "source": "text_1_only",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "A master's degree",
+              "B": "5+ years of experience",
+              "C": "Fluency in multiple languages",
+              "D": "Experience in marketing"
+            },
+            "correct_answer": "B",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): '5+ years of experience.' The job ad lists this as a requirement."
+              }
+            }
+          },
+          {
+            "question_number": 165,
+            "question_text": "What qualification does Emma Watson mention in her email?",
+            "source": "text_2_only",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Master's degree in business",
+              "B": "Six years of sales management experience",
+              "C": "Certification in project management",
+              "D": "Fluency in Spanish"
+            },
+            "correct_answer": "B",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): 'Six years of sales management experience.' Emma Watson highlights this in her email."
+              }
+            }
+          },
+          {
+            "question_number": 166,
+            "question_text": "What is Emma Watson's main goal in writing the email?",
+            "source": "cross_reference",
+            "question_type": "main_purpose",
+            "choices": {
+              "A": "To request a salary increase",
+              "B": "To apply for a job",
+              "C": "To inquire about a company event",
+              "D": "To submit a project proposal"
+            },
+            "correct_answer": "B",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): 'To apply for a job.' Emma writes to express her interest in the advertised position."
+              }
+            }
+          },
+          {
+            "question_number": 167,
+            "question_text": "What can be inferred about Emma Watson's qualifications?",
+            "source": "cross_reference",
+            "question_type": "inference",
+            "choices": {
+              "A": "She lacks the required experience.",
+              "B": "She is overqualified for the position.",
+              "C": "She meets the job requirements.",
+              "D": "She needs additional certifications."
+            },
+            "correct_answer": "C",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (C): 'She meets the job requirements.' Emma mentions having over six years of relevant experience, which aligns with the ad's requirements."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "human_resources",
+          "job_application"
+        ]
+      }
+    ],
+    "triple_passages": [
+      {
+        "passage_set_number": 12,
+        "passage_type": "triple",
+        "passages": [
+          {
+            "text_type": "email",
+            "text": "From: Maria Gonzalez <m.gonzalez@apexlogistics.com>\nTo: Logistics Team\nSubject: Meeting Agenda\n\nDear Team,\n\nI would like to remind you of our upcoming logistics meeting on November 10 at 2:00 PM. We will discuss the new warehouse management system and review our shipping procedures. Please find the agenda attached and come prepared with any questions or suggestions.\n\nBest regards,\nMaria Gonzalez",
+            "label": "Text 1"
+          },
+          {
+            "text_type": "meeting_minutes",
+            "text": "Meeting Minutes\nDate: November 10\nAttendees: Logistics Team, Maria Gonzalez\nTopics Discussed:\n- New warehouse management system\n- Shipping procedure improvements\n- Upcoming training sessions",
+            "label": "Text 2"
+          },
+          {
+            "text_type": "follow-up_email",
+            "text": "From: Maria Gonzalez <m.gonzalez@apexlogistics.com>\nTo: Logistics Team\nSubject: Follow-up on Meeting\n\nDear Team,\n\nThank you for your active participation in today's meeting. As discussed, we will implement the new system by the end of the month. Please check the training schedule and confirm your availability.\n\nBest,\nMaria",
+            "label": "Text 3"
+          }
+        ],
+        "questions": [
+          {
+            "question_number": 168,
+            "question_text": "What was the main topic of the meeting?",
+            "source": "cross_reference",
+            "question_type": "main_purpose",
+            "choices": {
+              "A": "New employee orientation",
+              "B": "Updated HR policies",
+              "C": "Warehouse management system",
+              "D": "Marketing strategies"
+            },
+            "correct_answer": "C",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (C): 'Warehouse management system.' The topic is mentioned in both the email and the meeting minutes."
+              }
+            }
+          },
+          {
+            "question_number": 169,
+            "question_text": "What should team members do after the meeting?",
+            "source": "text_3_only",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Submit their project reports",
+              "B": "Confirm their availability for training",
+              "C": "Schedule individual assessments",
+              "D": "Update their contact information"
+            },
+            "correct_answer": "B",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (B): 'Confirm their availability for training.' Maria's follow-up email requests this action."
+              }
+            }
+          },
+          {
+            "question_number": 170,
+            "question_text": "Who sent the meeting agenda?",
+            "source": "text_1_only",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "The HR department",
+              "B": "The CEO",
+              "C": "Maria Gonzalez",
+              "D": "The logistics assistant"
+            },
+            "correct_answer": "C",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (C): 'Maria Gonzalez.' She sent the initial email with the meeting agenda."
+              }
+            }
+          },
+          {
+            "question_number": 171,
+            "question_text": "What can be inferred about the meeting?",
+            "source": "cross_reference",
+            "question_type": "inference",
+            "choices": {
+              "A": "It was postponed",
+              "B": "It included external partners",
+              "C": "It involved strategic decisions",
+              "D": "It focused on employee evaluations"
+            },
+            "correct_answer": "C",
+            "difficulty": "hard",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (C): 'It involved strategic decisions.' The implementation of the new system suggests strategic planning."
+              }
+            }
+          },
+          {
+            "question_number": 172,
+            "question_text": "What is planned for the end of the month?",
+            "source": "text_3_only",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "A company retreat",
+              "B": "The launch of a marketing campaign",
+              "C": "The implementation of a new system",
+              "D": "A team-building event"
+            },
+            "correct_answer": "C",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The correct answer is (C): 'The implementation of a new system.' Maria's follow-up email outlines this plan."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "logistics",
+          "corporate_meetings"
+        ]
+      }
+    ]
+  }
+}

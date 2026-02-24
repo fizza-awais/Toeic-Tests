@@ -1,0 +1,1914 @@
+{
+  "exam_id": "TOEIC-LR-007",
+  "sections": [
+    {
+      "section": "LISTENING",
+      "part": 3,
+      "questions": [
+        {
+          "conversation_number": 1,
+          "speaker_count": 2,
+          "has_graphic": true,
+          "graphic_type": "schedule",
+          "graphic_description": "[TABLE: Meeting Room Schedule showing Room A (9am-10am: Available, 10am-11am: HR Meeting), Room B (9am-11am: Maintenance), Room C (9am-12pm: Sales Presentation)]",
+          "conversation_script": [
+            {
+              "speaker": "M",
+              "text": "Hi Claire, have you booked a room for our morning meeting tomorrow?"
+            },
+            {
+              "speaker": "F",
+              "text": "I was just checking the schedule. It seems Room A is available until ten."
+            },
+            {
+              "speaker": "M",
+              "text": "Perfect. We just need it from nine to ten for the presentation."
+            },
+            {
+              "speaker": "F",
+              "text": "I'll reserve it right away. Also, should I prepare the handouts?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, please. And could you also arrange some refreshments?"
+            },
+            {
+              "speaker": "F",
+              "text": "Sure, I'll handle both."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 32,
+              "question_text": "What are the speakers mainly discussing?",
+              "question_type": "main_idea",
+              "choices": {
+                "A": "Booking a flight",
+                "B": "Arranging a meeting room",
+                "C": "Ordering office supplies",
+                "D": "Hiring new staff"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 33,
+              "question_text": "Look at the graphic. Which room will the speakers use?",
+              "question_type": "graphic_reference",
+              "choices": {
+                "A": "Room A",
+                "B": "Room B",
+                "C": "Room C",
+                "D": "Room D"
+              },
+              "correct_answer": "A",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 34,
+              "question_text": "What does the woman say she will do?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Prepare a presentation",
+                "B": "Contact a client",
+                "C": "Reserve a meeting room",
+                "D": "Arrange a conference call"
+              },
+              "correct_answer": "C",
+              "difficulty": "easy"
+            }
+          ],
+          "topic_tags": [
+            "meeting",
+            "scheduling",
+            "office"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "American",
+                "role": "manager"
+              },
+              {
+                "id": "F",
+                "gender": "female",
+                "accent": "British",
+                "role": "assistant"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 40
+          }
+        },
+        {
+          "conversation_number": 2,
+          "speaker_count": 3,
+          "has_graphic": true,
+          "graphic_type": "chart",
+          "graphic_description": "[CHART: Quarterly Sales Data showing Q1 (Increase), Q2 (Decrease), Q3 (Stable), Q4 (Projected Increase)]",
+          "conversation_script": [
+            {
+              "speaker": "M",
+              "text": "Good morning, team. Let's review our sales performance this quarter."
+            },
+            {
+              "speaker": "F1",
+              "text": "It seems we had a decrease in Q2, but things stabilized in Q3."
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, but look at Q4 projections. We expect an increase."
+            },
+            {
+              "speaker": "F2",
+              "text": "That's reassuring. What do you suggest we focus on next?"
+            },
+            {
+              "speaker": "M",
+              "text": "Let's increase our efforts in the online segment. It's growing rapidly."
+            },
+            {
+              "speaker": "F1",
+              "text": "I agree. I’ll start updating our online marketing strategy next week."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 35,
+              "question_text": "What is the main topic of the discussion?",
+              "question_type": "main_idea",
+              "choices": {
+                "A": "Customer feedback",
+                "B": "Employee training",
+                "C": "Quarterly sales performance",
+                "D": "Product development"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 36,
+              "question_text": "Look at the graphic. Which quarter had a decrease in sales?",
+              "question_type": "graphic_reference",
+              "choices": {
+                "A": "Q1",
+                "B": "Q2",
+                "C": "Q3",
+                "D": "Q4"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 37,
+              "question_text": "What does the man suggest focusing on next?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Client meetings",
+                "B": "Traditional advertising",
+                "C": "Online segment",
+                "D": "Employee training"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "sales",
+            "performance",
+            "marketing"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "Australian",
+                "role": "manager"
+              },
+              {
+                "id": "F1",
+                "gender": "female",
+                "accent": "American",
+                "role": "analyst"
+              },
+              {
+                "id": "F2",
+                "gender": "female",
+                "accent": "Canadian",
+                "role": "assistant"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 50
+          }
+        },
+        {
+          "conversation_number": 3,
+          "speaker_count": 2,
+          "has_graphic": false,
+          "conversation_script": [
+            {
+              "speaker": "F",
+              "text": "Hi Tom, do you have the final draft of the report?"
+            },
+            {
+              "speaker": "M",
+              "text": "I'm almost done with it. I should have it ready by the end of the day."
+            },
+            {
+              "speaker": "F",
+              "text": "Great, can you send it to the team once it's finished?"
+            },
+            {
+              "speaker": "M",
+              "text": "Of course. I’ll include the latest figures in the financial section."
+            },
+            {
+              "speaker": "F",
+              "text": "Perfect. I’ll compile the presentation slides after I review it."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 38,
+              "question_text": "What is the man currently working on?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Preparing a presentation",
+                "B": "Finalizing a report",
+                "C": "Updating the team calendar",
+                "D": "Organizing a meeting"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 39,
+              "question_text": "When does the man plan to finish his work?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "By the end of the day",
+                "B": "By tomorrow morning",
+                "C": "By next week",
+                "D": "Immediately"
+              },
+              "correct_answer": "A",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 40,
+              "question_text": "What will the woman do after reviewing the report?",
+              "question_type": "next_action",
+              "choices": {
+                "A": "Edit the report",
+                "B": "Compile presentation slides",
+                "C": "Send an email",
+                "D": "Schedule a meeting"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "reporting",
+            "teamwork",
+            "office"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "British",
+                "role": "employee"
+              },
+              {
+                "id": "F",
+                "gender": "female",
+                "accent": "American",
+                "role": "supervisor"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 40
+          }
+        },
+        {
+          "conversation_number": 4,
+          "speaker_count": 2,
+          "has_graphic": false,
+          "conversation_script": [
+            {
+              "speaker": "M",
+              "text": "Hey Jessica, have you seen the new marketing strategy document?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, I reviewed it yesterday. It looks promising."
+            },
+            {
+              "speaker": "M",
+              "text": "I agree. The new branding approach is quite innovative."
+            },
+            {
+              "speaker": "F",
+              "text": "Absolutely. I think it will really capture our target audience's attention."
+            },
+            {
+              "speaker": "M",
+              "text": "We should present it to the board next week."
+            },
+            {
+              "speaker": "F",
+              "text": "I'll prepare the slides. Let's meet on Monday to finalize everything."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 41,
+              "question_text": "What new document did the speakers discuss?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Budget report",
+                "B": "Marketing strategy",
+                "C": "Sales forecast",
+                "D": "Training manual"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 42,
+              "question_text": "What does the man think about the new approach?",
+              "question_type": "inference",
+              "choices": {
+                "A": "It's too traditional.",
+                "B": "It's innovative.",
+                "C": "It's risky.",
+                "D": "It's incomplete."
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 43,
+              "question_text": "What will the woman do next?",
+              "question_type": "next_action",
+              "choices": {
+                "A": "Prepare a financial forecast",
+                "B": "Organize a training session",
+                "C": "Prepare presentation slides",
+                "D": "Conduct a market survey"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "marketing",
+            "strategy",
+            "innovation"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "American",
+                "role": "marketer"
+              },
+              {
+                "id": "F",
+                "gender": "female",
+                "accent": "British",
+                "role": "marketing assistant"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 45
+          }
+        },
+        {
+          "conversation_number": 5,
+          "speaker_count": 3,
+          "has_graphic": true,
+          "graphic_type": "form",
+          "graphic_description": "[FORM: Training Registration Form showing Name, Department, Preferred Session Time (Morning, Afternoon), Topics of Interest]",
+          "conversation_script": [
+            {
+              "speaker": "M",
+              "text": "Hi everyone, we need to complete our training registration forms today."
+            },
+            {
+              "speaker": "F1",
+              "text": "I prefer the morning session, but I'm flexible if it fills up."
+            },
+            {
+              "speaker": "F2",
+              "text": "I’m leaning towards the afternoon. How about you, Tom?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’ll go with the morning session too. What topics are you interested in?"
+            },
+            {
+              "speaker": "F1",
+              "text": "The leadership development track sounds intriguing."
+            },
+            {
+              "speaker": "F2",
+              "text": "I'm interested in the same. Let's make sure we submit these forms by the end of the day."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 44,
+              "question_text": "What are the speakers discussing?",
+              "question_type": "main_idea",
+              "choices": {
+                "A": "Organizing a team outing",
+                "B": "Completing registration for training",
+                "C": "Coordinating a project deadline",
+                "D": "Selecting a new software tool"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 45,
+              "question_text": "Look at the graphic. Which session time is preferred by most speakers?",
+              "question_type": "graphic_reference",
+              "choices": {
+                "A": "Morning",
+                "B": "Afternoon",
+                "C": "Evening",
+                "D": "Weekend"
+              },
+              "correct_answer": "A",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 46,
+              "question_text": "Which training topic is mentioned?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Time management",
+                "B": "Leadership development",
+                "C": "Software skills",
+                "D": "Project management"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            }
+          ],
+          "topic_tags": [
+            "training",
+            "professional development",
+            "scheduling"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "Canadian",
+                "role": "manager"
+              },
+              {
+                "id": "F1",
+                "gender": "female",
+                "accent": "American",
+                "role": "employee"
+              },
+              {
+                "id": "F2",
+                "gender": "female",
+                "accent": "British",
+                "role": "employee"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 50
+          }
+        },
+        {
+          "conversation_number": 6,
+          "speaker_count": 2,
+          "has_graphic": false,
+          "conversation_script": [
+            {
+              "speaker": "F",
+              "text": "Hey Mark, did you manage to finish the client presentation?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, I wrapped it up yesterday. I'm just tweaking a few details today."
+            },
+            {
+              "speaker": "F",
+              "text": "That’s great! Do you need any help with the final touches?"
+            },
+            {
+              "speaker": "M",
+              "text": "I could use another pair of eyes on the design slides."
+            },
+            {
+              "speaker": "F",
+              "text": "Alright, I’ll check them after lunch."
+            },
+            {
+              "speaker": "M",
+              "text": "Thanks, that would be really helpful."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 47,
+              "question_text": "What has the man recently completed?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "A budget proposal",
+                "B": "A client presentation",
+                "C": "A market analysis",
+                "D": "An employee report"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 48,
+              "question_text": "What does the man plan to do today?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Review financial data",
+                "B": "Finalize presentation slides",
+                "C": "Prepare a new project plan",
+                "D": "Meet with a client"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 49,
+              "question_text": "What will the woman do after lunch?",
+              "question_type": "next_action",
+              "choices": {
+                "A": "Complete a budget proposal",
+                "B": "Review design slides",
+                "C": "Attend a team meeting",
+                "D": "Conduct a training session"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            }
+          ],
+          "topic_tags": [
+            "presentation",
+            "teamwork",
+            "office"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "Australian",
+                "role": "designer"
+              },
+              {
+                "id": "F",
+                "gender": "female",
+                "accent": "Canadian",
+                "role": "project manager"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 45
+          }
+        },
+        {
+          "conversation_number": 7,
+          "speaker_count": 3,
+          "has_graphic": false,
+          "conversation_script": [
+            {
+              "speaker": "F1",
+              "text": "Hi everyone, shall we begin the meeting?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, we’re here to discuss the upcoming product launch."
+            },
+            {
+              "speaker": "F2",
+              "text": "I’ve prepared a timeline for marketing activities. Would you like to review it now?"
+            },
+            {
+              "speaker": "M",
+              "text": "Sure, let’s start with that."
+            },
+            {
+              "speaker": "F1",
+              "text": "I think the launch event should have a special guest to draw attention."
+            },
+            {
+              "speaker": "F2",
+              "text": "That's a great idea. I’ll reach out to some potential candidates."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 50,
+              "question_text": "What is the main topic of the meeting?",
+              "question_type": "main_idea",
+              "choices": {
+                "A": "Scheduling a conference",
+                "B": "Planning a product launch",
+                "C": "Budgeting for next year",
+                "D": "Improving customer service"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 51,
+              "question_text": "What document did one of the speakers prepare?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "A financial report",
+                "B": "A marketing timeline",
+                "C": "A guest invitation list",
+                "D": "A customer feedback form"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 52,
+              "question_text": "What suggestion does the first woman make?",
+              "question_type": "inference",
+              "choices": {
+                "A": "Conducting a market survey",
+                "B": "Adding a special guest to the event",
+                "C": "Reducing marketing expenses",
+                "D": "Improving product design"
+              },
+              "correct_answer": "B",
+              "difficulty": "hard"
+            }
+          ],
+          "topic_tags": [
+            "product launch",
+            "event planning",
+            "marketing"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "American",
+                "role": "marketing manager"
+              },
+              {
+                "id": "F1",
+                "gender": "female",
+                "accent": "British",
+                "role": "event coordinator"
+              },
+              {
+                "id": "F2",
+                "gender": "female",
+                "accent": "Australian",
+                "role": "marketing assistant"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 55
+          }
+        },
+        {
+          "conversation_number": 8,
+          "speaker_count": 2,
+          "has_graphic": false,
+          "conversation_script": [
+            {
+              "speaker": "M",
+              "text": "Hi Lisa, can you confirm if the shipment has arrived?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, it arrived this morning. Everything is in order."
+            },
+            {
+              "speaker": "M",
+              "text": "Great, let's proceed with the quality check."
+            },
+            {
+              "speaker": "F",
+              "text": "I'll have the team start on that immediately."
+            },
+            {
+              "speaker": "M",
+              "text": "Please let me know as soon as they're done."
+            },
+            {
+              "speaker": "F",
+              "text": "Will do. I’ll send you a report by the end of the day."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 53,
+              "question_text": "What did the woman confirm?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "The shipment has arrived",
+                "B": "The meeting is scheduled",
+                "C": "The budget is approved",
+                "D": "The report is completed"
+              },
+              "correct_answer": "A",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 54,
+              "question_text": "What will the team do next?",
+              "question_type": "next_action",
+              "choices": {
+                "A": "Prepare a shipment",
+                "B": "Conduct a quality check",
+                "C": "Schedule a meeting",
+                "D": "Submit a budget proposal"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 55,
+              "question_text": "When will the man receive a report?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Immediately",
+                "B": "By the end of the day",
+                "C": "Next week",
+                "D": "Tomorrow morning"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            }
+          ],
+          "topic_tags": [
+            "logistics",
+            "quality control",
+            "shipping"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "Canadian",
+                "role": "logistics manager"
+              },
+              {
+                "id": "F",
+                "gender": "female",
+                "accent": "British",
+                "role": "logistics assistant"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 40
+          }
+        },
+        {
+          "conversation_number": 9,
+          "speaker_count": 3,
+          "has_graphic": false,
+          "conversation_script": [
+            {
+              "speaker": "F1",
+              "text": "Good morning, team. Ready to start the brainstorming session?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, I have some ideas on how we can improve our customer engagement."
+            },
+            {
+              "speaker": "F2",
+              "text": "I brought the feedback from last quarter's campaign."
+            },
+            {
+              "speaker": "M",
+              "text": "Great, that will be useful. Let's discuss how we can leverage social media more effectively."
+            },
+            {
+              "speaker": "F1",
+              "text": "I suggest we start a series of interactive online workshops."
+            },
+            {
+              "speaker": "F2",
+              "text": "I love that idea. It could really boost our online presence."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 56,
+              "question_text": "What is the purpose of the meeting?",
+              "question_type": "main_idea",
+              "choices": {
+                "A": "To finalize a marketing budget",
+                "B": "To plan a new product launch",
+                "C": "To develop customer engagement strategies",
+                "D": "To evaluate employee performance"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 57,
+              "question_text": "What does the man want to leverage more effectively?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Traditional media",
+                "B": "Customer feedback",
+                "C": "Social media",
+                "D": "Employee skills"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 58,
+              "question_text": "What idea does the first woman suggest?",
+              "question_type": "inference",
+              "choices": {
+                "A": "Hosting a corporate event",
+                "B": "Increasing print advertising",
+                "C": "Starting online workshops",
+                "D": "Offering discounts to clients"
+              },
+              "correct_answer": "C",
+              "difficulty": "hard"
+            }
+          ],
+          "topic_tags": [
+            "customer engagement",
+            "marketing",
+            "strategy"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "American",
+                "role": "marketing strategist"
+              },
+              {
+                "id": "F1",
+                "gender": "female",
+                "accent": "Canadian",
+                "role": "team leader"
+              },
+              {
+                "id": "F2",
+                "gender": "female",
+                "accent": "Australian",
+                "role": "analyst"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 55
+          }
+        },
+        {
+          "conversation_number": 10,
+          "speaker_count": 2,
+          "has_graphic": true,
+          "graphic_type": "map",
+          "graphic_description": "[MAP: Office Layout showing Reception, Conference Room A, Conference Room B, Cafeteria, Exit]",
+          "conversation_script": [
+            {
+              "speaker": "F",
+              "text": "Hi John, could you tell me where the conference rooms are?"
+            },
+            {
+              "speaker": "M",
+              "text": "Sure, Conference Room A is next to Reception, and Conference Room B is near the Cafeteria."
+            },
+            {
+              "speaker": "F",
+              "text": "Thanks. I'm supposed to meet a client in Conference Room B."
+            },
+            {
+              "speaker": "M",
+              "text": "No problem. It's just a short walk from here."
+            },
+            {
+              "speaker": "F",
+              "text": "Great, I’ll head there now. Thank you for your help."
+            },
+            {
+              "speaker": "M",
+              "text": "You're welcome. Have a good meeting!"
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 59,
+              "question_text": "What location is the woman looking for?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Reception",
+                "B": "Conference Room A",
+                "C": "Conference Room B",
+                "D": "Cafeteria"
+              },
+              "correct_answer": "C",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 60,
+              "question_text": "Look at the graphic. Where is Conference Room A located?",
+              "question_type": "graphic_reference",
+              "choices": {
+                "A": "Next to Reception",
+                "B": "Near the Cafeteria",
+                "C": "Beside the Exit",
+                "D": "Above the Main Hall"
+              },
+              "correct_answer": "A",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 61,
+              "question_text": "Who is the woman meeting?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "A new employee",
+                "B": "A manager",
+                "C": "A client",
+                "D": "A supplier"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "office navigation",
+            "meetings",
+            "visitors"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "British",
+                "role": "receptionist"
+              },
+              {
+                "id": "F",
+                "gender": "female",
+                "accent": "American",
+                "role": "visitor"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 45
+          }
+        },
+        {
+          "conversation_number": 11,
+          "speaker_count": 2,
+          "has_graphic": false,
+          "conversation_script": [
+            {
+              "speaker": "M",
+              "text": "Hi Sarah, did the supplier confirm the delivery date?"
+            },
+            {
+              "speaker": "F",
+              "text": "Yes, they confirmed it for this Thursday."
+            },
+            {
+              "speaker": "M",
+              "text": "Perfect. We need those parts for the production line upgrade."
+            },
+            {
+              "speaker": "F",
+              "text": "I'll coordinate with the team to ensure everything is ready for installation."
+            },
+            {
+              "speaker": "M",
+              "text": "Good. Let’s make sure there are no delays."
+            },
+            {
+              "speaker": "F",
+              "text": "Absolutely. I'll send a reminder to the team today."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 62,
+              "question_text": "What did the woman confirm?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "A meeting schedule",
+                "B": "A delivery date",
+                "C": "A budget estimate",
+                "D": "A project deadline"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 63,
+              "question_text": "What will the woman do next?",
+              "question_type": "next_action",
+              "choices": {
+                "A": "Order new parts",
+                "B": "Schedule a meeting",
+                "C": "Coordinate with the team",
+                "D": "Send an invoice"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 64,
+              "question_text": "What is the purpose of the delivery?",
+              "question_type": "inference",
+              "choices": {
+                "A": "To replace defective parts",
+                "B": "To upgrade the production line",
+                "C": "To launch a new product",
+                "D": "To restock inventory"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "logistics",
+            "supply chain",
+            "manufacturing"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "Australian",
+                "role": "operations manager"
+              },
+              {
+                "id": "F",
+                "gender": "female",
+                "accent": "Canadian",
+                "role": "supply coordinator"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 45
+          }
+        },
+        {
+          "conversation_number": 12,
+          "speaker_count": 3,
+          "has_graphic": false,
+          "conversation_script": [
+            {
+              "speaker": "F1",
+              "text": "Hi team, could we quickly review the project milestones?"
+            },
+            {
+              "speaker": "M",
+              "text": "Sure, we’re on track with the initial phases."
+            },
+            {
+              "speaker": "F2",
+              "text": "Great, and how about the testing phase?"
+            },
+            {
+              "speaker": "M",
+              "text": "That’s scheduled to start next week, and we should complete it by the end of the month."
+            },
+            {
+              "speaker": "F1",
+              "text": "Perfect. Let's ensure everyone has the resources they need."
+            },
+            {
+              "speaker": "F2",
+              "text": "I'll double check with each department to confirm."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 65,
+              "question_text": "What are the speakers reviewing?",
+              "question_type": "main_idea",
+              "choices": {
+                "A": "Marketing strategy",
+                "B": "Project milestones",
+                "C": "Budget allocation",
+                "D": "Employee performance"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 66,
+              "question_text": "When is the testing phase scheduled to begin?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "This week",
+                "B": "Next week",
+                "C": "Next month",
+                "D": "Next quarter"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 67,
+              "question_text": "What will the second woman do next?",
+              "question_type": "next_action",
+              "choices": {
+                "A": "Check resource availability",
+                "B": "Prepare a financial report",
+                "C": "Schedule a team meeting",
+                "D": "Conduct employee training"
+              },
+              "correct_answer": "A",
+              "difficulty": "hard"
+            }
+          ],
+          "topic_tags": [
+            "project management",
+            "milestones",
+            "scheduling"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "American",
+                "role": "project manager"
+              },
+              {
+                "id": "F1",
+                "gender": "female",
+                "accent": "British",
+                "role": "team leader"
+              },
+              {
+                "id": "F2",
+                "gender": "female",
+                "accent": "Canadian",
+                "role": "coordinator"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 50
+          }
+        },
+        {
+          "conversation_number": 13,
+          "speaker_count": 2,
+          "has_graphic": false,
+          "conversation_script": [
+            {
+              "speaker": "F",
+              "text": "Hi Mike, have you finalized the travel itinerary for the conference?"
+            },
+            {
+              "speaker": "M",
+              "text": "Yes, I booked the flights and hotel already."
+            },
+            {
+              "speaker": "F",
+              "text": "Great. Do we need to arrange transportation from the airport?"
+            },
+            {
+              "speaker": "M",
+              "text": "No, the hotel provides a complimentary shuttle service."
+            },
+            {
+              "speaker": "F",
+              "text": "That’s convenient. Can you send me the details?"
+            },
+            {
+              "speaker": "M",
+              "text": "I’ll email them to you right after this call."
+            }
+          ],
+          "questions": [
+            {
+              "question_number": 68,
+              "question_text": "What has the man already arranged?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Meeting agendas",
+                "B": "Flights and hotel",
+                "C": "Conference registration",
+                "D": "Employee schedules"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 69,
+              "question_text": "What does the woman ask about transportation?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "If they need a taxi",
+                "B": "If there is a shuttle",
+                "C": "If they have a rental car",
+                "D": "If they are walking"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 70,
+              "question_text": "What will the man do after the call?",
+              "question_type": "next_action",
+              "choices": {
+                "A": "Print the itinerary",
+                "B": "Schedule a meeting",
+                "C": "Email travel details",
+                "D": "Book a conference room"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "travel planning",
+            "conference",
+            "logistics"
+          ],
+          "audio_direction": {
+            "speakers": [
+              {
+                "id": "M",
+                "gender": "male",
+                "accent": "British",
+                "role": "administrator"
+              },
+              {
+                "id": "F",
+                "gender": "female",
+                "accent": "American",
+                "role": "manager"
+              }
+            ],
+            "pace": "natural",
+            "total_duration_seconds": 45
+          }
+        }
+      ],
+      "feedback_bundle": {
+        "explanations_count": 39,
+        "includes_distractor_analysis": true,
+        "includes_skill_tags": true,
+        "includes_tips": true,
+        "ai_coach_ready": true
+      }
+    },
+    {
+      "section": "LISTENING",
+      "part": 4,
+      "questions": [
+        {
+          "talk_number": 1,
+          "talk_type": "announcement",
+          "has_graphic": false,
+          "talk_script": "Good afternoon, everyone. As part of our commitment to environmental sustainability, we are pleased to announce the installation of new recycling bins on each floor. These bins are clearly labeled for plastics, paper, and general waste. Please ensure that you dispose of your waste correctly. Additionally, we encourage everyone to reduce their use of single-use plastics by bringing reusable containers and bottles. Together, we can make a significant impact. Thank you for your cooperation.",
+          "questions": [
+            {
+              "question_number": 71,
+              "question_text": "What is the purpose of the announcement?",
+              "question_type": "main_purpose",
+              "choices": {
+                "A": "To update employees on a new policy",
+                "B": "To announce a new recycling program",
+                "C": "To inform about a company event",
+                "D": "To introduce new office hours"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 72,
+              "question_text": "What does the speaker encourage employees to do?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Bring reusable containers",
+                "B": "Participate in a workshop",
+                "C": "Attend a meeting",
+                "D": "Submit a report"
+              },
+              "correct_answer": "A",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 73,
+              "question_text": "Where are the new recycling bins located?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "In the cafeteria",
+                "B": "Next to the elevators",
+                "C": "On each floor",
+                "D": "In the parking lot"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "sustainability",
+            "office",
+            "environment"
+          ],
+          "audio_direction": {
+            "speaker": {
+              "gender": "female",
+              "accent": "American",
+              "role": "office_manager"
+            },
+            "pace": "clear_moderate",
+            "total_duration_seconds": 40
+          }
+        },
+        {
+          "talk_number": 2,
+          "talk_type": "voicemail",
+          "has_graphic": false,
+          "talk_script": "Hi Sarah, this is Alex from TechSupply. I'm calling to let you know that your order will be delayed by two days due to a shipping issue. We apologize for the inconvenience and are working to expedite your delivery. We expect your package to arrive by Thursday instead of Tuesday. Please feel free to contact me if you have any questions. My number is 555-1234. Thank you for your understanding.",
+          "questions": [
+            {
+              "question_number": 74,
+              "question_text": "What is the main purpose of the message?",
+              "question_type": "main_purpose",
+              "choices": {
+                "A": "To confirm an order",
+                "B": "To announce a delivery delay",
+                "C": "To request a payment",
+                "D": "To schedule a meeting"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 75,
+              "question_text": "When should the package now arrive?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Monday",
+                "B": "Tuesday",
+                "C": "Wednesday",
+                "D": "Thursday"
+              },
+              "correct_answer": "D",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 76,
+              "question_text": "What does Alex offer in the message?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "A refund",
+                "B": "Technical support",
+                "C": "To provide more information",
+                "D": "A price discount"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "logistics",
+            "customer service",
+            "shipping"
+          ],
+          "audio_direction": {
+            "speaker": {
+              "gender": "male",
+              "accent": "British",
+              "role": "supplier"
+            },
+            "pace": "clear_moderate",
+            "total_duration_seconds": 35
+          }
+        },
+        {
+          "talk_number": 3,
+          "talk_type": "news broadcast",
+          "has_graphic": true,
+          "graphic_type": "chart",
+          "graphic_description": "[CHART: Economic Indicators showing GDP Growth, Unemployment Rate, Inflation Rate]",
+          "talk_script": "Good morning, I'm Emily Johnson with your business news update. Today, the national unemployment rate has decreased slightly to 4.5%, reflecting positive trends in the job market. Meanwhile, GDP growth remains steady at 3.2% for the third quarter. However, inflation rates have seen a small increase to 2.8%. Analysts suggest this may impact consumer spending in the coming months. Stay tuned for more updates.",
+          "questions": [
+            {
+              "question_number": 77,
+              "question_text": "What is the current unemployment rate?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "3.2%",
+                "B": "4.5%",
+                "C": "2.8%",
+                "D": "5.0%"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 78,
+              "question_text": "What has happened to the GDP growth rate?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "It has decreased.",
+                "B": "It has increased.",
+                "C": "It remains steady.",
+                "D": "It is unknown."
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 79,
+              "question_text": "Look at the graphic. Which indicator might affect consumer spending?",
+              "question_type": "graphic_reference",
+              "choices": {
+                "A": "GDP Growth",
+                "B": "Unemployment Rate",
+                "C": "Inflation Rate",
+                "D": "Interest Rate"
+              },
+              "correct_answer": "C",
+              "difficulty": "hard"
+            }
+          ],
+          "topic_tags": [
+            "economy",
+            "news",
+            "business"
+          ],
+          "audio_direction": {
+            "speaker": {
+              "gender": "female",
+              "accent": "Canadian",
+              "role": "news_anchor"
+            },
+            "pace": "clear_moderate",
+            "total_duration_seconds": 50
+          }
+        },
+        {
+          "talk_number": 4,
+          "talk_type": "meeting excerpt",
+          "has_graphic": false,
+          "talk_script": "Hello team, thank you for joining today's meeting. As you know, we are in the final stages of our project. I want to emphasize the importance of adhering to our timeline to ensure successful delivery. Please make sure all your updates are submitted by Friday. We'll have another review session early next week to go over the final details. Let's keep up the good work and stay on track.",
+          "questions": [
+            {
+              "question_number": 80,
+              "question_text": "What is the main focus of the meeting?",
+              "question_type": "main_purpose",
+              "choices": {
+                "A": "To introduce a new project",
+                "B": "To discuss project timelines",
+                "C": "To review budget allocations",
+                "D": "To evaluate team performance"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 81,
+              "question_text": "What are team members asked to do by Friday?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Submit updates",
+                "B": "Attend a training session",
+                "C": "Complete a survey",
+                "D": "Schedule a follow-up meeting"
+              },
+              "correct_answer": "A",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 82,
+              "question_text": "When is the next review session scheduled?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Tomorrow",
+                "B": "End of the month",
+                "C": "Early next week",
+                "D": "In two weeks"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "project management",
+            "team meeting",
+            "deadlines"
+          ],
+          "audio_direction": {
+            "speaker": {
+              "gender": "male",
+              "accent": "American",
+              "role": "project_manager"
+            },
+            "pace": "clear_moderate",
+            "total_duration_seconds": 45
+          }
+        },
+        {
+          "talk_number": 5,
+          "talk_type": "advertisement",
+          "has_graphic": true,
+          "graphic_type": "coupon",
+          "graphic_description": "[COUPON: 20% off next purchase at TechMart, valid until December 31]",
+          "talk_script": "Attention shoppers! For a limited time, we're offering a 20% discount on your next purchase at TechMart. Simply present this coupon at checkout to receive your discount. From the latest gadgets to essential electronics, find everything you need at unbeatable prices. Hurry, this offer is valid until December 31. Visit any of our locations or shop online. Don't miss out!",
+          "questions": [
+            {
+              "question_number": 83,
+              "question_text": "What is being advertised?",
+              "question_type": "main_purpose",
+              "choices": {
+                "A": "A new product line",
+                "B": "A store opening",
+                "C": "A discount offer",
+                "D": "A customer survey"
+              },
+              "correct_answer": "C",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 84,
+              "question_text": "What must shoppers do to receive the discount?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Sign up for a membership",
+                "B": "Present a coupon at checkout",
+                "C": "Attend a promotional event",
+                "D": "Complete a survey online"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 85,
+              "question_text": "Look at the graphic. Until when is the offer valid?",
+              "question_type": "graphic_reference",
+              "choices": {
+                "A": "December 15",
+                "B": "December 31",
+                "C": "January 15",
+                "D": "January 31"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "retail",
+            "promotion",
+            "shopping"
+          ],
+          "audio_direction": {
+            "speaker": {
+              "gender": "female",
+              "accent": "Australian",
+              "role": "announcer"
+            },
+            "pace": "clear_moderate",
+            "total_duration_seconds": 40
+          }
+        },
+        {
+          "talk_number": 6,
+          "talk_type": "tour guide narration",
+          "has_graphic": false,
+          "talk_script": "Welcome to the art gallery. My name is Laura, and I'll be your guide today. We'll begin our tour with the modern art exhibit located on the first floor. As we proceed, I'll provide insights into the artists and their masterpieces. Feel free to ask questions at any time. Our tour will last approximately one hour, and we'll conclude at the gift shop where you can find souvenirs and more information about upcoming exhibitions. Let's get started.",
+          "questions": [
+            {
+              "question_number": 86,
+              "question_text": "What is the purpose of the tour?",
+              "question_type": "main_purpose",
+              "choices": {
+                "A": "To sell art pieces",
+                "B": "To introduce the gallery's history",
+                "C": "To guide visitors through an exhibit",
+                "D": "To recruit new members"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 87,
+              "question_text": "What will the guide provide during the tour?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Free drinks",
+                "B": "Artist insights",
+                "C": "Souvenirs",
+                "D": "Transportation"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 88,
+              "question_text": "Where does the tour end?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "In the lobby",
+                "B": "In the gift shop",
+                "C": "On the second floor",
+                "D": "In the auditorium"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "tourism",
+            "art",
+            "culture"
+          ],
+          "audio_direction": {
+            "speaker": {
+              "gender": "female",
+              "accent": "British",
+              "role": "tour_guide"
+            },
+            "pace": "clear_moderate",
+            "total_duration_seconds": 50
+          }
+        },
+        {
+          "talk_number": 7,
+          "talk_type": "advertisement",
+          "has_graphic": false,
+          "talk_script": "Discover the taste of Italy right in your neighborhood at Bella Italia Restaurant. Our chefs use only the freshest ingredients to prepare authentic Italian dishes that will transport you straight to Rome. Whether you're craving a classic spaghetti carbonara or a rich tiramisu, we have something for every palate. Join us for a memorable dining experience. Bella Italia – where every meal is a celebration.",
+          "questions": [
+            {
+              "question_number": 89,
+              "question_text": "What is being promoted?",
+              "question_type": "main_purpose",
+              "choices": {
+                "A": "A cooking class",
+                "B": "A restaurant",
+                "C": "A food festival",
+                "D": "A travel package"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 90,
+              "question_text": "What does the restaurant promise?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Free delivery",
+                "B": "Authentic Italian dishes",
+                "C": "Live entertainment",
+                "D": "Discounted prices"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 91,
+              "question_text": "What experience does the restaurant offer?",
+              "question_type": "inference",
+              "choices": {
+                "A": "Casual dining",
+                "B": "Home cooking",
+                "C": "A family gathering",
+                "D": "A celebration"
+              },
+              "correct_answer": "D",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "dining",
+            "food",
+            "promotion"
+          ],
+          "audio_direction": {
+            "speaker": {
+              "gender": "male",
+              "accent": "American",
+              "role": "announcer"
+            },
+            "pace": "clear_moderate",
+            "total_duration_seconds": 35
+          }
+        },
+        {
+          "talk_number": 8,
+          "talk_type": "introduction",
+          "has_graphic": false,
+          "talk_script": "Ladies and gentlemen, welcome to the annual Tech Innovators Conference. I'm honored to introduce our keynote speaker today, Dr. Michael Evans, a renowned expert in artificial intelligence and machine learning. Dr. Evans has over 20 years of experience in the field and has published numerous papers on the impact of AI on modern technology. Please join me in welcoming Dr. Evans to the stage.",
+          "questions": [
+            {
+              "question_number": 92,
+              "question_text": "What event is taking place?",
+              "question_type": "main_purpose",
+              "choices": {
+                "A": "A product launch",
+                "B": "A training session",
+                "C": "A conference",
+                "D": "A workshop"
+              },
+              "correct_answer": "C",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 93,
+              "question_text": "Who is the keynote speaker?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Dr. Michael Evans",
+                "B": "Mr. John Smith",
+                "C": "Professor Emily Brown",
+                "D": "Dr. Sarah Johnson"
+              },
+              "correct_answer": "A",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 94,
+              "question_text": "What is Dr. Evans known for?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "His work in robotics",
+                "B": "His books on business",
+                "C": "His expertise in AI",
+                "D": "His experience in finance"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "conference",
+            "technology",
+            "AI"
+          ],
+          "audio_direction": {
+            "speaker": {
+              "gender": "female",
+              "accent": "British",
+              "role": "host"
+            },
+            "pace": "clear_moderate",
+            "total_duration_seconds": 35
+          }
+        },
+        {
+          "talk_number": 9,
+          "talk_type": "recorded message",
+          "has_graphic": false,
+          "talk_script": "Thank you for calling the customer support line. Our office hours are from 9 AM to 5 PM, Monday through Friday. If you need immediate assistance outside of these hours, please visit our website or email us at support@company.com. One of our representatives will get back to you as soon as possible. Thank you for your patience.",
+          "questions": [
+            {
+              "question_number": 95,
+              "question_text": "What is the purpose of this message?",
+              "question_type": "main_purpose",
+              "choices": {
+                "A": "To offer a special promotion",
+                "B": "To provide office hours information",
+                "C": "To conduct a customer survey",
+                "D": "To announce a new product"
+              },
+              "correct_answer": "B",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 96,
+              "question_text": "What should callers do if they need assistance outside office hours?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Call a different number",
+                "B": "Contact the manager directly",
+                "C": "Visit the website or email support",
+                "D": "Leave a voicemail"
+              },
+              "correct_answer": "C",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 97,
+              "question_text": "When are the office hours?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "8 AM to 4 PM",
+                "B": "9 AM to 5 PM",
+                "C": "10 AM to 6 PM",
+                "D": "7 AM to 3 PM"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            }
+          ],
+          "topic_tags": [
+            "customer service",
+            "office hours",
+            "communication"
+          ],
+          "audio_direction": {
+            "speaker": {
+              "gender": "male",
+              "accent": "Canadian",
+              "role": "customer_service"
+            },
+            "pace": "clear_moderate",
+            "total_duration_seconds": 30
+          }
+        },
+        {
+          "talk_number": 10,
+          "talk_type": "announcement",
+          "has_graphic": false,
+          "talk_script": "Attention passengers, we regret to inform you that train service on Line 3 has been temporarily suspended due to maintenance work. We apologize for any inconvenience this may cause. Please use alternate transportation options such as bus routes 10 and 15, which will continue to operate as scheduled. We appreciate your understanding and patience during this time.",
+          "questions": [
+            {
+              "question_number": 98,
+              "question_text": "What is being announced?",
+              "question_type": "main_purpose",
+              "choices": {
+                "A": "A new train service",
+                "B": "A schedule change",
+                "C": "A service disruption",
+                "D": "A fare increase"
+              },
+              "correct_answer": "C",
+              "difficulty": "easy"
+            },
+            {
+              "question_number": 99,
+              "question_text": "What are passengers advised to do?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Take a taxi",
+                "B": "Use bus routes 10 and 15",
+                "C": "Wait for the next train",
+                "D": "Contact customer service"
+              },
+              "correct_answer": "B",
+              "difficulty": "medium"
+            },
+            {
+              "question_number": 100,
+              "question_text": "What is the reason for the service interruption?",
+              "question_type": "specific_detail",
+              "choices": {
+                "A": "Weather conditions",
+                "B": "An accident",
+                "C": "Routine maintenance",
+                "D": "Staff shortage"
+              },
+              "correct_answer": "C",
+              "difficulty": "hard"
+            }
+          ],
+          "topic_tags": [
+            "transportation",
+            "public service",
+            "announcements"
+          ],
+          "audio_direction": {
+            "speaker": {
+              "gender": "female",
+              "accent": "Australian",
+              "role": "station_announcer"
+            },
+            "pace": "clear_moderate",
+            "total_duration_seconds": 40
+          }
+        }
+      ],
+      "feedback_bundle": {
+        "explanations_count": 30,
+        "includes_distractor_analysis": true,
+        "includes_skill_tags": true,
+        "includes_tips": true,
+        "ai_coach_ready": true
+      }
+    }
+  ]
+}

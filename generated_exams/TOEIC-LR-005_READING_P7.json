@@ -1,0 +1,286 @@
+{
+  "exam_id": "TOEIC-LR-005",
+  "part": 7,
+  "questions": {
+    "single_passages": [
+      {
+        "passage_set_number": 1,
+        "passage_type": "single",
+        "text_type": "email",
+        "passage": "From: Lisa Tran <l.tran@globalfinance.com>\nTo: Project Teams\nSubject: Project Update and Next Steps\nDate: March 12\n\nDear team,\n\nAs we move forward with the final stages of the project, I want to update you on the upcoming tasks and deadlines. The final report is due by March 25, and all data analysis should be completed by March 20. Please make sure your sections are ready for review by March 18. If you have any questions, feel free to reach out. Let's ensure we remain on schedule.\n\nBest regards,\nLisa Tran\nProject Manager",
+        "questions": [
+          {
+            "question_number": 147,
+            "question_text": "What is the main purpose of the email?",
+            "question_type": "main_purpose",
+            "choices": {
+              "A": "To announce a new project",
+              "B": "To provide a project update and future tasks",
+              "C": "To introduce a new team member",
+              "D": "To request feedback on a recent event"
+            },
+            "correct_answer": "B",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The email outlines the upcoming tasks and deadlines for the project, indicating its main purpose is to update and guide the team on next steps."
+              },
+              "distractor_analysis": {
+                "A": "This is incorrect because the email does not introduce a new project; it focuses on an existing one.",
+                "C": "There is no mention of a new team member in the email.",
+                "D": "Feedback on a recent event is not requested or mentioned."
+              }
+            }
+          },
+          {
+            "question_number": 148,
+            "question_text": "By what date should the data analysis be completed?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "March 18",
+              "B": "March 20",
+              "C": "March 25",
+              "D": "March 12"
+            },
+            "correct_answer": "B",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "The email specifies that all data analysis should be completed by March 20."
+              },
+              "distractor_analysis": {
+                "A": "March 18 is when sections should be ready for review, not the data analysis deadline.",
+                "C": "March 25 is the due date for the final report, not data analysis.",
+                "D": "March 12 is the date of the email, not a deadline."
+              }
+            }
+          },
+          {
+            "question_number": 149,
+            "question_text": "Who is the sender of the email?",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "A team member",
+              "B": "The CEO",
+              "C": "The Project Manager",
+              "D": "The HR Manager"
+            },
+            "correct_answer": "C",
+            "difficulty": "easy",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "Lisa Tran, the sender, signs off as the Project Manager."
+              },
+              "distractor_analysis": {
+                "A": "The email is sent by the Project Manager, not a team member.",
+                "B": "There is no indication the CEO sent the email.",
+                "D": "HR Manager is not mentioned in the email."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "project_management",
+          "deadlines"
+        ]
+      }
+    ],
+    "double_passages": [
+      {
+        "passage_set_number": 11,
+        "passage_type": "double",
+        "passages": [
+          {
+            "text_type": "job_advertisement",
+            "text": "Position: Marketing Specialist\nLocation: New York\nCompany: Stellar Innovations\nDescription: We are seeking an experienced Marketing Specialist to join our dynamic team. The ideal candidate will have at least three years of experience in digital marketing and be proficient with social media platforms. Responsibilities include developing marketing strategies, executing campaigns, and analyzing performance metrics. Competitive salary offered.\nContact: hr@stellarinnovations.com",
+            "label": "Text 1"
+          },
+          {
+            "text_type": "cover_letter",
+            "text": "Dear Hiring Manager,\n\nI am writing to express my interest in the Marketing Specialist position advertised by Stellar Innovations. With over four years of experience in digital marketing and a proven track record in social media campaign management, I believe I am a strong candidate for this role. I am particularly drawn to the opportunity to work at your innovative company and contribute to the team.\n\nThank you for considering my application.\n\nSincerely,\nEmily Parker",
+            "label": "Text 2"
+          }
+        ],
+        "questions": [
+          {
+            "question_number": 185,
+            "question_text": "What position is being advertised?",
+            "source": "text_1_only",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Sales Manager",
+              "B": "Marketing Specialist",
+              "C": "Social Media Coordinator",
+              "D": "Brand Ambassador"
+            },
+            "correct_answer": "B",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "Text 1 clearly states the position being advertised is Marketing Specialist."
+              },
+              "distractor_analysis": {
+                "A": "Sales Manager is not mentioned in the job ad.",
+                "C": "Social Media Coordinator is a responsibility, not the position title.",
+                "D": "Brand Ambassador is not mentioned."
+              }
+            }
+          },
+          {
+            "question_number": 186,
+            "question_text": "What experience does the applicant emphasize in their cover letter?",
+            "source": "text_2_only",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Email marketing",
+              "B": "Graphic design",
+              "C": "Social media campaign management",
+              "D": "Public relations"
+            },
+            "correct_answer": "C",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "In Text 2, Emily Parker mentions her experience in social media campaign management."
+              },
+              "distractor_analysis": {
+                "A": "Email marketing is not mentioned.",
+                "B": "Graphic design is not mentioned.",
+                "D": "Public relations is not discussed."
+              }
+            }
+          },
+          {
+            "question_number": 187,
+            "question_text": "What requirement in Text 1 does the applicant meet according to Text 2?",
+            "source": "cross_reference",
+            "question_type": "cross_text_reference",
+            "choices": {
+              "A": "Proficiency in graphic design",
+              "B": "Three years of digital marketing experience",
+              "C": "Experience in content writing",
+              "D": "Ability to travel frequently"
+            },
+            "correct_answer": "B",
+            "difficulty": "hard",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "Text 1 requires three years of digital marketing experience, which Emily Parker claims to have over four years of experience in, as stated in Text 2."
+              },
+              "distractor_analysis": {
+                "A": "Graphic design isn't a specified requirement.",
+                "C": "Content writing isn't mentioned as a requirement.",
+                "D": "Travel isn't mentioned as a requirement."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "job_posting",
+          "application"
+        ]
+      }
+    ],
+    "triple_passages": [
+      {
+        "passage_set_number": 13,
+        "passage_type": "triple",
+        "passages": [
+          {
+            "text_type": "notice",
+            "text": "Notice: Upcoming Office Renovations\nPlease be informed that office renovations will begin on April 1 and are expected to last until April 15. During this time, certain areas may be inaccessible. We apologize for any inconvenience and appreciate your cooperation. For questions, contact facilities@companysite.com.",
+            "label": "Text 1"
+          },
+          {
+            "text_type": "email",
+            "text": "From: John Wilson <j.wilson@companysite.com>\nTo: All Staff\nSubject: Office Renovation Details\n\nDear Team,\n\nAs you know, renovations will commence next month. Please make sure to remove any personal items from workstations by March 31. The renovation will occur in phases, starting with the east wing. We'll provide updates throughout the process.\n\nBest,\nJohn",
+            "label": "Text 2"
+          },
+          {
+            "text_type": "meeting_minutes",
+            "text": "Meeting Minutes: Renovation Planning\nDate: March 10\nAttendees: Facilities Team, Department Heads\nKey Points:\n- Renovations begin April 1, with an expected end date of April 15.\n- Initial focus on east wing; other areas to follow.\n- Staff will receive regular updates via email.\n- Queries to be directed to the Facilities Team.",
+            "label": "Text 3"
+          }
+        ],
+        "questions": [
+          {
+            "question_number": 195,
+            "question_text": "When are the renovations scheduled to start?",
+            "source": "cross_reference",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "March 31",
+              "B": "April 1",
+              "C": "April 5",
+              "D": "April 15"
+            },
+            "correct_answer": "B",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "All texts indicate that the renovations will start on April 1."
+              },
+              "distractor_analysis": {
+                "A": "March 31 is the date employees need to clear workstations.",
+                "C": "April 5 is not mentioned as a start date.",
+                "D": "April 15 is the expected completion date, not the start date."
+              }
+            }
+          },
+          {
+            "question_number": 196,
+            "question_text": "Which area will the renovation focus on first?",
+            "source": "text_2_only",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "West wing",
+              "B": "North wing",
+              "C": "South wing",
+              "D": "East wing"
+            },
+            "correct_answer": "D",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "Text 2 mentions that the renovation will begin with the east wing."
+              },
+              "distractor_analysis": {
+                "A": "West wing is not mentioned for initial focus.",
+                "B": "North wing is not mentioned.",
+                "C": "South wing is not mentioned."
+              }
+            }
+          },
+          {
+            "question_number": 197,
+            "question_text": "What is recommended for staff to do before March 31?",
+            "source": "cross_reference",
+            "question_type": "specific_detail",
+            "choices": {
+              "A": "Review renovation plans",
+              "B": "Attend a meeting",
+              "C": "Remove personal items from workstations",
+              "D": "Contact the Facilities Team"
+            },
+            "correct_answer": "C",
+            "difficulty": "medium",
+            "feedback": {
+              "correct_answer_explanation": {
+                "text": "Text 2 instructs staff to remove personal items from workstations by March 31."
+              },
+              "distractor_analysis": {
+                "A": "Reviewing plans is not mentioned as a requirement.",
+                "B": "Attending a meeting is not mentioned.",
+                "D": "Contacting the Facilities Team is for questions, not a mandatory action."
+              }
+            }
+          }
+        ],
+        "topic_tags": [
+          "facilities_management",
+          "office_renovations"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "exam_id": "TOEIC-LR-009",
+  "exam_type": "TOEIC_LISTENING",
+  "generated_at": "2026-02-24T00:00:00Z",
+  "sections": [
+    {
+      "section": "LISTENING",
+      "time_minutes": 45,
+      "total_questions": 69,
+      "parts": [
+        {
+          "part_number": 3,
+          "part_name": "Conversations",
+          "question_count": 39,
+          "items": [
+            {
+              "conversation_number": 1,
+              "speaker_count": 2,
+              "has_graphic": false,
+              "conversation_script": [
+                {
+                  "speaker": "M",
+                  "text": "Hi Emily, have you finished reviewing the quarterly sales report?"
+                },
+                {
+                  "speaker": "F",
+                  "text": "Yes, I just emailed it to you. There are some insights we should discuss."
+                },
+                {
+                  "speaker": "M",
+                  "text": "Great, let's schedule a meeting to go over it. Are you free this afternoon?"
+                },
+                {
+                  "speaker": "F",
+                  "text": "I'm booked today. How about tomorrow morning?"
+                },
+                {
+                  "speaker": "M",
+                  "text": "Tomorrow works for me. Let's meet at 10 AM in my office."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 32,
+                  "question_text": "What did the woman recently do?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Completed a project",
+                    "B": "Reviewed a report",
+                    "C": "Sent a client email",
+                    "D": "Booked a meeting room"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 33,
+                  "question_text": "When will the speakers meet?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "This afternoon",
+                    "B": "Tomorrow morning",
+                    "C": "Tomorrow afternoon",
+                    "D": "Next week"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 34,
+                  "question_text": "Where will they meet?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "In the woman's office",
+                    "B": "In the man's office",
+                    "C": "In a conference room",
+                    "D": "At a coffee shop"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "reports",
+                "meetings"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "American",
+                    "role": "manager"
+                  },
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "British",
+                    "role": "assistant"
+                  }
+                ],
+                "pace": "natural",
+                "total_duration_seconds": 50
+              }
+            },
+            {
+              "conversation_number": 2,
+              "speaker_count": 3,
+              "has_graphic": true,
+              "graphic_type": "schedule",
+              "graphic_description": "[TABLE: Project Schedule with tasks listed by dates]",
+              "conversation_script": [
+                {
+                  "speaker": "F",
+                  "text": "Hey John, have you seen the updated project schedule?"
+                },
+                {
+                  "speaker": "M1",
+                  "text": "No, I haven't had a chance to look at it yet. Is there anything new?"
+                },
+                {
+                  "speaker": "M2",
+                  "text": "We’ve moved the design phase to next week. You'll find the details in the email I sent earlier."
+                },
+                {
+                  "speaker": "F",
+                  "text": "Got it. I'll read through that email and adjust my plans."
+                },
+                {
+                  "speaker": "M1",
+                  "text": "Thanks for the heads-up. Let me know if there's anything urgent."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 35,
+                  "question_text": "What change was made to the project schedule?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "The deadline was extended",
+                    "B": "The budget was increased",
+                    "C": "The design phase was moved",
+                    "D": "The team was expanded"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 36,
+                  "question_text": "According to the graphic, when is the design phase now scheduled?",
+                  "question_type": "graphic_reference",
+                  "choices": {
+                    "A": "Next week",
+                    "B": "This week",
+                    "C": "Next month",
+                    "D": "Tomorrow"
+                  },
+                  "correct_answer": "A",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 37,
+                  "question_text": "What will the woman do next?",
+                  "question_type": "next_action",
+                  "choices": {
+                    "A": "Update the team",
+                    "B": "Review the email",
+                    "C": "Meet with the manager",
+                    "D": "Create a report"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "hard"
+                }
+              ],
+              "topic_tags": [
+                "project management",
+                "scheduling"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "Australian",
+                    "role": "project_manager"
+                  },
+                  {
+                    "id": "M1",
+                    "gender": "male",
+                    "accent": "Canadian",
+                    "role": "team_member"
+                  },
+                  {
+                    "id": "M2",
+                    "gender": "male",
+                    "accent": "American",
+                    "role": "project_lead"
+                  }
+                ],
+                "pace": "natural",
+                "total_duration_seconds": 55
+              }
+            }
+          ]
+        },
+        {
+          "part_number": 4,
+          "part_name": "Talks",
+          "question_count": 30,
+          "items": [
+            {
+              "talk_number": 1,
+              "talk_type": "announcement",
+              "has_graphic": false,
+              "talk_script": "Attention all passengers. Due to weather conditions, Flight 302 to Chicago has been delayed. We anticipate a new departure time of 3:15 PM. Please stay tuned for further updates. We apologize for the inconvenience and appreciate your understanding.",
+              "questions": [
+                {
+                  "question_number": 71,
+                  "question_text": "What is the purpose of the announcement?",
+                  "question_type": "purpose",
+                  "choices": {
+                    "A": "To announce a flight cancellation",
+                    "B": "To update passengers on a delay",
+                    "C": "To board passengers for departure",
+                    "D": "To offer compensation for delays"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 72,
+                  "question_text": "What time is the new departure scheduled?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "2:00 PM",
+                    "B": "3:15 PM",
+                    "C": "4:00 PM",
+                    "D": "5:30 PM"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 73,
+                  "question_text": "Why has the flight been delayed?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Mechanical issues",
+                    "B": "Weather conditions",
+                    "C": "Crew availability",
+                    "D": "Late arrival of the aircraft"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "aviation",
+                "customer_service"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "female",
+                  "accent": "British",
+                  "role": "airport_announcer"
+                },
+                "pace": "clear_moderate",
+                "total_duration_seconds": 30
+              }
+            },
+            {
+              "talk_number": 2,
+              "talk_type": "voicemail",
+              "has_graphic": true,
+              "graphic_type": "form",
+              "graphic_description": "[FORM: Delivery Order Form with items and delivery dates]",
+              "talk_script": "Hello, this is a message for Henry Torres from Greenfield Logistics. Your order has been processed and is scheduled for delivery on Friday. Please make sure someone is available to receive it. If you need to reschedule, fill out the form attached to the confirmation email. Thank you for choosing Greenfield Logistics.",
+              "questions": [
+                {
+                  "question_number": 74,
+                  "question_text": "Who is the intended recipient of this message?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "A new client",
+                    "B": "A delivery driver",
+                    "C": "Henry Torres",
+                    "D": "Greenfield Logistics"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 75,
+                  "question_text": "When is the delivery scheduled?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Today",
+                    "B": "Tomorrow",
+                    "C": "Friday",
+                    "D": "Next week"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 76,
+                  "question_text": "What should the recipient do if they need to change the delivery date?",
+                  "question_type": "graphic_reference",
+                  "choices": {
+                    "A": "Call Greenfield Logistics",
+                    "B": "Fill out the attached form",
+                    "C": "Send an email",
+                    "D": "Visit the company's website"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "hard"
+                }
+              ],
+              "topic_tags": [
+                "logistics",
+                "customer_service"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "male",
+                  "accent": "American",
+                  "role": "logistics_coordinator"
+                },
+                "pace": "moderate",
+                "total_duration_seconds": 40
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feedback_bundle": {
+    "explanations_count": 69,
+    "includes_distractor_analysis": true,
+    "includes_skill_tags": true,
+    "includes_tips": true,
+    "ai_coach_ready": true
+  },
+  "metadata": {
+    "difficulty_distribution": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "topic_tags": [
+      "reports",
+      "meetings",
+      "project management",
+      "scheduling",
+      "aviation",
+      "customer_service",
+      "logistics"
+    ],
+    "generation_seed": "unique-seed-for-reproducibility"
+  }
+}

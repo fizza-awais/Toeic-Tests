@@ -1,0 +1,1579 @@
+{
+  "exam_id": "TOEIC-LR-006",
+  "exam_type": "TOEIC_LISTENING_READING",
+  "generated_at": "2023-11-23T00:00:00Z",
+  "sections": [
+    {
+      "section": "LISTENING",
+      "time_minutes": 45,
+      "total_questions": 31,
+      "parts": [
+        {
+          "part_number": 1,
+          "part_name": "Photographs",
+          "question_count": 6,
+          "items": [
+            {
+              "question_number": 1,
+              "image_description": "An office with a large conference table. A woman is standing at the table, pointing at a laptop screen, while a man seated opposite her is taking notes on a notepad.",
+              "audio_script": {
+                "A": "A woman is pointing at the screen.",
+                "B": "A man is typing on a computer.",
+                "C": "A woman is talking on the phone.",
+                "D": "A man is reading a newspaper."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_action",
+                "C": "plausible_but_unseen",
+                "D": "wrong_action"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "office",
+                "technology",
+                "meetings"
+              ],
+              "audio_direction": {
+                "speaker": "female",
+                "accent": "American",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              },
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "The correct answer is (A): 'A woman is pointing at the screen.' The photograph clearly shows a woman standing and pointing at the laptop."
+                },
+                "distractor_analysis": {
+                  "B": "The man is taking notes, not typing.",
+                  "C": "There is no indication of a phone in use.",
+                  "D": "The man is taking notes, not reading a newspaper."
+                },
+                "skill_tested": "Visual matching — identifying the correct action in a photograph",
+                "tip": "Focus on the main actions in the photo. Distractors often describe plausible but incorrect actions."
+              }
+            },
+            {
+              "question_number": 2,
+              "image_description": "A construction site with a crane lifting a large steel beam. Three workers are wearing helmets; one is signaling to the crane operator.",
+              "audio_script": {
+                "A": "A worker is climbing a ladder.",
+                "B": "Three workers are on a break.",
+                "C": "A worker is signaling to the crane.",
+                "D": "A crane is lifting a concrete block."
+              },
+              "correct_answer": "C",
+              "distractor_strategies": {
+                "A": "wrong_action",
+                "B": "plausible_but_unseen",
+                "D": "wrong_object"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "construction",
+                "safety",
+                "teamwork"
+              ],
+              "audio_direction": {
+                "speaker": "male",
+                "accent": "British",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              },
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "The correct answer is (C): 'A worker is signaling to the crane.' The image shows a worker clearly giving signals to the crane operator."
+                },
+                "distractor_analysis": {
+                  "A": "No worker is climbing a ladder.",
+                  "B": "The workers are actively engaged in their tasks.",
+                  "D": "The crane is lifting a steel beam, not a concrete block."
+                },
+                "skill_tested": "Visual matching — identifying the correct action in a photograph",
+                "tip": "Look for specific actions that match what is described in the options."
+              }
+            },
+            {
+              "question_number": 3,
+              "image_description": "A bustling city street with people crossing at a crosswalk. A cyclist is waiting at the traffic light on a bike lane nearby.",
+              "audio_script": {
+                "A": "A cyclist is waiting at a traffic light.",
+                "B": "People are walking dogs.",
+                "C": "A bus is parked at the curb.",
+                "D": "A driver is fixing a flat tire."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_unseen",
+                "C": "wrong_object",
+                "D": "wrong_action"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "urban",
+                "transportation",
+                "daily_routine"
+              ],
+              "audio_direction": {
+                "speaker": "female",
+                "accent": "Australian",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              },
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "The correct answer is (A): 'A cyclist is waiting at a traffic light.' The cyclist can be seen stationary at the light."
+                },
+                "distractor_analysis": {
+                  "B": "No people with dogs are visible in the photo.",
+                  "C": "There is no bus shown in the image.",
+                  "D": "There is no driver fixing a tire in the scene."
+                },
+                "skill_tested": "Visual matching — identifying the correct persons and objects in a photograph",
+                "tip": "Focus on the key actions and objects highlighted in the image."
+              }
+            },
+            {
+              "question_number": 4,
+              "image_description": "A kitchen scene with a chef chopping vegetables on a cutting board. Multiple pots are on the stove, and a timer on the counter is set.",
+              "audio_script": {
+                "A": "A chef is chopping vegetables.",
+                "B": "A chef is setting the table.",
+                "C": "A chef is washing dishes.",
+                "D": "A chef is stirring soup."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_action",
+                "C": "plausible_but_unseen",
+                "D": "wrong_action"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "cooking",
+                "culinary",
+                "kitchen"
+              ],
+              "audio_direction": {
+                "speaker": "male",
+                "accent": "Canadian",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              },
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "The correct answer is (A): 'A chef is chopping vegetables.' The chef is visibly cutting vegetables on the board."
+                },
+                "distractor_analysis": {
+                  "B": "There is no table setting occurring.",
+                  "C": "The action of washing dishes is not present.",
+                  "D": "No stirring of soup is depicted."
+                },
+                "skill_tested": "Visual matching — identifying the correct action in a photograph",
+                "tip": "Pay attention to the specific tasks being performed in the image."
+              }
+            },
+            {
+              "question_number": 5,
+              "image_description": "A hospital room with a doctor examining a patient lying in bed. The doctor is using a stethoscope.",
+              "audio_script": {
+                "A": "A nurse is giving medicine.",
+                "B": "A doctor is examining a patient.",
+                "C": "A visitor is talking to a patient.",
+                "D": "A doctor is writing a prescription."
+              },
+              "correct_answer": "B",
+              "distractor_strategies": {
+                "A": "wrong_action",
+                "C": "plausible_but_unseen",
+                "D": "wrong_action"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "healthcare",
+                "medical",
+                "examination"
+              ],
+              "audio_direction": {
+                "speaker": "female",
+                "accent": "American",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              },
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "The correct answer is (B): 'A doctor is examining a patient.' The image clearly shows the doctor using a stethoscope on the patient."
+                },
+                "distractor_analysis": {
+                  "A": "The doctor is examining, not administering medicine.",
+                  "C": "No visitor interaction is visible.",
+                  "D": "The doctor is not writing a prescription."
+                },
+                "skill_tested": "Visual matching — identifying the correct action and roles in a photograph",
+                "tip": "Focus on the main activity and the roles involved in the scene."
+              }
+            },
+            {
+              "question_number": 6,
+              "image_description": "A meeting room where a presenter is pointing at a chart on a projector screen. The audience is taking notes.",
+              "audio_script": {
+                "A": "A presenter is pointing at a chart.",
+                "B": "An audience is applauding.",
+                "C": "A presenter is handing out flyers.",
+                "D": "An audience is standing by the door."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_unseen",
+                "C": "wrong_action",
+                "D": "wrong_location"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "presentation",
+                "business",
+                "meeting"
+              ],
+              "audio_direction": {
+                "speaker": "male",
+                "accent": "British",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              },
+              "feedback": {
+                "correct_answer_explanation": {
+                  "text": "The correct answer is (A): 'A presenter is pointing at a chart.' The image depicts a presenter actively engaging with a chart."
+                },
+                "distractor_analysis": {
+                  "B": "There is no applause; the audience is focused on note-taking.",
+                  "C": "No flyers are being distributed.",
+                  "D": "The audience is seated, not standing by the door."
+                },
+                "skill_tested": "Visual matching — identifying the correct action and setting in a photograph",
+                "tip": "Look for distinguishing actions that are central to the scene."
+              }
+            }
+          ]
+        },
+        {
+          "part_number": 2,
+          "part_name": "Question-Response",
+          "question_count": 25,
+          "items": [
+            {
+              "question_number": 7,
+              "audio_script": {
+                "question": "Where is the nearest post office?",
+                "A": "It's two blocks from here.",
+                "B": "I mailed the letter yesterday.",
+                "C": "The office closes at five."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "directions",
+                "location"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Where is the nearest post office?",
+                  "question_type": "WH-question (Where)",
+                  "what_it_asks_for": "This is a WHERE question, so the correct answer must indicate a LOCATION or PLACE."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'It's two blocks from here.' — This directly answers WHERE by providing a specific location."
+                },
+                "distractor_analysis": {
+                  "B": "Talks about mailing a letter, not the post office's location.",
+                  "C": "Provides closing time, not location."
+                },
+                "skill_tested": "Question-type recognition — matching WH-word to appropriate response type",
+                "tip": "Always identify the question word first (Who, What, Where, When, Why, How)."
+              }
+            },
+            {
+              "question_number": 8,
+              "audio_script": {
+                "question": "Did you finish the report?",
+                "A": "It's almost done.",
+                "B": "I read it last night.",
+                "C": "The meeting is at noon."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "office",
+                "documents"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Did you finish the report?",
+                  "question_type": "Yes/No question",
+                  "what_it_asks_for": "This question asks for a status update on a specific task."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'It's almost done.' — This directly responds to the question about the report's completion status."
+                },
+                "distractor_analysis": {
+                  "B": "Mentions reading, not completing the report.",
+                  "C": "Mentions a meeting time, unrelated to the report."
+                },
+                "skill_tested": "Comprehension of task-related questions",
+                "tip": "Focus on the task mentioned and respond with completion status."
+              }
+            },
+            {
+              "question_number": 9,
+              "audio_script": {
+                "question": "When is the project deadline?",
+                "A": "It's due next Friday.",
+                "B": "I started last month.",
+                "C": "I missed the meeting."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "project_management",
+                "schedule"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_British_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "When is the project deadline?",
+                  "question_type": "WH-question (When)",
+                  "what_it_asks_for": "This question asks for a specific time or date."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'It's due next Friday.' — This directly answers the question by providing a deadline date."
+                },
+                "distractor_analysis": {
+                  "B": "Provides a start time, not a deadline.",
+                  "C": "Talks about a meeting, not the project deadline."
+                },
+                "skill_tested": "Date-specific response",
+                "tip": "For 'When' questions, listen for date or time specifics."
+              }
+            },
+            {
+              "question_number": 10,
+              "audio_script": {
+                "question": "How can I access the shared folder?",
+                "A": "You need a password.",
+                "B": "I shared my lunch.",
+                "C": "The meeting lasted an hour."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "similar_sound",
+                "C": "topic_shift"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "IT_support"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "How can I access the shared folder?",
+                  "question_type": "WH-question (How)",
+                  "what_it_asks_for": "This question seeks instructions or steps for accessing something."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'You need a password.' — Provides the necessary step to access the shared folder."
+                },
+                "distractor_analysis": {
+                  "B": "Confuses 'shared' with lunch, not folder access.",
+                  "C": "Irrelevant to folder access."
+                },
+                "skill_tested": "Process understanding",
+                "tip": "For 'How' questions, look for steps or instructions."
+              }
+            },
+            {
+              "question_number": 11,
+              "audio_script": {
+                "question": "Who is in charge of the new project?",
+                "A": "The manager assigned it.",
+                "B": "It's Susan from HR.",
+                "C": "I'll check the schedule."
+              },
+              "correct_answer": "B",
+              "distractor_strategies": {
+                "A": "wrong_role",
+                "C": "topic_shift"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "corporate",
+                "assignment"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Who is in charge of the new project?",
+                  "question_type": "WH-question (Who)",
+                  "what_it_asks_for": "This question seeks a person responsible for something."
+                },
+                "correct_answer_explanation": {
+                  "choice": "B",
+                  "text": "'It's Susan from HR.' — This directly answers by naming the person in charge."
+                },
+                "distractor_analysis": {
+                  "A": "Mentions assigning, not the person in charge.",
+                  "C": "Talks about checking schedule, unrelated to responsibility."
+                },
+                "skill_tested": "Role identification",
+                "tip": "Pay attention to questions asking 'Who?' for direct person-related answers."
+              }
+            },
+            {
+              "question_number": 12,
+              "audio_script": {
+                "question": "Could you send me the file?",
+                "A": "I'll send it right away.",
+                "B": "I'm not sure where to find it.",
+                "C": "The file is too large."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "requests",
+                "emails"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "female"
+                ],
+                "accent": "mixed_American_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Could you send me the file?",
+                  "question_type": "Request",
+                  "what_it_asks_for": "This request is seeking confirmation or action to send a file."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'I'll send it right away.' — This response confirms the action will be done."
+                },
+                "distractor_analysis": {
+                  "B": "Expresses inability to find the file, not sending it.",
+                  "C": "Discusses file size, not action confirmation."
+                },
+                "skill_tested": "Request comprehension and response",
+                "tip": "For requests, the correct answer often confirms the action will be taken."
+              }
+            },
+            {
+              "question_number": 13,
+              "audio_script": {
+                "question": "Why did you choose this supplier?",
+                "A": "Their prices are unbeatable.",
+                "B": "We haven't decided yet.",
+                "C": "The meeting went well."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "business_decision",
+                "suppliers"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Australian_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Why did you choose this supplier?",
+                  "question_type": "WH-question (Why)",
+                  "what_it_asks_for": "This question seeks a reason for a decision."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Their prices are unbeatable.' — Provides a reason for choosing the supplier."
+                },
+                "distractor_analysis": {
+                  "B": "Indicates indecision, not a reason.",
+                  "C": "Mentions a meeting, not relevant reasoning."
+                },
+                "skill_tested": "Reasoning identification",
+                "tip": "For 'Why' questions, the correct answer usually explains the rationale behind a decision."
+              }
+            },
+            {
+              "question_number": 14,
+              "audio_script": {
+                "question": "What did the manager ask you to do?",
+                "A": "Prepare a presentation.",
+                "B": "Call a client.",
+                "C": "Complete the survey."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "office_tasks",
+                "management"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_British_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "What did the manager ask you to do?",
+                  "question_type": "WH-question (What)",
+                  "what_it_asks_for": "This question seeks a specific task given by the manager."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Prepare a presentation.' — This directly states the task assigned by the manager."
+                },
+                "distractor_analysis": {
+                  "B": "Mentions calling a client, not the task assigned.",
+                  "C": "Completing a survey is not the asked task."
+                },
+                "skill_tested": "Task comprehension from instructions",
+                "tip": "Focus on the specific task or action requested, not general activities."
+              }
+            },
+            {
+              "question_number": 15,
+              "audio_script": {
+                "question": "Where should we meet for lunch?",
+                "A": "Let's try the new cafe on Main Street.",
+                "B": "Lunch is at twelve.",
+                "C": "I brought my lunch today."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "social",
+                "meeting_plans"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_American_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Where should we meet for lunch?",
+                  "question_type": "WH-question (Where)",
+                  "what_it_asks_for": "This question asks for a location."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Let's try the new cafe on Main Street.' — This suggests a specific place for the lunch meeting."
+                },
+                "distractor_analysis": {
+                  "B": "Indicates a time, not a place.",
+                  "C": "Discusses personal lunch plans, not the location."
+                },
+                "skill_tested": "Location suggestion",
+                "tip": "For 'Where' questions, provide a specific place as the answer."
+              }
+            },
+            {
+              "question_number": 16,
+              "audio_script": {
+                "question": "Have you seen the new policy update?",
+                "A": "It was emailed yesterday.",
+                "B": "The update is quite detailed.",
+                "C": "I haven't had a chance to read it yet."
+              },
+              "correct_answer": "C",
+              "distractor_strategies": {
+                "A": "wrong_question_type",
+                "B": "topic_shift"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate",
+                "updates"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_British_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Have you seen the new policy update?",
+                  "question_type": "Yes/No question",
+                  "what_it_asks_for": "This question seeks confirmation of whether the listener has read the update."
+                },
+                "correct_answer_explanation": {
+                  "choice": "C",
+                  "text": "'I haven't had a chance to read it yet.' — This answers the question by indicating that the update has not been seen yet."
+                },
+                "distractor_analysis": {
+                  "A": "Provides distribution information, not personal action.",
+                  "B": "Comments on content, not personal action."
+                },
+                "skill_tested": "Understanding and responding to status inquiries",
+                "tip": "Yes/No questions often seek a brief confirmation or denial."
+              }
+            },
+            {
+              "question_number": 17,
+              "audio_script": {
+                "question": "Can you give me a ride home after work?",
+                "A": "Sure, I can drop you off.",
+                "B": "I don't have my driver's license.",
+                "C": "Let's discuss it over lunch."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "topic_shift"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "transportation",
+                "favors"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Can you give me a ride home after work?",
+                  "question_type": "Request",
+                  "what_it_asks_for": "This request seeks a commitment to provide a ride."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Sure, I can drop you off.' — This confirms that the speaker will provide the ride."
+                },
+                "distractor_analysis": {
+                  "B": "Provides a reason for inability, not the requested ride.",
+                  "C": "Shifts the topic to lunch discussion."
+                },
+                "skill_tested": "Understanding and responding to personal requests",
+                "tip": "For requests, the correct answer often confirms the action will be done or not."
+              }
+            },
+            {
+              "question_number": 18,
+              "audio_script": {
+                "question": "What time does the flight leave?",
+                "A": "At 6:30 PM.",
+                "B": "It's in Terminal 3.",
+                "C": "I booked the tickets yesterday."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "travel",
+                "schedules"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_British_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "What time does the flight leave?",
+                  "question_type": "WH-question (When)",
+                  "what_it_asks_for": "This question seeks a specific departure time."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'At 6:30 PM.' — This directly provides the requested time."
+                },
+                "distractor_analysis": {
+                  "B": "Provides terminal information, not time.",
+                  "C": "Irrelevant booking detail."
+                },
+                "skill_tested": "Time-specific response",
+                "tip": "For 'What time' questions, provide a specific time as the answer."
+              }
+            },
+            {
+              "question_number": 19,
+              "audio_script": {
+                "question": "What's the address of the new office?",
+                "A": "123 Park Avenue.",
+                "B": "It's next to the old one.",
+                "C": "The office opens in May."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "real_estate",
+                "locations"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Australian_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "What's the address of the new office?",
+                  "question_type": "WH-question (What)",
+                  "what_it_asks_for": "This question seeks a specific address."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'123 Park Avenue.' — This directly provides the specific address."
+                },
+                "distractor_analysis": {
+                  "B": "Indicates proximity, not the exact address.",
+                  "C": "Mentions opening time, not location."
+                },
+                "skill_tested": "Address identification",
+                "tip": "For address questions, provide the specific location as the answer."
+              }
+            },
+            {
+              "question_number": 20,
+              "audio_script": {
+                "question": "Did you call the supplier today?",
+                "A": "Yes, I spoke with them this morning.",
+                "B": "No, the order is delayed.",
+                "C": "The meeting is postponed."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "communication",
+                "business"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "female"
+                ],
+                "accent": "mixed_American_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Did you call the supplier today?",
+                  "question_type": "Yes/No question",
+                  "what_it_asks_for": "This question seeks confirmation of whether the action was completed."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Yes, I spoke with them this morning.' — Confirms that the call was made."
+                },
+                "distractor_analysis": {
+                  "B": "Discusses order status, not call confirmation.",
+                  "C": "Mentions a meeting, unrelated to the call."
+                },
+                "skill_tested": "Confirmation of task completion",
+                "tip": "Yes/No questions often seek a brief confirmation or denial of a past action."
+              }
+            },
+            {
+              "question_number": 21,
+              "audio_script": {
+                "question": "What should we do about the error in the report?",
+                "A": "We need to correct it immediately.",
+                "B": "The report is accurate.",
+                "C": "Let's discuss it tomorrow."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "problem_solving",
+                "office_tasks"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "What should we do about the error in the report?",
+                  "question_type": "WH-question (What)",
+                  "what_it_asks_for": "This question seeks a solution or course of action."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'We need to correct it immediately.' — Provides a direct action for solving the problem."
+                },
+                "distractor_analysis": {
+                  "B": "Incorrectly asserts accuracy.",
+                  "C": "Delays action, not a direct solution."
+                },
+                "skill_tested": "Problem-solving strategies",
+                "tip": "For problem-solving questions, listen for direct actions or solutions."
+              }
+            },
+            {
+              "question_number": 22,
+              "audio_script": {
+                "question": "Which laptop should we purchase?",
+                "A": "The one with better battery life.",
+                "B": "I don't use laptops.",
+                "C": "Let's check the software requirements."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "purchasing"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Which laptop should we purchase?",
+                  "question_type": "WH-question (Which)",
+                  "what_it_asks_for": "This question seeks a recommendation based on criteria."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'The one with better battery life.' — Provides a specific criterion for selection."
+                },
+                "distractor_analysis": {
+                  "B": "Personal preference, not selection criterion.",
+                  "C": "Defers decision to check software, not a direct choice."
+                },
+                "skill_tested": "Decision-making based on criteria",
+                "tip": "For 'Which' questions, look for specific criteria being met."
+              }
+            },
+            {
+              "question_number": 23,
+              "audio_script": {
+                "question": "Where did you leave the documents?",
+                "A": "They're on my desk.",
+                "B": "I emailed them yesterday.",
+                "C": "The documents are confidential."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "office",
+                "documents"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Where did you leave the documents?",
+                  "question_type": "WH-question (Where)",
+                  "what_it_asks_for": "This question seeks a specific location."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'They're on my desk.' — Provides the specific location of the documents."
+                },
+                "distractor_analysis": {
+                  "B": "Indicates action taken, not location.",
+                  "C": "Mentions confidentiality, irrelevant to location."
+                },
+                "skill_tested": "Location identification",
+                "tip": "For 'Where' questions, provide a specific place as the answer."
+              }
+            },
+            {
+              "question_number": 24,
+              "audio_script": {
+                "question": "Have you met the new manager?",
+                "A": "Yes, she seems very knowledgeable.",
+                "B": "The meeting is scheduled for tomorrow.",
+                "C": "I'm preparing a report for her."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate",
+                "introductions"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Have you met the new manager?",
+                  "question_type": "Yes/No question",
+                  "what_it_asks_for": "This question seeks confirmation of an introduction."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Yes, she seems very knowledgeable.' — Confirms the meeting and provides an opinion."
+                },
+                "distractor_analysis": {
+                  "B": "Discusses future meeting, not past introduction.",
+                  "C": "Task-related, not confirmation of meeting."
+                },
+                "skill_tested": "Confirmation of knowledge and introductions",
+                "tip": "For Yes/No questions, look for either confirmation or denial."
+              }
+            },
+            {
+              "question_number": 25,
+              "audio_script": {
+                "question": "What's the status of the shipment?",
+                "A": "It should arrive by tomorrow.",
+                "B": "I'm reviewing the details.",
+                "C": "The shipment was expensive."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "topic_shift"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "logistics",
+                "supply_chain"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_British_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "What's the status of the shipment?",
+                  "question_type": "WH-question (What)",
+                  "what_it_asks_for": "This question seeks an update on shipment progress."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'It should arrive by tomorrow.' — Provides the status update by predicting arrival."
+                },
+                "distractor_analysis": {
+                  "B": "Mentions reviewing, not the status.",
+                  "C": "Discusses cost, irrelevant to status."
+                },
+                "skill_tested": "Status reporting",
+                "tip": "For status questions, look for answers providing an update or timeline."
+              }
+            },
+            {
+              "question_number": 26,
+              "audio_script": {
+                "question": "Why is the meeting postponed?",
+                "A": "The presenter is sick.",
+                "B": "I attended last week.",
+                "C": "It's in Conference Room B."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "wrong_question_type"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "scheduling",
+                "meetings"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_Australian_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Why is the meeting postponed?",
+                  "question_type": "WH-question (Why)",
+                  "what_it_asks_for": "This question seeks a reason for the postponement."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'The presenter is sick.' — Provides a direct reason influencing the meeting's schedule."
+                },
+                "distractor_analysis": {
+                  "B": "Indicates past attendance, not reason for postponement.",
+                  "C": "Discusses location, not reason for delay."
+                },
+                "skill_tested": "Reason identification",
+                "tip": "For 'Why' questions, focus on the rationale behind actions or changes."
+              }
+            },
+            {
+              "question_number": 27,
+              "audio_script": {
+                "question": "Where can I find the financial reports?",
+                "A": "They're in the filing cabinet near the entrance.",
+                "B": "The finances are looking good this quarter.",
+                "C": "I find them very useful, too."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift_repeated_word_financial",
+                "C": "repeated_word_find"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "office",
+                "documents",
+                "directions"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Where can I find the financial reports?",
+                  "question_type": "WH-question (Where)",
+                  "what_it_asks_for": "This is a WHERE question, so the correct answer must indicate a LOCATION or PLACE."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'They're in the filing cabinet near the entrance.' — This directly answers WHERE by providing a specific location."
+                },
+                "distractor_analysis": {
+                  "B": "Talks about financial status, not location.",
+                  "C": "Comments on usefulness, not location."
+                },
+                "skill_tested": "Question-type recognition — matching WH-word to appropriate response type",
+                "tip": "Always identify the question word first (Who, What, Where, When, Why, How)."
+              }
+            },
+            {
+              "question_number": 28,
+              "audio_script": {
+                "question": "Are you available for a call at 3 PM?",
+                "A": "Yes, that works for me.",
+                "B": "I'm not sure.",
+                "C": "I haven't checked my calendar."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "scheduling",
+                "availability"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_British_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Are you available for a call at 3 PM?",
+                  "question_type": "Yes/No question",
+                  "what_it_asks_for": "This question seeks confirmation of availability."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Yes, that works for me.' — This directly confirms availability for the call."
+                },
+                "distractor_analysis": {
+                  "B": "Expresses uncertainty, not availability.",
+                  "C": "Indicates a lack of information, not confirmation."
+                },
+                "skill_tested": "Availability confirmation",
+                "tip": "For Yes/No questions regarding timing, look for direct confirmations or denials."
+              }
+            },
+            {
+              "question_number": 29,
+              "audio_script": {
+                "question": "Who will attend the conference next week?",
+                "A": "All department heads are expected to go.",
+                "B": "The conference is in Miami.",
+                "C": "I attended last year."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate",
+                "events"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_American_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Who will attend the conference next week?",
+                  "question_type": "WH-question (Who)",
+                  "what_it_asks_for": "This question seeks information about attendees."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'All department heads are expected to go.' — Directly states the attendees."
+                },
+                "distractor_analysis": {
+                  "B": "Mentions location, not attendees.",
+                  "C": "Mentions past attendance, irrelevant to current attendees."
+                },
+                "skill_tested": "Attendee identification",
+                "tip": "For 'Who' questions, expect names or groups as the answer."
+              }
+            },
+            {
+              "question_number": 30,
+              "audio_script": {
+                "question": "Do you need assistance with the presentation?",
+                "A": "Yes, I could use some help.",
+                "B": "The presentation is at two.",
+                "C": "I've already finished it."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "office_tasks",
+                "assistance"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_British_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Do you need assistance with the presentation?",
+                  "question_type": "Yes/No question",
+                  "what_it_asks_for": "This question asks whether help is needed."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Yes, I could use some help.' — Confirms that assistance is needed."
+                },
+                "distractor_analysis": {
+                  "B": "Mentions time, not assistance.",
+                  "C": "Indicates completion, not need for help."
+                },
+                "skill_tested": "Assistance request confirmation",
+                "tip": "Yes/No questions often seek to confirm a need or availability."
+              }
+            },
+            {
+              "question_number": 31,
+              "audio_script": {
+                "question": "Why is the project delayed?",
+                "A": "The team is short-staffed.",
+                "B": "The deadline is next week.",
+                "C": "The report was submitted late."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "project_management",
+                "issues"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Australian_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              },
+              "feedback": {
+                "question_analysis": {
+                  "question_text": "Why is the project delayed?",
+                  "question_type": "WH-question (Why)",
+                  "what_it_asks_for": "This question seeks a reason for the delay."
+                },
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'The team is short-staffed.' — Provides a direct reason for the delay."
+                },
+                "distractor_analysis": {
+                  "B": "Mentions deadline, not reason for delay.",
+                  "C": "Implies reason but is less direct."
+                },
+                "skill_tested": "Reason identification",
+                "tip": "For 'Why' questions, focus on the rationale or cause behind issues."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_manifest": {
+    "total_tracks": 31,
+    "full_exam_track": "TOEIC-LR-006_LISTENING_FULL.mp3",
+    "individual_tracks": [
+      "TOEIC-LR-006_P1_Q01.mp3",
+      "TOEIC-LR-006_P1_Q02.mp3",
+      "TOEIC-LR-006_P1_Q03.mp3",
+      "TOEIC-LR-006_P1_Q04.mp3",
+      "TOEIC-LR-006_P1_Q05.mp3",
+      "TOEIC-LR-006_P1_Q06.mp3",
+      "TOEIC-LR-006_P2_Q07.mp3",
+      "TOEIC-LR-006_P2_Q08.mp3",
+      "TOEIC-LR-006_P2_Q09.mp3",
+      "TOEIC-LR-006_P2_Q10.mp3",
+      "TOEIC-LR-006_P2_Q11.mp3",
+      "TOEIC-LR-006_P2_Q12.mp3",
+      "TOEIC-LR-006_P2_Q13.mp3",
+      "TOEIC-LR-006_P2_Q14.mp3",
+      "TOEIC-LR-006_P2_Q15.mp3",
+      "TOEIC-LR-006_P2_Q16.mp3",
+      "TOEIC-LR-006_P2_Q17.mp3",
+      "TOEIC-LR-006_P2_Q18.mp3",
+      "TOEIC-LR-006_P2_Q19.mp3",
+      "TOEIC-LR-006_P2_Q20.mp3",
+      "TOEIC-LR-006_P2_Q21.mp3",
+      "TOEIC-LR-006_P2_Q22.mp3",
+      "TOEIC-LR-006_P2_Q23.mp3",
+      "TOEIC-LR-006_P2_Q24.mp3",
+      "TOEIC-LR-006_P2_Q25.mp3",
+      "TOEIC-LR-006_P2_Q26.mp3",
+      "TOEIC-LR-006_P2_Q27.mp3",
+      "TOEIC-LR-006_P2_Q28.mp3",
+      "TOEIC-LR-006_P2_Q29.mp3",
+      "TOEIC-LR-006_P2_Q30.mp3",
+      "TOEIC-LR-006_P2_Q31.mp3"
+    ],
+    "accent_distribution": {
+      "american": 8,
+      "british": 8,
+      "canadian": 7,
+      "australian": 8
+    },
+    "total_duration_estimate_seconds": 1860
+  },
+  "feedback_bundle": {
+    "explanations_count": 31,
+    "includes_distractor_analysis": true,
+    "includes_skill_tags": true,
+    "includes_tips": true,
+    "ai_coach_ready": true
+  },
+  "metadata": {
+    "difficulty_distribution": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "topic_tags": [
+      "office",
+      "technology",
+      "meetings",
+      "construction",
+      "safety",
+      "teamwork",
+      "urban",
+      "transportation",
+      "daily_routine",
+      "cooking",
+      "culinary",
+      "kitchen",
+      "healthcare",
+      "medical",
+      "examination",
+      "presentation",
+      "business",
+      "meeting",
+      "directions",
+      "location",
+      "documents",
+      "project_management",
+      "schedule",
+      "IT_support",
+      "corporate",
+      "assignment",
+      "requests",
+      "emails",
+      "business_decision",
+      "suppliers",
+      "office_tasks",
+      "management",
+      "social",
+      "meeting_plans",
+      "updates",
+      "favors",
+      "travel",
+      "real_estate",
+      "locations",
+      "communication",
+      "problem_solving",
+      "purchasing",
+      "introductions",
+      "logistics",
+      "supply_chain",
+      "scheduling",
+      "events",
+      "assistance",
+      "issues"
+    ],
+    "generation_seed": "unique-seed-for-reproducibility"
+  }
+}

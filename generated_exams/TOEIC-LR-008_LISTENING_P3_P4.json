@@ -1,0 +1,358 @@
+{
+  "exam_id": "TOEIC-LR-008",
+  "sections": [
+    {
+      "section": "LISTENING",
+      "time_minutes": 45,
+      "total_questions": 69,
+      "parts": [
+        {
+          "part_number": 3,
+          "part_name": "Conversations",
+          "question_count": 39,
+          "items": [
+            {
+              "conversation_number": 1,
+              "speaker_count": 2,
+              "has_graphic": false,
+              "conversation_script": [
+                {
+                  "speaker": "M",
+                  "text": "Good morning, Jane. Did you have a chance to review the quarterly report?"
+                },
+                {
+                  "speaker": "F",
+                  "text": "Yes, I finished it last night. There are a few discrepancies in the sales figures, though."
+                },
+                {
+                  "speaker": "M",
+                  "text": "I noticed that too. Shall we meet after lunch to discuss it?"
+                },
+                {
+                  "speaker": "F",
+                  "text": "That sounds good. I'll prepare some notes by then."
+                },
+                {
+                  "speaker": "M",
+                  "text": "Perfect. Let's meet in the conference room at 2 PM."
+                },
+                {
+                  "speaker": "F",
+                  "text": "See you there."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 32,
+                  "question_text": "What are the speakers discussing?",
+                  "question_type": "main_idea",
+                  "choices": {
+                    "A": "A marketing campaign",
+                    "B": "A quarterly report",
+                    "C": "A staff meeting",
+                    "D": "A product launch"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 33,
+                  "question_text": "Who needs to prepare notes?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "The manager",
+                    "B": "The sales team",
+                    "C": "Jane",
+                    "D": "The finance department"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 34,
+                  "question_text": "When will the meeting take place?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "In the morning",
+                    "B": "At noon",
+                    "C": "At 2 PM",
+                    "D": "In the evening"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "finance",
+                "reports",
+                "meetings"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "American",
+                    "role": "manager"
+                  },
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "British",
+                    "role": "analyst"
+                  }
+                ],
+                "pace": "natural",
+                "total_duration_seconds": 35
+              }
+            },
+            {
+              "conversation_number": 2,
+              "speaker_count": 3,
+              "has_graphic": true,
+              "graphic_type": "schedule",
+              "graphic_description": "[TABLE: Flight Schedule showing Flight 101 (9am-11am: New York), Flight 202 (12pm-2pm: Chicago), Flight 303 (3pm-5pm: Los Angeles)]",
+              "conversation_script": [
+                {
+                  "speaker": "F",
+                  "text": "Hi everyone, have you finalized the travel arrangements for the conference?"
+                },
+                {
+                  "speaker": "M",
+                  "text": "Yes, I booked the flights. We’ll be leaving on Flight 202."
+                },
+                {
+                  "speaker": "F2",
+                  "text": "Great, what time is that flight?"
+                },
+                {
+                  "speaker": "M",
+                  "text": "It departs at noon and arrives in Chicago by 2 PM."
+                },
+                {
+                  "speaker": "F",
+                  "text": "Perfect. Have you arranged transportation from the airport?"
+                },
+                {
+                  "speaker": "M",
+                  "text": "I’m working on that now."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 35,
+                  "question_text": "What is the purpose of the conversation?",
+                  "question_type": "main_idea",
+                  "choices": {
+                    "A": "To discuss accommodation",
+                    "B": "To finalize travel plans",
+                    "C": "To review conference topics",
+                    "D": "To plan a team dinner"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 36,
+                  "question_text": "Look at the graphic. Which flight will they take?",
+                  "question_type": "graphic_reference",
+                  "choices": {
+                    "A": "Flight 101",
+                    "B": "Flight 202",
+                    "C": "Flight 303",
+                    "D": "Flight 404"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 37,
+                  "question_text": "Who is responsible for arranging transportation from the airport?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "The manager",
+                    "B": "The speaker",
+                    "C": "The travel agent",
+                    "D": "The team leader"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "travel",
+                "conference",
+                "logistics"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "American",
+                    "role": "organizer"
+                  },
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "British",
+                    "role": "assistant"
+                  },
+                  {
+                    "id": "F2",
+                    "gender": "female",
+                    "accent": "Canadian",
+                    "role": "participant"
+                  }
+                ],
+                "pace": "natural",
+                "total_duration_seconds": 40
+              }
+            }
+          ],
+          "difficulty_distribution": {
+            "easy": 0.3,
+            "medium": 0.5,
+            "hard": 0.2
+          }
+        },
+        {
+          "part_number": 4,
+          "part_name": "Talks",
+          "question_count": 30,
+          "items": [
+            {
+              "talk_number": 1,
+              "talk_type": "announcement",
+              "has_graphic": false,
+              "talk_script": "Attention all passengers. We apologize for the delay in your flight to Denver. Due to unforeseen weather conditions, the departure time has been pushed back to 3 PM. We understand this may cause inconvenience, and we appreciate your patience. Please stay tuned for further updates, or visit the customer service desk for assistance. Thank you for your understanding.",
+              "questions": [
+                {
+                  "question_number": 71,
+                  "question_text": "What is the main topic of the announcement?",
+                  "question_type": "main_purpose",
+                  "choices": {
+                    "A": "New boarding procedures",
+                    "B": "Flight delay information",
+                    "C": "Security alert",
+                    "D": "Lost baggage report"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 72,
+                  "question_text": "What should passengers do if they need assistance?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Contact the pilot",
+                    "B": "Wait at the gate",
+                    "C": "Visit the customer service desk",
+                    "D": "Board the plane"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 73,
+                  "question_text": "Why has the flight been delayed?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Technical issues",
+                    "B": "Weather conditions",
+                    "C": "Crew shortage",
+                    "D": "Traffic congestion"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "travel",
+                "transportation",
+                "customer_service"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "male",
+                  "accent": "American",
+                  "role": "airport_announcer"
+                },
+                "pace": "clear_moderate",
+                "total_duration_seconds": 40
+              }
+            },
+            {
+              "talk_number": 2,
+              "talk_type": "voicemail",
+              "has_graphic": true,
+              "graphic_type": "form",
+              "graphic_description": "[FORM: Delivery Request showing Item ID (12345), Quantity (200), Delivery Date (April 15)]",
+              "talk_script": "Hello, this is Ethan from Apex Logistics. I'm calling about your recent delivery request for 200 units of Item ID 12345. We’ve scheduled your delivery for April 15. If you need to make any changes, please contact us by April 10. You can reach me directly at 555-6789. Thank you for choosing Apex Logistics.",
+              "questions": [
+                {
+                  "question_number": 74,
+                  "question_text": "What is the purpose of the voicemail?",
+                  "question_type": "main_purpose",
+                  "choices": {
+                    "A": "To confirm a delivery",
+                    "B": "To request a payment",
+                    "C": "To cancel an order",
+                    "D": "To update contact information"
+                  },
+                  "correct_answer": "A",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 75,
+                  "question_text": "Look at the graphic. What is the delivery date?",
+                  "question_type": "graphic_reference",
+                  "choices": {
+                    "A": "April 10",
+                    "B": "April 12",
+                    "C": "April 15",
+                    "D": "April 18"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 76,
+                  "question_text": "By when should changes to the delivery be made?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "April 5",
+                    "B": "April 10",
+                    "C": "April 12",
+                    "D": "April 15"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "logistics",
+                "delivery",
+                "customer_service"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "male",
+                  "accent": "Canadian",
+                  "role": "logistics_coordinator"
+                },
+                "pace": "natural",
+                "total_duration_seconds": 45
+              }
+            }
+          ],
+          "difficulty_distribution": {
+            "easy": 0.3,
+            "medium": 0.5,
+            "hard": 0.2
+          }
+        }
+      ]
+    }
+  ]
+}

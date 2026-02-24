@@ -1,0 +1,887 @@
+{
+  "exam_id": "TOEIC-LR-009",
+  "sections": [
+    {
+      "section": "READING",
+      "time_minutes": 75,
+      "total_questions": 46,
+      "parts": [
+        {
+          "part_number": 5,
+          "part_name": "Incomplete Sentences",
+          "question_count": 30,
+          "items": [
+            {
+              "part": 5,
+              "question_number": 101,
+              "category": "word_form",
+              "sentence": "The manager will ------- the project to ensure it meets the deadline.",
+              "blank_position": "after_subject",
+              "choices": {
+                "A": "supervision",
+                "B": "supervised",
+                "C": "supervises",
+                "D": "supervise"
+              },
+              "correct_answer": "D",
+              "explanation": "The sentence requires a base form verb after 'will,' making 'supervise' (D) correct. 'Supervision' is a noun, 'supervised' is past tense, and 'supervises' is present tense.",
+              "grammar_point": "verb_future_tense",
+              "difficulty": "easy",
+              "topic_tags": [
+                "management",
+                "project_management"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 102,
+              "category": "vocabulary",
+              "sentence": "The new software system will increase ------- among team members.",
+              "blank_position": "after_verb",
+              "choices": {
+                "A": "collaboration",
+                "B": "collaborate",
+                "C": "collaborative",
+                "D": "collaborating"
+              },
+              "correct_answer": "A",
+              "explanation": "The correct word is 'collaboration' (A), a noun that fits the context of increasing a concept or quality. 'Collaborate' is a verb, 'collaborative' is an adjective, and 'collaborating' is a present participle.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "teamwork"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 103,
+              "category": "prepositions",
+              "sentence": "The conference will be held ------- the first week of March.",
+              "blank_position": "before_time_expression",
+              "choices": {
+                "A": "in",
+                "B": "on",
+                "C": "at",
+                "D": "during"
+              },
+              "correct_answer": "D",
+              "explanation": "The correct preposition is 'during' (D) to indicate a time period. 'In' and 'at' do not fit the structure, and 'on' is used for specific days.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "events",
+                "scheduling"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 104,
+              "category": "conjunctions",
+              "sentence": "------- the product launched recently, it has already sold out.",
+              "blank_position": "at_start",
+              "choices": {
+                "A": "Although",
+                "B": "Because",
+                "C": "So",
+                "D": "Despite"
+              },
+              "correct_answer": "D",
+              "explanation": "'Despite' (D) is correct because it indicates contrast. 'Although' is grammatically incorrect without a clause following, 'Because' doesn't fit the meaning, and 'So' indicates result, not contrast.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "sales",
+                "product_launch"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 105,
+              "category": "verb_tense",
+              "sentence": "By the time the meeting -------, the budget review will have been completed.",
+              "blank_position": "in_clause",
+              "choices": {
+                "A": "ended",
+                "B": "ends",
+                "C": "end",
+                "D": "ending"
+              },
+              "correct_answer": "B",
+              "explanation": "'Ends' (B) is correct as it requires present tense to align with future perfect tense structure. 'Ended' is past, 'end' is base form and doesn't fit, and 'ending' is incorrect tense.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "finance",
+                "meetings"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 106,
+              "category": "pronouns",
+              "sentence": "Each department must submit ------- own report by the end of the month.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "their",
+                "B": "its",
+                "C": "his",
+                "D": "her"
+              },
+              "correct_answer": "B",
+              "explanation": "'Its' (B) is correct as it matches the singular noun 'department.' 'Their' is plural, 'his' and 'her' are incorrect for a department.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate_policy",
+                "reporting"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 107,
+              "category": "comparatives",
+              "sentence": "This year's sales figures are ------- than last year's.",
+              "blank_position": "after_verb",
+              "choices": {
+                "A": "higher",
+                "B": "more high",
+                "C": "high",
+                "D": "highest"
+              },
+              "correct_answer": "A",
+              "explanation": "'Higher' (A) is correct as a comparative adjective to compare two sets of figures. 'More high' is incorrect structure, 'high' is not comparative, and 'highest' is superlative.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "sales",
+                "financial_analysis"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 108,
+              "category": "vocabulary",
+              "sentence": "The CEO will ------- the annual review next Thursday.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "conduct",
+                "B": "conducting",
+                "C": "conducted",
+                "D": "conducts"
+              },
+              "correct_answer": "A",
+              "explanation": "'Conduct' (A) is correct as a base form verb following 'will' to indicate future action. 'Conducting' is incorrect tense, 'conducted' is past, and 'conducts' is present.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "management",
+                "corporate_governance"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 109,
+              "category": "word_form",
+              "sentence": "The team was ------- impressed with the presentation.",
+              "blank_position": "after_verb",
+              "choices": {
+                "A": "great",
+                "B": "greatly",
+                "C": "greatness",
+                "D": "greater"
+              },
+              "correct_answer": "B",
+              "explanation": "'Greatly' (B) is correct as an adverb modifying the past participle 'impressed.' 'Great' is an adjective, 'greatness' is a noun, and 'greater' is comparative.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "presentations",
+                "feedback"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 110,
+              "category": "subject_verb_agreement",
+              "sentence": "Neither the manager nor the employees ------- responsible for the error.",
+              "blank_position": "after_subject",
+              "choices": {
+                "A": "is",
+                "B": "are",
+                "C": "am",
+                "D": "be"
+              },
+              "correct_answer": "A",
+              "explanation": "'Is' (A) is correct due to the rule that 'neither/nor' takes the form of the singular subject closer to the verb.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "corporate_policy",
+                "error_management"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 111,
+              "category": "prepositions",
+              "sentence": "The report was completed ------- the guidelines provided.",
+              "blank_position": "before_guidelines",
+              "choices": {
+                "A": "in",
+                "B": "on",
+                "C": "under",
+                "D": "by"
+              },
+              "correct_answer": "C",
+              "explanation": "'Under' (C) is correct, commonly used to indicate compliance with rules or guidelines.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "reporting",
+                "guidelines"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 112,
+              "category": "pronouns",
+              "sentence": "Everyone should update ------- own records before the end of the day.",
+              "blank_position": "before_own",
+              "choices": {
+                "A": "they",
+                "B": "their",
+                "C": "his",
+                "D": "its"
+              },
+              "correct_answer": "B",
+              "explanation": "'Their' (B) is correct as a singular they that matches 'everyone.' 'His' or 'her' is too specific, and 'its' is incorrect for people.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "administration",
+                "record_management"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 113,
+              "category": "vocabulary",
+              "sentence": "The new regulations aim to ------- safety standards in the workplace.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "enhance",
+                "B": "ensuring",
+                "C": "ensured",
+                "D": "ensure"
+              },
+              "correct_answer": "A",
+              "explanation": "'Enhance' (A) is correct as it means to improve or increase quality. 'Ensuring' is a gerund, 'ensured' is past tense, and 'ensure' doesn't fit grammatically without 'to'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "policy",
+                "safety"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 114,
+              "category": "verb_form",
+              "sentence": "The new policy will ------- next month.",
+              "blank_position": "before_time",
+              "choices": {
+                "A": "implement",
+                "B": "be implemented",
+                "C": "implemented",
+                "D": "implementing"
+              },
+              "correct_answer": "B",
+              "explanation": "'Be implemented' (B) is correct as the passive form needed here. 'Implement' is base form, 'implemented' doesn't match future structure, and 'implementing' is incorrect tense.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "policy",
+                "implementation"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 115,
+              "category": "word_form",
+              "sentence": "The company's ------- has been increasing steadily over the past year.",
+              "blank_position": "before_has",
+              "choices": {
+                "A": "profit",
+                "B": "profitable",
+                "C": "profitably",
+                "D": "profits"
+              },
+              "correct_answer": "D",
+              "explanation": "'Profits' (D) is correct as a plural noun following 'company's' to indicate growth in financial gains. 'Profit' is singular, 'profitable' is adjective, 'profitably' is adverb.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "finance",
+                "growth"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 116,
+              "category": "conjunctions",
+              "sentence": "You can either submit the report today ------- wait until Monday.",
+              "blank_position": "before_second_option",
+              "choices": {
+                "A": "or",
+                "B": "nor",
+                "C": "and",
+                "D": "but"
+              },
+              "correct_answer": "A",
+              "explanation": "'Or' (A) is correct as it provides a choice between two options. 'Nor' is incorrect, 'and' doesn't show choice, and 'but' indicates contrast.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "deadlines",
+                "decision_making"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 117,
+              "category": "prepositions",
+              "sentence": "Please be advised that the meeting is set ------- 3:00 PM.",
+              "blank_position": "before_time",
+              "choices": {
+                "A": "at",
+                "B": "on",
+                "C": "in",
+                "D": "by"
+              },
+              "correct_answer": "A",
+              "explanation": "'At' (A) is correct for specifying a time. 'On' is for days, 'in' is for periods, and 'by' indicates a deadline.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "scheduling",
+                "meetings"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 118,
+              "category": "vocabulary",
+              "sentence": "The consultant provided several ------- solutions to the problem.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "innovate",
+                "B": "innovation",
+                "C": "innovative",
+                "D": "innovatively"
+              },
+              "correct_answer": "C",
+              "explanation": "'Innovative' (C) is correct as an adjective describing solutions. 'Innovate' is a verb, 'innovation' is a noun, and 'innovatively' is an adverb.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "consulting",
+                "problem_solving"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 119,
+              "category": "vocabulary",
+              "sentence": "Due to the ------- demand, we have increased production.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "decline",
+                "B": "increased",
+                "C": "increasing",
+                "D": "increases"
+              },
+              "correct_answer": "C",
+              "explanation": "'Increasing' (C) is correct as an adjective describing growing demand. 'Decline' is the opposite, 'increased' is past tense, and 'increases' is a verb.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "production",
+                "supply_and_demand"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 120,
+              "category": "verb_form",
+              "sentence": "She ------- to the manager about the deadline last week.",
+              "blank_position": "before_object",
+              "choices": {
+                "A": "speak",
+                "B": "speaks",
+                "C": "spoke",
+                "D": "spoken"
+              },
+              "correct_answer": "C",
+              "explanation": "'Spoke' (C) is correct as the past tense needed for the completed action last week. 'Speak' is base form, 'speaks' is present tense, and 'spoken' is past participle.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "communication",
+                "deadlines"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 121,
+              "category": "subject_verb_agreement",
+              "sentence": "Each of the team members ------- responsible for their own tasks.",
+              "blank_position": "after_subject",
+              "choices": {
+                "A": "are",
+                "B": "is",
+                "C": "am",
+                "D": "be"
+              },
+              "correct_answer": "B",
+              "explanation": "'Is' (B) is correct due to the singular subject 'each.' 'Are' is incorrect for singular, 'am' and 'be' are also incorrect forms.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "teamwork",
+                "responsibility"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 122,
+              "category": "vocabulary",
+              "sentence": "The new device is designed to ------- energy consumption.",
+              "blank_position": "before_object",
+              "choices": {
+                "A": "reduce",
+                "B": "reducing",
+                "C": "reduced",
+                "D": "reduction"
+              },
+              "correct_answer": "A",
+              "explanation": "'Reduce' (A) is correct as it is the base verb form needed after 'designed to.' 'Reducing' is incorrect tense, 'reduced' is past, and 'reduction' is a noun.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "technology",
+                "energy_efficiency"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 123,
+              "category": "word_form",
+              "sentence": "After a long discussion, an ------- was finally reached.",
+              "blank_position": "after_article",
+              "choices": {
+                "A": "agreement",
+                "B": "agree",
+                "C": "agreeing",
+                "D": "agreeable"
+              },
+              "correct_answer": "A",
+              "explanation": "'Agreement' (A) is correct as a noun following an article and indicating a conclusion. 'Agree' is a verb, 'agreeing' is a gerund, and 'agreeable' is an adjective.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "negotiation",
+                "decision_making"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 124,
+              "category": "comparatives",
+              "sentence": "This proposal is ------- than the last one we reviewed.",
+              "blank_position": "after_verb",
+              "choices": {
+                "A": "better",
+                "B": "more good",
+                "C": "good",
+                "D": "best"
+              },
+              "correct_answer": "A",
+              "explanation": "'Better' (A) is correct as a comparative adjective to compare two proposals. 'More good' is incorrect, 'good' is not comparative, and 'best' is superlative.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "proposal_evaluation",
+                "comparison"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 125,
+              "category": "vocabulary",
+              "sentence": "The marketing team has launched a ------- campaign to boost sales.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "creative",
+                "B": "creation",
+                "C": "creatively",
+                "D": "create"
+              },
+              "correct_answer": "A",
+              "explanation": "'Creative' (A) is correct as an adjective describing the campaign. 'Creation' is a noun, 'creatively' is an adverb, and 'create' is a verb.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "marketing",
+                "advertising"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 126,
+              "category": "verb_form",
+              "sentence": "If the product ------- successful, it will be expanded to international markets.",
+              "blank_position": "before_adjective",
+              "choices": {
+                "A": "was",
+                "B": "is",
+                "C": "are",
+                "D": "were"
+              },
+              "correct_answer": "B",
+              "explanation": "'Is' (B) is correct for conditional sentences when expressing a real possibility. 'Was' and 'were' are past, and 'are' is incorrect agreement for singular.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "product_development",
+                "market_expansion"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 127,
+              "category": "prepositions",
+              "sentence": "The supplier agreed to deliver the goods ------- schedule to meet our deadline.",
+              "blank_position": "before_schedule",
+              "choices": {
+                "A": "on",
+                "B": "in",
+                "C": "ahead of",
+                "D": "beside"
+              },
+              "correct_answer": "C",
+              "explanation": "'Ahead of' (C) is correct for indicating delivery before the planned time. 'On' and 'in' don't convey early delivery, and 'beside' is incorrect.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "supply_chain",
+                "timeliness"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 128,
+              "category": "conjunctions",
+              "sentence": "The results were unexpected ------- very encouraging.",
+              "blank_position": "before_adjective",
+              "choices": {
+                "A": "but",
+                "B": "and",
+                "C": "or",
+                "D": "nor"
+              },
+              "correct_answer": "A",
+              "explanation": "'But' (A) is correct to indicate contrast between 'unexpected' and 'encouraging.' 'And' doesn't show contrast, 'or' is for choice, and 'nor' is incorrect here.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "analysis",
+                "reporting"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 129,
+              "category": "subject_verb_agreement",
+              "sentence": "A number of employees ------- received recognition for their achievements.",
+              "blank_position": "after_subject",
+              "choices": {
+                "A": "has",
+                "B": "have",
+                "C": "is",
+                "D": "was"
+              },
+              "correct_answer": "B",
+              "explanation": "'Have' (B) is correct as 'a number of' is considered plural. 'Has,' 'is,' and 'was' are incorrect singular forms.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "HR",
+                "recognition"
+              ]
+            },
+            {
+              "part": 5,
+              "question_number": 130,
+              "category": "word_form",
+              "sentence": "The presentation was very -------, capturing the attention of all attendees.",
+              "blank_position": "after_verb",
+              "choices": {
+                "A": "influence",
+                "B": "influential",
+                "C": "influenced",
+                "D": "influencing"
+              },
+              "correct_answer": "B",
+              "explanation": "'Influential' (B) is correct as an adjective to describe the impact of the presentation. 'Influence' is a noun, 'influenced' is past tense, and 'influencing' is a participle.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "presentations",
+                "engagement"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": 6,
+          "part_name": "Text Completion",
+          "question_count": 16,
+          "items": [
+            {
+              "part": 6,
+              "text_number": 1,
+              "text_type": "email",
+              "text_with_blanks": "To: All Staff\nFrom: IT Department\nSubject: System Downtime Notice\n\nDear colleagues,\n\nPlease be informed that there will be scheduled system maintenance on Saturday. The network will be unavailable from 6:00 AM to 12:00 PM. We advise all employees to save their work and log off by Friday evening. _______(131) For urgent matters, please contact the IT helpdesk.\n\nThank you for your understanding.\n\nBest regards,\nIT Department",
+              "questions": [
+                {
+                  "question_number": 131,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "Our team is committed to minimizing the inconvenience.",
+                    "B": "The maintenance will ensure better performance in the future.",
+                    "C": "The system upgrade will take a few hours to complete.",
+                    "D": "Updates will be provided as necessary during the maintenance."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "This sentence logically connects the inconvenience of downtime with its future benefits, fitting well after the mention of system unavailability.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 132,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "suddenly",
+                    "B": "recently",
+                    "C": "concurrently",
+                    "D": "temporarily"
+                  },
+                  "correct_answer": "D",
+                  "explanation": "'Temporarily' is correct, indicating that the network will be unavailable for a limited time.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 133,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "access",
+                    "B": "accessed",
+                    "C": "accessing",
+                    "D": "accesses"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Access' is correct as a noun, meaning the ability to use the network, fitting the context of system unavailability.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 134,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "consideration",
+                    "B": "convenience",
+                    "C": "complication",
+                    "D": "condition"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Convenience' is correct, referring to comfort or ease, fitting the sentence about understanding inconvenience.",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "IT",
+                "system_maintenance"
+              ],
+              "complete_text_with_answers": "To: All Staff\nFrom: IT Department\nSubject: System Downtime Notice\n\nDear colleagues,\n\nPlease be informed that there will be scheduled system maintenance on Saturday. The network will be unavailable from 6:00 AM to 12:00 PM. We advise all employees to save their work and log off by Friday evening. The maintenance will ensure better performance in the future. For urgent matters, please contact the IT helpdesk.\n\nThank you for your understanding.\n\nBest regards,\nIT Department"
+            },
+            {
+              "part": 6,
+              "text_number": 2,
+              "text_type": "notice",
+              "text_with_blanks": "NOTICE: Temporary Closure of Cafeteria\n\nTo: All Employees\nFrom: Facilities Management\n\nPlease be advised that the cafeteria will be closed next week for renovations. The renovation will begin on Monday and is expected to last five days. _______(135) Alternative dining options will be available at nearby locations.\n\nWe apologize for any inconvenience and appreciate your understanding.\n\nFacilities Management",
+              "questions": [
+                {
+                  "question_number": 135,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "Beverages will be available in the break rooms.",
+                    "B": "Regular updates will be posted on the intranet.",
+                    "C": "The renovation will enhance dining facilities.",
+                    "D": "Employees can bring their own meals."
+                  },
+                  "correct_answer": "C",
+                  "explanation": "This sentence logically follows the mention of renovations, explaining the purpose of the closure.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 136,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "maintenance",
+                    "B": "procedure",
+                    "C": "operation",
+                    "D": "renovation"
+                  },
+                  "correct_answer": "D",
+                  "explanation": "'Renovation' is correct as it matches the context of improving facilities.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 137,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "affected",
+                    "B": "affecting",
+                    "C": "affects",
+                    "D": "affect"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Affected' is correct as a past participle adjective describing the employees during the renovation.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 138,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "apology",
+                    "B": "discussion",
+                    "C": "convenience",
+                    "D": "disruption"
+                  },
+                  "correct_answer": "D",
+                  "explanation": "'Disruption' is correct as it refers to the inconvenience caused by the temporary closure.",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "facilities_management",
+                "renovations"
+              ],
+              "complete_text_with_answers": "NOTICE: Temporary Closure of Cafeteria\n\nTo: All Employees\nFrom: Facilities Management\n\nPlease be advised that the cafeteria will be closed next week for renovations. The renovation will begin on Monday and is expected to last five days. The renovation will enhance dining facilities. Alternative dining options will be available at nearby locations.\n\nWe apologize for any inconvenience and appreciate your understanding.\n\nFacilities Management"
+            },
+            {
+              "part": 6,
+              "text_number": 3,
+              "text_type": "advertisement",
+              "text_with_blanks": "Join us for the Annual Tech Expo!\n\nDate: June 15th - 17th\nLocation: Downtown Convention Center\n\nDiscover the latest innovations in technology and meet with industry leaders. Whether you're looking for cutting-edge products or networking opportunities, the Tech Expo has something for everyone. _______(139)\n\nRegister today and take advantage of early bird pricing. Visit our website for more information.\n\nWe look forward to seeing you there!",
+              "questions": [
+                {
+                  "question_number": 139,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The event will feature keynote speakers from top tech companies.",
+                    "B": "Transportation will be provided to and from the venue.",
+                    "C": "Lunch and refreshments are included with admission.",
+                    "D": "Our team is available to answer any questions."
+                  },
+                  "correct_answer": "A",
+                  "explanation": "This sentence adds value to the Tech Expo, aligning with the idea of meeting industry leaders.",
+                  "difficulty": "hard"
+                },
+                {
+                  "question_number": 140,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "opportunities",
+                    "B": "options",
+                    "C": "opinions",
+                    "D": "outcomes"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Opportunities' is correct in the context of networking at an expo.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 141,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "innovative",
+                    "B": "innovate",
+                    "C": "innovation",
+                    "D": "innovating"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Innovative' is correct as an adjective describing products.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 142,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "cutting",
+                    "B": "cut",
+                    "C": "cutter",
+                    "D": "cuts"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Cutting' is part of the common term 'cutting-edge', describing advanced technology.",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "technology",
+                "conferences"
+              ],
+              "complete_text_with_answers": "Join us for the Annual Tech Expo!\n\nDate: June 15th - 17th\nLocation: Downtown Convention Center\n\nDiscover the latest innovations in technology and meet with industry leaders. Whether you're looking for cutting-edge products or networking opportunities, the Tech Expo has something for everyone. The event will feature keynote speakers from top tech companies.\n\nRegister today and take advantage of early bird pricing. Visit our website for more information.\n\nWe look forward to seeing you there!"
+            },
+            {
+              "part": 6,
+              "text_number": 4,
+              "text_type": "memo",
+              "text_with_blanks": "MEMO: New Office Recycling Program\n\nTo: All Departments\nFrom: Sustainability Team\n\nWe are excited to announce the launch of our new recycling program. Starting next month, each department will receive designated bins for paper, plastic, and metal waste. _______(143) Please ensure that all recyclable materials are disposed of correctly to help us reduce our environmental impact.\n\nTraining sessions will be held on the first Friday of next month to provide more information. We encourage all employees to attend.\n\nThank you for your support.\n\nSustainability Team",
+              "questions": [
+                {
+                  "question_number": 143,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The program aims to significantly reduce waste.",
+                    "B": "The bins will be emptied weekly by our cleaning staff.",
+                    "C": "Our goal is to become a zero-waste office.",
+                    "D": "Employees should label all materials clearly."
+                  },
+                  "correct_answer": "A",
+                  "explanation": "This sentence fits logically after the announcement of bins, explaining the purpose of the recycling program.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 144,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "impact",
+                    "B": "impression",
+                    "C": "incident",
+                    "D": "influence"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Impact' is correct in the context of environmental effects.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 145,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "disposal",
+                    "B": "disposed",
+                    "C": "dispose",
+                    "D": "disposes"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Disposed' is correct as a past participle adjective in the passive voice.",
+                  "difficulty": "hard"
+                },
+                {
+                  "question_number": 146,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "sessions",
+                    "B": "seminars",
+                    "C": "lessons",
+                    "D": "workshops"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Sessions' fits as a common term for organized meetings or training events.",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "sustainability",
+                "office_policies"
+              ],
+              "complete_text_with_answers": "MEMO: New Office Recycling Program\n\nTo: All Departments\nFrom: Sustainability Team\n\nWe are excited to announce the launch of our new recycling program. Starting next month, each department will receive designated bins for paper, plastic, and metal waste. The program aims to significantly reduce waste. Please ensure that all recyclable materials are disposed of correctly to help us reduce our environmental impact.\n\nTraining sessions will be held on the first Friday of next month to provide more information. We encourage all employees to attend.\n\nThank you for your support.\n\nSustainability Team"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

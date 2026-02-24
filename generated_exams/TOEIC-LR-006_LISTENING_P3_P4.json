@@ -1,0 +1,506 @@
+{
+  "exam_id": "TOEIC-LR-006",
+  "exam_type": "TOEIC_LISTENING",
+  "generated_at": "2026-02-24T00:00:00Z",
+  "sections": [
+    {
+      "section": "LISTENING",
+      "time_minutes": 45,
+      "total_questions": 69,
+      "parts": [
+        {
+          "part_number": 3,
+          "part_name": "Conversations",
+          "question_count": 39,
+          "items": [
+            {
+              "conversation_number": 1,
+              "speaker_count": 2,
+              "has_graphic": false,
+              "conversation_script": [
+                {
+                  "speaker": "M",
+                  "text": "Hey, Liz, are we still on for the client meeting tomorrow at 10?"
+                },
+                {
+                  "speaker": "F",
+                  "text": "Yes, but we need to prepare the presentation slides before then."
+                },
+                {
+                  "speaker": "M",
+                  "text": "I’ll handle the slides if you can review the client report."
+                },
+                {
+                  "speaker": "F",
+                  "text": "Sure, I'll send it to you this afternoon after checking a few details."
+                },
+                {
+                  "speaker": "M",
+                  "text": "Great, let me know if you find anything that needs changing."
+                },
+                {
+                  "speaker": "F",
+                  "text": "Will do. I’ll have it back to you by 3 PM."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 32,
+                  "question_text": "What are the speakers mainly discussing?",
+                  "question_type": "main_idea",
+                  "choices": {
+                    "A": "A project deadline",
+                    "B": "A client meeting",
+                    "C": "A product launch",
+                    "D": "A team outing"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 33,
+                  "question_text": "What does the man offer to do?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Prepare the client report",
+                    "B": "Review the agenda",
+                    "C": "Create the presentation slides",
+                    "D": "Schedule the meeting"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 34,
+                  "question_text": "When will the woman send the report back?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "By 10 PM",
+                    "B": "By 5 PM",
+                    "C": "By 3 PM",
+                    "D": "By noon"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "meetings",
+                "presentations",
+                "business"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "American",
+                    "role": "colleague"
+                  },
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "British",
+                    "role": "colleague"
+                  }
+                ],
+                "pace": "natural",
+                "total_duration_seconds": 30
+              }
+            },
+            {
+              "conversation_number": 2,
+              "speaker_count": 3,
+              "has_graphic": true,
+              "graphic_type": "schedule",
+              "graphic_description": "[TABLE: Meeting Room Schedule showing Room 101 (9am-10am: HR Meeting), Room 102 (10am-11am: Available), Room 103 (All day: Maintenance)]",
+              "conversation_script": [
+                {
+                  "speaker": "F",
+                  "text": "Hi everyone, we need to book a room for our weekly strategy meeting."
+                },
+                {
+                  "speaker": "M1",
+                  "text": "Room 101 is booked for HR until 10."
+                },
+                {
+                  "speaker": "M2",
+                  "text": "Can we use Room 102 after 10 AM?"
+                },
+                {
+                  "speaker": "F",
+                  "text": "Yes, it’s available from 10 to 11."
+                },
+                {
+                  "speaker": "M1",
+                  "text": "Perfect, let’s reserve it and meet at 10:15."
+                },
+                {
+                  "speaker": "M2",
+                  "text": "I’ll send out the calendar invite."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 35,
+                  "question_text": "What are the speakers trying to arrange?",
+                  "question_type": "main_idea",
+                  "choices": {
+                    "A": "A team lunch",
+                    "B": "A strategy meeting",
+                    "C": "A training session",
+                    "D": "A client call"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 36,
+                  "question_text": "Look at the graphic. Which room will the speakers use?",
+                  "question_type": "graphic_reference",
+                  "choices": {
+                    "A": "Room 101",
+                    "B": "Room 102",
+                    "C": "Room 103",
+                    "D": "Room 104"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 37,
+                  "question_text": "What time will the meeting start?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "10:00 AM",
+                    "B": "10:15 AM",
+                    "C": "11:00 AM",
+                    "D": "11:15 AM"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "meetings",
+                "scheduling",
+                "team management"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "Canadian",
+                    "role": "manager"
+                  },
+                  {
+                    "id": "M1",
+                    "gender": "male",
+                    "accent": "British",
+                    "role": "staff"
+                  },
+                  {
+                    "id": "M2",
+                    "gender": "male",
+                    "accent": "American",
+                    "role": "staff"
+                  }
+                ],
+                "pace": "natural",
+                "total_duration_seconds": 35
+              }
+            },
+            {
+              "conversation_number": 3,
+              "speaker_count": 2,
+              "has_graphic": false,
+              "conversation_script": [
+                {
+                  "speaker": "F",
+                  "text": "Hi John, did you get a chance to look at the new marketing plan?"
+                },
+                {
+                  "speaker": "M",
+                  "text": "I did. The budget allocation looks solid, but I'm concerned about the timeline."
+                },
+                {
+                  "speaker": "F",
+                  "text": "I was thinking the same. Do you think we can push the launch date back a week?"
+                },
+                {
+                  "speaker": "M",
+                  "text": "That might be wise, considering the upcoming holidays."
+                },
+                {
+                  "speaker": "F",
+                  "text": "I’ll discuss it with the team and let you know their feedback."
+                },
+                {
+                  "speaker": "M",
+                  "text": "Great, keep me updated on any changes."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 38,
+                  "question_text": "What is the main concern about the marketing plan?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "The budget allocation",
+                    "B": "The timeline",
+                    "C": "The target audience",
+                    "D": "The marketing channels"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 39,
+                  "question_text": "What do the speakers consider doing?",
+                  "question_type": "inference",
+                  "choices": {
+                    "A": "Increasing the budget",
+                    "B": "Changing the target audience",
+                    "C": "Delaying the launch date",
+                    "D": "Conducting more market research"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 40,
+                  "question_text": "What will the woman do next?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Submit the final plan to the director",
+                    "B": "Contact the clients for feedback",
+                    "C": "Discuss the timeline with the team",
+                    "D": "Allocate additional resources"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "marketing",
+                "project management",
+                "planning"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "Australian",
+                    "role": "marketing manager"
+                  },
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "British",
+                    "role": "executive"
+                  }
+                ],
+                "pace": "natural",
+                "total_duration_seconds": 35
+              }
+            }
+          ]
+        },
+        {
+          "part_number": 4,
+          "part_name": "Talks",
+          "question_count": 30,
+          "items": [
+            {
+              "talk_number": 1,
+              "talk_type": "announcement",
+              "has_graphic": false,
+              "talk_script": "Good morning, everyone. This is a reminder that our annual company picnic is scheduled for this Saturday at Riverside Park. The event will start at 11 AM and will feature games, a barbecue, and a raffle draw. Families are welcome, so feel free to bring along your loved ones. Please RSVP by Thursday to ensure we have enough food and seating. Thank you, and we look forward to a fun day with everyone!",
+              "questions": [
+                {
+                  "question_number": 71,
+                  "question_text": "What is the main purpose of the announcement?",
+                  "question_type": "purpose",
+                  "choices": {
+                    "A": "To announce a new office policy",
+                    "B": "To remind about an upcoming event",
+                    "C": "To inform about a staff meeting",
+                    "D": "To introduce a new employee"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 72,
+                  "question_text": "What time will the event begin?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "10 AM",
+                    "B": "11 AM",
+                    "C": "Noon",
+                    "D": "1 PM"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 73,
+                  "question_text": "What are attendees requested to do?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Bring their own food",
+                    "B": "Confirm their attendance",
+                    "C": "Prepare a presentation",
+                    "D": "Register for a workshop"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "events",
+                "company culture",
+                "announcements"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "female",
+                  "accent": "American",
+                  "role": "HR manager"
+                },
+                "pace": "clear_moderate",
+                "total_duration_seconds": 40
+              }
+            },
+            {
+              "talk_number": 2,
+              "talk_type": "voicemail",
+              "has_graphic": true,
+              "graphic_type": "schedule",
+              "graphic_description": "[TABLE: Delivery Schedule - Monday: Electronics, Tuesday: Furniture, Wednesday: Office Supplies]",
+              "talk_script": "Hi, this is a message for Mr. Lee. I’m calling from Greenfield Logistics regarding your recent order. We’ve scheduled the delivery of your office supplies for Wednesday morning. Please confirm that someone will be available to receive it. You can reply to this message or call our office at your convenience. Thank you.",
+              "questions": [
+                {
+                  "question_number": 74,
+                  "question_text": "What is the purpose of the message?",
+                  "question_type": "purpose",
+                  "choices": {
+                    "A": "To schedule a meeting",
+                    "B": "To confirm a delivery date",
+                    "C": "To request a payment",
+                    "D": "To cancel an order"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 75,
+                  "question_text": "Look at the graphic. When will the office supplies be delivered?",
+                  "question_type": "graphic_reference",
+                  "choices": {
+                    "A": "Monday",
+                    "B": "Tuesday",
+                    "C": "Wednesday",
+                    "D": "Thursday"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 76,
+                  "question_text": "What does the speaker request Mr. Lee to do?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Pay the invoice",
+                    "B": "Confirm availability",
+                    "C": "Contact the supplier",
+                    "D": "Reschedule the delivery"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "logistics",
+                "communication",
+                "scheduling"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "male",
+                  "accent": "British",
+                  "role": "logistics coordinator"
+                },
+                "pace": "clear_moderate",
+                "total_duration_seconds": 45
+              }
+            },
+            {
+              "talk_number": 3,
+              "talk_type": "news report",
+              "has_graphic": false,
+              "talk_script": "In business news today, GreenTech Innovations announced a strategic partnership with Solar Solutions, Inc. The collaboration aims to develop next-generation solar panels that are both efficient and cost-effective. Representatives from both companies expressed optimism about the potential for this partnership to drive innovation and sustainability in the renewable energy sector. This joint venture is expected to begin by the end of the next quarter.",
+              "questions": [
+                {
+                  "question_number": 77,
+                  "question_text": "What is the main topic of the report?",
+                  "question_type": "main_purpose",
+                  "choices": {
+                    "A": "A new product launch",
+                    "B": "A company merger",
+                    "C": "A strategic partnership",
+                    "D": "A market expansion"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "hard"
+                },
+                {
+                  "question_number": 78,
+                  "question_text": "What do representatives from the companies express?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Concern over market competition",
+                    "B": "Optimism about the partnership",
+                    "C": "Doubt regarding sustainability",
+                    "D": "Interest in reducing costs"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "hard"
+                },
+                {
+                  "question_number": 79,
+                  "question_text": "When is the joint venture expected to start?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "By the end of the fiscal year",
+                    "B": "Next month",
+                    "C": "By the end of the next quarter",
+                    "D": "Immediately"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "hard"
+                }
+              ],
+              "topic_tags": [
+                "business",
+                "partnerships",
+                "innovation"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "female",
+                  "accent": "Australian",
+                  "role": "news anchor"
+                },
+                "pace": "clear_moderate",
+                "total_duration_seconds": 50
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

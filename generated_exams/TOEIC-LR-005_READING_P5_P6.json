@@ -1,0 +1,1086 @@
+{
+  "exam_id": "TOEIC-LR-005",
+  "exam_type": "TOEIC_LISTENING_READING",
+  "generated_at": "2026-02-24T00:00:00Z",
+  "sections": [
+    {
+      "section": "READING",
+      "time_minutes": 75,
+      "total_questions": 46,
+      "parts": [
+        {
+          "part_number": 5,
+          "part_name": "Incomplete Sentences",
+          "question_count": 30,
+          "items": [
+            {
+              "question_number": 101,
+              "category": "vocabulary",
+              "sentence": "The new software update will _______ improve the system's performance.",
+              "blank_position": "after_adverb",
+              "choices": {
+                "A": "drastically",
+                "B": "drastic",
+                "C": "drastics",
+                "D": "drastically"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "An adverb is needed to modify the verb 'improve.' 'Drastically' (adverb) correctly fits the context.",
+                "difficulty": "easy"
+              },
+              "feedback": {
+                "skill_tested": "Word form — choosing the correct part of speech",
+                "tip": "Look for adverbs when modifying verbs. They often end in '-ly'.",
+                "distractor_analysis": {
+                  "B": "An adjective cannot modify a verb.",
+                  "C": "This is not a real word.",
+                  "D": "Duplicate choice."
+                }
+              }
+            },
+            {
+              "question_number": 102,
+              "category": "word_form",
+              "sentence": "The committee meeting has been _______ until next week.",
+              "blank_position": "after_been",
+              "choices": {
+                "A": "postpone",
+                "B": "postponing",
+                "C": "postponed",
+                "D": "postpones"
+              },
+              "correct_answer": "C",
+              "explanation": {
+                "text": "The passive structure 'has been' requires a past participle, so 'postponed' is correct.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Verb tense/form — passive voice",
+                "tip": "For 'has been', look for past participles.",
+                "distractor_analysis": {
+                  "A": "A base form cannot follow 'has been'.",
+                  "B": "The present participle is incorrect after 'has been'.",
+                  "D": "The third person singular form doesn't fit here."
+                }
+              }
+            },
+            {
+              "question_number": 103,
+              "category": "subject-verb agreement",
+              "sentence": "Neither of the solutions _______ perfect, but they are acceptable.",
+              "blank_position": "after_subject",
+              "choices": {
+                "A": "is",
+                "B": "are",
+                "C": "being",
+                "D": "been"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "'Neither' is singular, so the verb should be singular: 'is'.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Subject-verb agreement",
+                "tip": "With 'neither', use a singular verb.",
+                "distractor_analysis": {
+                  "B": "Incorrect plural verb form for 'neither'.",
+                  "C": "Gerunds don't fit here.",
+                  "D": "Past participle doesn't fit."
+                }
+              }
+            },
+            {
+              "question_number": 104,
+              "category": "prepositions",
+              "sentence": "The manager is responsible _______ overseeing the project.",
+              "blank_position": "after_adjective",
+              "choices": {
+                "A": "in",
+                "B": "for",
+                "C": "with",
+                "D": "about"
+              },
+              "correct_answer": "B",
+              "explanation": {
+                "text": "'Responsible' is followed by 'for' when assigning tasks.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Preposition usage",
+                "tip": "Know which prepositions follow certain adjectives.",
+                "distractor_analysis": {
+                  "A": "'In' does not fit the adjective 'responsible'.",
+                  "C": "'With' is incorrect here.",
+                  "D": "'About' doesn't fit in this context."
+                }
+              }
+            },
+            {
+              "question_number": 105,
+              "category": "comparatives/superlatives",
+              "sentence": "This year's profits are significantly _______ than last year's.",
+              "blank_position": "after_adverb",
+              "choices": {
+                "A": "high",
+                "B": "higher",
+                "C": "highest",
+                "D": "highly"
+              },
+              "correct_answer": "B",
+              "explanation": {
+                "text": "'Than' indicates a comparison, so 'higher' is correct.",
+                "difficulty": "easy"
+              },
+              "feedback": {
+                "skill_tested": "Comparatives",
+                "tip": "Use comparatives with 'than'.",
+                "distractor_analysis": {
+                  "A": "Base form is not comparative.",
+                  "C": "Superlative is not used with 'than'.",
+                  "D": "'Highly' is an adverb, not a comparative."
+                }
+              }
+            },
+            {
+              "question_number": 106,
+              "category": "pronouns/determiners",
+              "sentence": "Several of the employees expressed _______ concerns during the meeting.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "his",
+                "B": "their",
+                "C": "its",
+                "D": "our"
+              },
+              "correct_answer": "B",
+              "explanation": {
+                "text": "'Several' is plural, so 'their' is the correct pronoun.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Pronoun agreement",
+                "tip": "Match pronouns to plural subjects.",
+                "distractor_analysis": {
+                  "A": "'His' is singular, doesn't match 'several'.",
+                  "C": "'Its' is singular and neutral, incorrect here.",
+                  "D": "'Our' doesn't match the context."
+                }
+              }
+            },
+            {
+              "question_number": 107,
+              "category": "conjunctions/connectors",
+              "sentence": "The project was delayed _______ the unexpected weather conditions.",
+              "blank_position": "after_clauses",
+              "choices": {
+                "A": "because",
+                "B": "although",
+                "C": "despite",
+                "D": "therefore"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "'Because' is used to show causation for the delay.",
+                "difficulty": "easy"
+              },
+              "feedback": {
+                "skill_tested": "Conjunction usage",
+                "tip": "Use 'because' for reasons.",
+                "distractor_analysis": {
+                  "B": "'Although' introduces contrast, not cause.",
+                  "C": "'Despite' requires a noun phrase, not a full clause.",
+                  "D": "'Therefore' is a result, not a cause."
+                }
+              }
+            },
+            {
+              "question_number": 108,
+              "category": "verb tense/form",
+              "sentence": "If the shipment _______ on time, the project will start next week.",
+              "blank_position": "in_subordinate_clause",
+              "choices": {
+                "A": "arrive",
+                "B": "arrives",
+                "C": "arrived",
+                "D": "will arrive"
+              },
+              "correct_answer": "B",
+              "explanation": {
+                "text": "In conditional sentences, use present simple after 'if'.",
+                "difficulty": "hard"
+              },
+              "feedback": {
+                "skill_tested": "Conditional sentence structures",
+                "tip": "For real conditions, use present tense with 'if'.",
+                "distractor_analysis": {
+                  "A": "Present simple needed, but 'arrive' requires agreement.",
+                  "C": "Past tense does not match real condition.",
+                  "D": "'Will arrive' not used after 'if'."
+                }
+              }
+            },
+            {
+              "question_number": 109,
+              "category": "vocabulary",
+              "sentence": "The report provides a _______ overview of the market trends.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "comprehensive",
+                "B": "comprehensively",
+                "C": "comprehend",
+                "D": "comprehension"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "An adjective is needed to modify 'overview'.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Vocabulary in context",
+                "tip": "Use adjectives before nouns.",
+                "distractor_analysis": {
+                  "B": "Adverb incorrectly modifies 'overview'.",
+                  "C": "Verb does not fit here.",
+                  "D": "Noun does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 110,
+              "category": "word_form",
+              "sentence": "The CEO is _______ about the company's future performance.",
+              "blank_position": "after_verb",
+              "choices": {
+                "A": "optimism",
+                "B": "optimistic",
+                "C": "optimistically",
+                "D": "optimize"
+              },
+              "correct_answer": "B",
+              "explanation": {
+                "text": "An adjective is needed after 'is' to describe the CEO's state.",
+                "difficulty": "easy"
+              },
+              "feedback": {
+                "skill_tested": "Adjective usage",
+                "tip": "Use adjectives after linking verbs like 'is'.",
+                "distractor_analysis": {
+                  "A": "Noun does not fit here.",
+                  "C": "Adverb does not fit here.",
+                  "D": "Verb does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 111,
+              "category": "vocabulary",
+              "sentence": "The proposal was rejected due to its _______ lack of detail.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "apparent",
+                "B": "apparently",
+                "C": "appearance",
+                "D": "appear"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "An adjective is needed to describe 'lack'.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Vocabulary in context",
+                "tip": "Adjectives describe nouns.",
+                "distractor_analysis": {
+                  "B": "Adverb cannot modify 'lack'.",
+                  "C": "Noun does not fit here.",
+                  "D": "Verb does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 112,
+              "category": "word_form",
+              "sentence": "The _______ of the painting was astonishing.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "beautiful",
+                "B": "beauty",
+                "C": "beautify",
+                "D": "beautifully"
+              },
+              "correct_answer": "B",
+              "explanation": {
+                "text": "A noun is needed to precede 'of'.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Noun usage",
+                "tip": "Nouns often follow articles and prepositions.",
+                "distractor_analysis": {
+                  "A": "Adjective does not fit here.",
+                  "C": "Verb does not fit here.",
+                  "D": "Adverb does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 113,
+              "category": "prepositions",
+              "sentence": "Please submit your application _______ the end of the month.",
+              "blank_position": "after_verb",
+              "choices": {
+                "A": "in",
+                "B": "at",
+                "C": "by",
+                "D": "on"
+              },
+              "correct_answer": "C",
+              "explanation": {
+                "text": "'By' is used to indicate a deadline.",
+                "difficulty": "easy"
+              },
+              "feedback": {
+                "skill_tested": "Preposition usage",
+                "tip": "Use 'by' for deadlines.",
+                "distractor_analysis": {
+                  "A": "'In' suggests a general period, not a deadline.",
+                  "B": "'At' is incorrect for time periods.",
+                  "D": "'On' is used for specific days."
+                }
+              }
+            },
+            {
+              "question_number": 114,
+              "category": "conjunctions/connectors",
+              "sentence": "The report will be finalized _______ all revisions are completed.",
+              "blank_position": "before_clauses",
+              "choices": {
+                "A": "although",
+                "B": "since",
+                "C": "when",
+                "D": "but"
+              },
+              "correct_answer": "C",
+              "explanation": {
+                "text": "'When' introduces a time condition.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Conjunction usage",
+                "tip": "Use 'when' to indicate timing conditions.",
+                "distractor_analysis": {
+                  "A": "'Although' introduces contrast, not timing.",
+                  "B": "'Since' introduces reason, not timing.",
+                  "D": "'But' introduces contrast, not timing."
+                }
+              }
+            },
+            {
+              "question_number": 115,
+              "category": "vocabulary",
+              "sentence": "The training session was designed to _______ employees' skills.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "enhance",
+                "B": "enhancement",
+                "C": "enhancing",
+                "D": "enhanced"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "A verb is needed to indicate the action of improving skills.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Vocabulary in context",
+                "tip": "Use verbs to describe actions.",
+                "distractor_analysis": {
+                  "B": "Noun does not fit here.",
+                  "C": "Gerund does not fit here.",
+                  "D": "Past participle does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 116,
+              "category": "verb tense/form",
+              "sentence": "The new product line will _______ available next month.",
+              "blank_position": "before_adjective",
+              "choices": {
+                "A": "become",
+                "B": "becoming",
+                "C": "becomes",
+                "D": "became"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "The future simple tense structure 'will + base verb' requires 'become'.",
+                "difficulty": "easy"
+              },
+              "feedback": {
+                "skill_tested": "Future tense usage",
+                "tip": "Use 'will + verb' for future actions.",
+                "distractor_analysis": {
+                  "B": "Gerund does not fit here.",
+                  "C": "'Becomes' is incorrect in future tense.",
+                  "D": "Past tense does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 117,
+              "category": "subject-verb agreement",
+              "sentence": "Each of the candidates _______ an impressive resume.",
+              "blank_position": "after_subject",
+              "choices": {
+                "A": "have",
+                "B": "has",
+                "C": "having",
+                "D": "haves"
+              },
+              "correct_answer": "B",
+              "explanation": {
+                "text": "'Each' is singular, so the verb should be singular: 'has'.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Subject-verb agreement",
+                "tip": "With 'each', use a singular verb.",
+                "distractor_analysis": {
+                  "A": "'Have' is plural, incorrect here.",
+                  "C": "Gerund does not fit here.",
+                  "D": "Non-existent form."
+                }
+              }
+            },
+            {
+              "question_number": 118,
+              "category": "vocabulary",
+              "sentence": "The board of directors met to discuss the _______ for the upcoming year.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "strategy",
+                "B": "strategic",
+                "C": "strategically",
+                "D": "strategies"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "A singular noun is needed to indicate the plan of action.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Vocabulary in context",
+                "tip": "Use singular nouns for single entities.",
+                "distractor_analysis": {
+                  "B": "Adjective does not fit here.",
+                  "C": "Adverb does not fit here.",
+                  "D": "Does not fit contextually for a singular plan."
+                }
+              }
+            },
+            {
+              "question_number": 119,
+              "category": "vocabulary",
+              "sentence": "Our customer service team is known for its _______ in resolving issues.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "efficiency",
+                "B": "efficiently",
+                "C": "efficiencies",
+                "D": "efficient"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "A noun is needed to indicate the quality of being efficient.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Vocabulary in context",
+                "tip": "Use nouns to describe qualities.",
+                "distractor_analysis": {
+                  "B": "Adverb does not fit here.",
+                  "C": "Plural form does not fit the context.",
+                  "D": "Adjective does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 120,
+              "category": "verb tense/form",
+              "sentence": "The contract will be _______ by both parties before implementation.",
+              "blank_position": "after_be",
+              "choices": {
+                "A": "sign",
+                "B": "signed",
+                "C": "signing",
+                "D": "signs"
+              },
+              "correct_answer": "B",
+              "explanation": {
+                "text": "The passive structure requires a past participle: 'signed'.",
+                "difficulty": "easy"
+              },
+              "feedback": {
+                "skill_tested": "Passive voice",
+                "tip": "Use past participles for passive structures.",
+                "distractor_analysis": {
+                  "A": "Base form cannot follow 'be'.",
+                  "C": "Gerund does not fit here.",
+                  "D": "Third person singular form does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 121,
+              "category": "vocabulary",
+              "sentence": "The event coordinator managed to _______ a large crowd.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "attract",
+                "B": "attraction",
+                "C": "attractive",
+                "D": "attracted"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "A verb is needed to describe the action of drawing in a crowd.",
+                "difficulty": "easy"
+              },
+              "feedback": {
+                "skill_tested": "Vocabulary in context",
+                "tip": "Use verbs for actions.",
+                "distractor_analysis": {
+                  "B": "Noun does not fit here.",
+                  "C": "Adjective does not fit here.",
+                  "D": "Past participle does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 122,
+              "category": "word_form",
+              "sentence": "We are looking for a candidate with strong _______ skills.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "analyze",
+                "B": "analytical",
+                "C": "analysis",
+                "D": "analyzed"
+              },
+              "correct_answer": "B",
+              "explanation": {
+                "text": "An adjective is needed to modify 'skills'.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Word form — adjective usage",
+                "tip": "Adjectives describe nouns.",
+                "distractor_analysis": {
+                  "A": "Verb does not fit here.",
+                  "C": "Noun does not fit here.",
+                  "D": "Past participle does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 123,
+              "category": "vocabulary",
+              "sentence": "The CEO's speech _______ the company's commitment to innovation.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "emphasized",
+                "B": "emphasize",
+                "C": "emphatic",
+                "D": "emphasis"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "A past tense verb is needed to indicate what the speech did.",
+                "difficulty": "easy"
+              },
+              "feedback": {
+                "skill_tested": "Vocabulary in context",
+                "tip": "Use past tense for completed actions.",
+                "distractor_analysis": {
+                  "B": "Base form does not fit here.",
+                  "C": "Adjective does not fit here.",
+                  "D": "Noun does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 124,
+              "category": "verb tense/form",
+              "sentence": "Should you have any questions, please _______ free to contact us.",
+              "blank_position": "in_subordinate_clause",
+              "choices": {
+                "A": "feel",
+                "B": "feeling",
+                "C": "feels",
+                "D": "felt"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "Imperative form 'feel' fits the polite request structure.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Imperative form",
+                "tip": "Use base forms for requests.",
+                "distractor_analysis": {
+                  "B": "Gerund does not fit here.",
+                  "C": "Third person singular does not fit here.",
+                  "D": "Past tense does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 125,
+              "category": "comparatives/superlatives",
+              "sentence": "This model is the _______ in its category.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "better",
+                "B": "best",
+                "C": "good",
+                "D": "most good"
+              },
+              "correct_answer": "B",
+              "explanation": {
+                "text": "Superlative 'best' is used to compare one against all others.",
+                "difficulty": "easy"
+              },
+              "feedback": {
+                "skill_tested": "Superlatives",
+                "tip": "Use superlatives for top-ranking items.",
+                "distractor_analysis": {
+                  "A": "Comparative not used with 'the'.",
+                  "C": "Base form does not fit context.",
+                  "D": "Incorrect form of superlative."
+                }
+              }
+            },
+            {
+              "question_number": 126,
+              "category": "pronouns/determiners",
+              "sentence": "Please ensure everyone brings _______ identification.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "his",
+                "B": "her",
+                "C": "their",
+                "D": "its"
+              },
+              "correct_answer": "C",
+              "explanation": {
+                "text": "'Everyone' is singular but takes 'their' as a gender-neutral pronoun.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Pronoun choice",
+                "tip": "Use 'their' for gender neutrality.",
+                "distractor_analysis": {
+                  "A": "'His' is not gender-neutral.",
+                  "B": "'Her' is not gender-neutral.",
+                  "D": "'Its' does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 127,
+              "category": "conjunctions/connectors",
+              "sentence": "We decided to take a break, _______ we could refresh ourselves.",
+              "blank_position": "between_clauses",
+              "choices": {
+                "A": "so",
+                "B": "and",
+                "C": "because",
+                "D": "while"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "'So' is used to show the purpose or result.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Conjunction usage",
+                "tip": "Use 'so' for reasons or results.",
+                "distractor_analysis": {
+                  "B": "'And' is a simple connector, not purpose.",
+                  "C": "'Because' indicates reason, not result.",
+                  "D": "'While' introduces contrast, not result."
+                }
+              }
+            },
+            {
+              "question_number": 128,
+              "category": "verb tense/form",
+              "sentence": "If the CEO approves the decision, it _______ implemented by next week.",
+              "blank_position": "after_will",
+              "choices": {
+                "A": "will be",
+                "B": "been",
+                "C": "being",
+                "D": "is"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "The passive future simple structure requires 'will be'.",
+                "difficulty": "hard"
+              },
+              "feedback": {
+                "skill_tested": "Passive future tense",
+                "tip": "Use 'will be' for future passive actions.",
+                "distractor_analysis": {
+                  "B": "Past participle does not fit future tense.",
+                  "C": "Gerund does not fit future structure.",
+                  "D": "Present simple does not indicate future."
+                }
+              }
+            },
+            {
+              "question_number": 129,
+              "category": "vocabulary",
+              "sentence": "The new policy was _______ introduced at the meeting.",
+              "blank_position": "before_verb",
+              "choices": {
+                "A": "formally",
+                "B": "formal",
+                "C": "formality",
+                "D": "formalize"
+              },
+              "correct_answer": "A",
+              "explanation": {
+                "text": "An adverb is needed to describe how it was introduced.",
+                "difficulty": "easy"
+              },
+              "feedback": {
+                "skill_tested": "Adverb usage",
+                "tip": "Use adverbs to describe how actions occur.",
+                "distractor_analysis": {
+                  "B": "Adjective does not fit here.",
+                  "C": "Noun does not fit here.",
+                  "D": "Verb does not fit here."
+                }
+              }
+            },
+            {
+              "question_number": 130,
+              "category": "comparatives/superlatives",
+              "sentence": "This solution is _______ more efficient than the previous one.",
+              "blank_position": "before_adjective",
+              "choices": {
+                "A": "farther",
+                "B": "further",
+                "C": "farthest",
+                "D": "furthest"
+              },
+              "correct_answer": "B",
+              "explanation": {
+                "text": "'Further' is used for abstract differences like efficiency.",
+                "difficulty": "medium"
+              },
+              "feedback": {
+                "skill_tested": "Comparatives",
+                "tip": "Use 'further' for non-physical comparisons.",
+                "distractor_analysis": {
+                  "A": "'Farther' is for physical distance.",
+                  "C": "'Farthest' is superlative, incorrect here.",
+                  "D": "'Furthest' doesn't fit comparative need."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "part_number": 6,
+          "part_name": "Text Completion",
+          "question_count": 16,
+          "items": [
+            {
+              "text_number": 1,
+              "text_type": "email",
+              "text_with_blanks": "To: All Staff\nFrom: HR Department\nSubject: Updated Parking Policy\n\nDear colleagues,\n\nWe are writing to inform you of changes to our parking policy that will take _______(131) on March 1st. Due to the ongoing construction of the new office wing, the number of available parking spaces will be _______(132) reduced.\n\nStarting next month, employees who wish to use the parking garage must register their vehicles through the online portal. _______(133) Please note that priority will be given to employees who carpool.\n\nWe understand this may cause some _______(134), and we appreciate your patience during the construction period.\n\nBest regards,\nHR Department",
+              "questions": [
+                {
+                  "question_number": 131,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "effect",
+                    "B": "effort",
+                    "C": "offer",
+                    "D": "affect"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "The phrase 'take effect' means to become operational. 'Take effort/offer/affect' are not standard English collocations.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 132,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "signify",
+                    "B": "significant",
+                    "C": "significantly",
+                    "D": "significance"
+                  },
+                  "correct_answer": "C",
+                  "explanation": "An adverb is needed to modify the verb 'reduced'. 'Significantly' (adverb) correctly modifies the past participle.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 133,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The construction project is expected to be completed by December.",
+                    "B": "Registration will be available starting February 15th.",
+                    "C": "Our company was founded over twenty years ago.",
+                    "D": "The parking garage has three levels."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "This sentence logically follows the statement about registering vehicles through the portal by providing the specific start date for registration. A is about construction (off-topic at this point). C is completely unrelated. D is irrelevant detail.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 134,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "inconvenience",
+                    "B": "incidence",
+                    "C": "independence",
+                    "D": "intelligence"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Inconvenience' fits the context of apologizing for difficulty caused by parking changes. The expression 'cause some inconvenience' is a standard business phrase.",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "workplace_policy",
+                "parking",
+                "email_communication"
+              ]
+            },
+            {
+              "text_number": 2,
+              "text_type": "memo",
+              "text_with_blanks": "Subject: New Office Supplies Ordering Process\n\nDear Team,\n\nI am pleased to announce a new system for ordering office supplies. Starting next month, all orders must be placed through the new online portal. _______(135) This change is expected to streamline the process and reduce our carbon footprint by minimizing the use of paper forms.\n\nTo access the portal, you will need to use your employee ID and password. _______(136) Please contact the IT department if you encounter any issues logging in.\n\nFurthermore, each department will be allocated a monthly budget. It is crucial that all orders stay within this budget to avoid any disruptions. _______(137)\n\nThank you for your cooperation.\n\nBest regards,\nManagement",
+              "questions": [
+                {
+                  "question_number": 135,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "You may continue using paper forms for urgent requests.",
+                    "B": "This initiative aligns with our company's sustainability goals.",
+                    "C": "The new system will require additional training sessions.",
+                    "D": "Feedback on the old system has been very positive."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "This sentence logically follows the mention of reducing the carbon footprint by minimizing paper usage.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 136,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "If",
+                    "B": "Unless",
+                    "C": "Because",
+                    "D": "Until"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'If' is used to introduce a condition.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 137,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "crucial",
+                    "B": "crucially",
+                    "C": "cruciality",
+                    "D": "crucialness"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "An adjective is needed to describe the importance of staying within budget.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 138,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "disruptions",
+                    "B": "disruption",
+                    "C": "disrupted",
+                    "D": "disrupt"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "The noun 'disruptions' fits the context of avoiding interruptions.",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "office_supplies",
+                "sustainability",
+                "process_change"
+              ]
+            },
+            {
+              "text_number": 3,
+              "text_type": "advertisement",
+              "text_with_blanks": "Join our team at Greenfield Hotels! We are looking for dedicated individuals to join our hospitality staff. _______(139) Our team is committed to providing exceptional service to all guests.\n\nPositions available:\n- Front Desk Agent\n- Housekeeping Staff\n- Concierge\n\nRequirements:\n- Excellent communication skills\n- Ability to work flexible hours\n- Prior experience in hospitality is preferred, but not required.\n\nBenefits include competitive salary, health insurance, and opportunities for advancement. _______(140)\n\nTo apply, please submit your resume and cover letter to careers@greenfieldhotels.com. _______(141)\n\nWe look forward to welcoming you to our team!\n\nThank you,\nGreenfield Hotels",
+              "questions": [
+                {
+                  "question_number": 139,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "Our company has been in business for over 50 years.",
+                    "B": "We offer a variety of positions to suit different skills.",
+                    "C": "Join us and become a part of our legacy.",
+                    "D": "We are expanding our services internationally."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "This sentence logically follows the introduction of available positions and aligns with the job advertisement's context.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 140,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Additionally",
+                    "B": "Nevertheless",
+                    "C": "Otherwise",
+                    "D": "Moreover"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Additionally' is used to add more information about benefits.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 141,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Furthermore",
+                    "B": "However",
+                    "C": "Therefore",
+                    "D": "Directly"
+                  },
+                  "correct_answer": "D",
+                  "explanation": "'Directly' fits the context of submitting applications.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 142,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "experience",
+                    "B": "experienced",
+                    "C": "experiencing",
+                    "D": "experiences"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "The noun 'experience' is needed to match the context of job requirements.",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "hospitality",
+                "job_posting",
+                "recruitment"
+              ]
+            },
+            {
+              "text_number": 4,
+              "text_type": "article",
+              "text_with_blanks": "The city council recently approved a plan to enhance public transportation services. The initiative aims to reduce traffic congestion and improve air quality. _______(143) The project includes the expansion of bus routes and the introduction of a new bike-sharing program.\n\nThe council has allocated $5 million for the first phase of the project, which will focus on the downtown area. _______(144) Officials expect the improvements to benefit both residents and local businesses by making the city more accessible and environmentally friendly.\n\nResidents are encouraged to participate in the planning process by attending community meetings and providing feedback. _______(145) The first meeting is scheduled for April 15th at the community center.\n\nThis initiative reflects the council's commitment to sustainable urban development.\n\nThank you,\nCity Council",
+              "questions": [
+                {
+                  "question_number": 143,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The expansion is expected to create jobs.",
+                    "B": "The bus routes will cover more neighborhoods.",
+                    "C": "The council had previously rejected similar plans.",
+                    "D": "This decision was made after extensive research."
+                  },
+                  "correct_answer": "D",
+                  "explanation": "The sentence provides a logical follow-up to the introduction of the initiative, indicating thorough preparation.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 144,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Moreover",
+                    "B": "Conversely",
+                    "C": "Otherwise",
+                    "D": "However"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Moreover' adds information about the expected benefits.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 145,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "encouraged",
+                    "B": "encourage",
+                    "C": "encouragingly",
+                    "D": "encouragement"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "The context requires a past participle to match the passive voice.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 146,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Additionally",
+                    "B": "Nevertheless",
+                    "C": "Therefore",
+                    "D": "Meanwhile"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Additionally' is used to introduce more information.",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "urban_development",
+                "public_transportation",
+                "community_engagement"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "difficulty_distribution": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "topic_tags": [
+      "workplace_policy",
+      "parking",
+      "email_communication",
+      "office_supplies",
+      "sustainability",
+      "process_change",
+      "hospitality",
+      "job_posting",
+      "recruitment",
+      "urban_development",
+      "public_transportation",
+      "community_engagement"
+    ],
+    "generation_seed": "unique-seed-for-reproducibility"
+  }
+}

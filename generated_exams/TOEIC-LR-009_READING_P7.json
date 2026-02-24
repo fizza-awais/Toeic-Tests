@@ -1,0 +1,741 @@
+{
+  "exam_id": "TOEIC-LR-009",
+  "part": 7,
+  "questions": [
+    {
+      "passage_set_number": 1,
+      "passage_type": "single",
+      "text_type": "email",
+      "passage": "From: Emily Tran <e.tran@greenfieldcorp.com>\nTo: All Employees\nSubject: Office Renovation Update\nDate: October 10\n\nDear Team,\n\nI wanted to update you on the progress of our office renovation. The work on the second floor is nearly complete, and we anticipate moving back into the space by next Monday. Please ensure that all personal items are removed from the temporary workstations by Friday afternoon.\n\nThank you for your cooperation.\n\nBest,\nEmily Tran\nOffice Manager",
+      "questions": [
+        {
+          "question_number": 147,
+          "question_text": "What is the purpose of the email?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a new office manager",
+            "B": "To inform about renovation progress",
+            "C": "To schedule a team meeting",
+            "D": "To request feedback on the renovation"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The email is updating employees about the renovation progress, specifically that the second-floor work is nearly complete."
+            },
+            "distractor_analysis": {
+              "A": "The email does not mention a new manager.",
+              "C": "There is no mention of a meeting.",
+              "D": "No feedback request is included."
+            }
+          }
+        },
+        {
+          "question_number": 148,
+          "question_text": "When are employees expected to remove their personal items?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Next Monday",
+            "B": "This Friday afternoon",
+            "C": "By the end of the month",
+            "D": "Tomorrow morning"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Employees need to remove their items by Friday afternoon, as stated in the email."
+            },
+            "distractor_analysis": {
+              "A": "Next Monday is when the move back happens.",
+              "C": "No such timeline is given.",
+              "D": "The action is required by Friday, not tomorrow morning."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "passage_set_number": 2,
+      "passage_type": "single",
+      "text_type": "advertisement",
+      "passage": "Join us at the 5th Annual Technology Expo! This year's event will feature over 100 exhibitors showcasing the latest in tech innovation. Attend workshops, network with industry leaders, and explore cutting-edge products. The expo will take place from November 5-7 at the Grand Convention Center. Early bird tickets are available until October 25th. Visit our website for more information and to register.",
+      "questions": [
+        {
+          "question_number": 149,
+          "question_text": "What is being advertised?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "A new technology product",
+            "B": "A technology expo",
+            "C": "A job fair",
+            "D": "A training workshop"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The advertisement is for the 5th Annual Technology Expo, as clearly indicated in the opening line."
+            },
+            "distractor_analysis": {
+              "A": "While products are mentioned, the ad is for an event, not a single product.",
+              "C": "No job fair is mentioned.",
+              "D": "Workshops are part of the expo, not the main focus."
+            }
+          }
+        },
+        {
+          "question_number": 150,
+          "question_text": "What is the deadline for early bird ticket purchase?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "November 5",
+            "B": "October 31",
+            "C": "October 25",
+            "D": "November 1"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The early bird ticket deadline is October 25th."
+            },
+            "distractor_analysis": {
+              "A": "November 5 is the start of the expo.",
+              "B": "Not mentioned as a date.",
+              "D": "Not mentioned as a date."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "passage_set_number": 3,
+      "passage_type": "single",
+      "text_type": "notice",
+      "passage": "NOTICE: The building maintenance team will be conducting fire alarm tests on all floors this Thursday, October 15th. Tests will occur between 10:00 AM and 12:00 PM. Please do not be alarmed by the sound of the alarms during this time, and do not evacuate the building unless instructed otherwise. We apologize for any inconvenience this may cause.",
+      "questions": [
+        {
+          "question_number": 151,
+          "question_text": "What is the notice about?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "A fire drill",
+            "B": "Regular maintenance",
+            "C": "Fire alarm tests",
+            "D": "Building evacuation"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The notice clearly states it is about fire alarm tests."
+            },
+            "distractor_analysis": {
+              "A": "No fire drill is mentioned.",
+              "B": "General maintenance is not the focus.",
+              "D": "Evacuation is mentioned but not as the main activity."
+            }
+          }
+        },
+        {
+          "question_number": 152,
+          "question_text": "When will the tests take place?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "This Friday",
+            "B": "This Thursday",
+            "C": "Next Monday",
+            "D": "Today"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The tests are scheduled for this Thursday, October 15th."
+            },
+            "distractor_analysis": {
+              "A": "Incorrect day.",
+              "C": "Incorrect day.",
+              "D": "Incorrect day."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "passage_set_number": 4,
+      "passage_type": "single",
+      "text_type": "article",
+      "passage": "The growth of e-commerce has led to significant changes in consumer behavior. With the convenience of online shopping, many consumers prefer to shop from the comfort of their homes, leading to a decline in physical store visits. Retailers are now investing in digital marketing and enhancing their online presence to capture this shift. Experts predict that e-commerce will continue to grow rapidly over the next decade.",
+      "questions": [
+        {
+          "question_number": 153,
+          "question_text": "What is the main topic of the article?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "The decline of physical stores",
+            "B": "The rise of e-commerce",
+            "C": "Digital marketing strategies",
+            "D": "Consumer behavior changes"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The article primarily focuses on the rise of e-commerce and its effects on shopping habits."
+            },
+            "distractor_analysis": {
+              "A": "The decline is a consequence, not the main topic.",
+              "C": "Marketing is mentioned but not the focus.",
+              "D": "Behavior changes are discussed but due to e-commerce."
+            }
+          }
+        },
+        {
+          "question_number": 154,
+          "question_text": "What prediction is made about e-commerce?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "It will decline in the next decade.",
+            "B": "It will stabilize and stop growing.",
+            "C": "It will continue to grow rapidly.",
+            "D": "It will replace all physical stores."
+          },
+          "correct_answer": "C",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The article predicts that e-commerce will continue to grow rapidly over the next decade."
+            },
+            "distractor_analysis": {
+              "A": "The article does not predict a decline.",
+              "B": "Stabilization is not mentioned.",
+              "D": "Complete replacement is not predicted."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "passage_set_number": 5,
+      "passage_type": "single",
+      "text_type": "memo",
+      "passage": "MEMO: To: Marketing Department\nFrom: Jane Li, Marketing Director\nSubject: New Campaign Strategy\nDate: October 12\n\nAs we prepare for the upcoming holiday season, I wanted to share the initial details of our new marketing campaign strategy. Our focus will be on digital channels, with an emphasis on social media platforms to increase engagement. Please review the attached document for a detailed breakdown of the campaign phases and key responsibilities.\n\nThank you for your hard work and dedication.\n\nBest regards,\nJane Li",
+      "questions": [
+        {
+          "question_number": 155,
+          "question_text": "What is the main focus of the new marketing campaign?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "Television advertising",
+            "B": "Print media",
+            "C": "Digital channels",
+            "D": "Outdoor billboards"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The memo mentions that the campaign will focus on digital channels, especially social media."
+            },
+            "distractor_analysis": {
+              "A": "Television is not mentioned.",
+              "B": "Print media is not mentioned.",
+              "D": "Billboards are not mentioned."
+            }
+          }
+        },
+        {
+          "question_number": 156,
+          "question_text": "Who wrote the memo?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The CEO",
+            "B": "Jane Li",
+            "C": "A Sales Manager",
+            "D": "An IT Specialist"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The memo is written by Jane Li, the Marketing Director."
+            },
+            "distractor_analysis": {
+              "A": "The CEO is not mentioned.",
+              "C": "The Sales Manager is not relevant.",
+              "D": "An IT Specialist is not relevant."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "passage_set_number": 6,
+      "passage_type": "double",
+      "passages": [
+        {
+          "text_type": "email",
+          "text": "From: Sarah Johnson <s.johnson@marketingsolutions.com>\nTo: John Doe\nSubject: Re: Campaign Proposal\nDate: October 15\n\nHi John,\n\nThank you for submitting your campaign proposal. I have reviewed the initial draft and would like to discuss a few aspects in more detail, particularly the target demographic and budget allocation. Could we schedule a meeting for next week? Let me know your availability.\n\nBest,\nSarah",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "schedule",
+          "text": "John Doe's Availability:\n- Monday: 9:00 AM - 11:30 AM, 2:00 PM - 5:00 PM\n- Tuesday: 1:00 PM - 3:00 PM\n- Wednesday: 9:00 AM - 11:00 AM\n- Thursday: Not Available\n- Friday: 10:00 AM - 12:00 PM, 1:00 PM - 3:00 PM",
+          "label": "Text 2"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 157,
+          "question_text": "What is Sarah's main reason for emailing John?",
+          "source": "text_1_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To approve his proposal",
+            "B": "To request a meeting",
+            "C": "To decline his proposal",
+            "D": "To finalize the budget"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Sarah wants to discuss aspects of the proposal in more detail and asks to schedule a meeting."
+            },
+            "distractor_analysis": {
+              "A": "She does not approve the proposal in her email.",
+              "C": "She is not declining the proposal.",
+              "D": "Budget discussion is mentioned but not finalized."
+            }
+          }
+        },
+        {
+          "question_number": 158,
+          "question_text": "When is John available for a meeting next week?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Wednesday afternoon",
+            "B": "Thursday morning",
+            "C": "Monday morning",
+            "D": "Friday afternoon"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "John is available Monday from 9:00 AM to 11:30 AM."
+            },
+            "distractor_analysis": {
+              "A": "Wednesday morning, not afternoon.",
+              "B": "Not available on Thursday.",
+              "D": "Afternoon not specified for Friday."
+            }
+          }
+        },
+        {
+          "question_number": 159,
+          "question_text": "What aspects of the proposal does Sarah want to discuss?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Design and marketing channels",
+            "B": "Target demographic and budget allocation",
+            "C": "Timeline and resources",
+            "D": "KPI metrics and analysis"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Sarah mentions the target demographic and budget allocation as areas for discussion."
+            },
+            "distractor_analysis": {
+              "A": "Design is not mentioned.",
+              "C": "Timeline and resources are not mentioned.",
+              "D": "KPI metrics and analysis are not mentioned."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "passage_set_number": 7,
+      "passage_type": "double",
+      "passages": [
+        {
+          "text_type": "advertisement",
+          "text": "Grand Opening! Join us at the new Downtown Bookstore on Saturday for our grand opening event. Enjoy exclusive discounts on all books and a chance to meet local authors. The first 100 customers will receive a free tote bag. Don't miss this exciting opportunity!",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "email",
+          "text": "From: Laura Martinez <laura.martinez@example.com>\nTo: Book Club Members\nSubject: New Bookstore Opening\nDate: October 20\n\nHi everyone,\n\nI wanted to let you know about the grand opening of the new Downtown Bookstore this Saturday. They're offering great discounts and there will be a meet-and-greet with local authors. It would be a fantastic outing for our book club! Let me know if you're interested in going together.\n\nBest,\nLaura",
+          "label": "Text 2"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 160,
+          "question_text": "What event is being advertised?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A book signing",
+            "B": "A grand opening",
+            "C": "A holiday sale",
+            "D": "A book club meeting"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The advertisement is for the grand opening of the Downtown Bookstore."
+            },
+            "distractor_analysis": {
+              "A": "Book signing is part of the event but not the main purpose.",
+              "C": "No holiday sale mentioned.",
+              "D": "Book club meeting is not the event."
+            }
+          }
+        },
+        {
+          "question_number": 161,
+          "question_text": "What does Laura suggest in her email?",
+          "source": "text_2_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To organize a book sale",
+            "B": "To visit the bookstore together",
+            "C": "To write to local authors",
+            "D": "To start a new book club"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Laura suggests going to the bookstore's grand opening together as a club."
+            },
+            "distractor_analysis": {
+              "A": "No book sale organization is suggested.",
+              "C": "Writing to authors is not suggested.",
+              "D": "Laura does not suggest starting a new club."
+            }
+          }
+        },
+        {
+          "question_number": 162,
+          "question_text": "What benefit is offered to the first 100 customers?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A discount on the first purchase",
+            "B": "A free gift card",
+            "C": "A complimentary tote bag",
+            "D": "A signed book"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The first 100 customers receive a free tote bag as part of the grand opening."
+            },
+            "distractor_analysis": {
+              "A": "Discounts are offered, but not specifically to the first 100.",
+              "B": "No gift card mentioned.",
+              "D": "No signed book mentioned."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "passage_set_number": 8,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "email",
+          "text": "From: Mark Evans <mark.evans@transtech.com>\nTo: All Staff\nSubject: New Expense Report System\nDate: August 1\n\nDear Team,\n\nWe are pleased to announce the launch of our new expense report system starting August 15. This new system will streamline the submission and approval process. Training sessions will be held on August 8 and 10. Please make sure to attend one of these sessions.\n\nBest,\nMark Evans",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "notice",
+          "text": "NOTICE: Expense Report Training\nDate: August 8 and 10\nTime: 2:00 PM - 4:00 PM\nLocation: Conference Room B\nNote: Please bring your laptop to the session.",
+          "label": "Text 2"
+        },
+        {
+          "text_type": "email",
+          "text": "From: Linda Tran <linda.tran@transtech.com>\nTo: Mark Evans\nSubject: Re: New Expense Report System\nDate: August 2\n\nHi Mark,\n\nThank you for the update on the new system. I have scheduled the training sessions and informed all department heads. Please let me know if there are any additional materials needed for the session.\n\nBest,\nLinda",
+          "label": "Text 3"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 163,
+          "question_text": "Who is responsible for scheduling the training sessions?",
+          "source": "text_3_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Mark Evans",
+            "B": "Linda Tran",
+            "C": "All department heads",
+            "D": "The IT department"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Linda Tran mentions in her email that she has scheduled the training sessions."
+            },
+            "distractor_analysis": {
+              "A": "Mark announces them but doesn't schedule.",
+              "C": "Department heads are informed, not schedulers.",
+              "D": "IT department is not mentioned in scheduling."
+            }
+          }
+        },
+        {
+          "question_number": 164,
+          "question_text": "What should attendees bring to the training?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Their ID badge",
+            "B": "Their laptop",
+            "C": "A pen and notepad",
+            "D": "Their completed expense report"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The notice instructs attendees to bring their laptop."
+            },
+            "distractor_analysis": {
+              "A": "ID badge is not mentioned.",
+              "C": "Pen and notepad not mentioned.",
+              "D": "Completed report not needed for the session."
+            }
+          }
+        },
+        {
+          "question_number": 165,
+          "question_text": "What is the purpose of Mark's email?",
+          "source": "text_1_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To inform staff about a system update",
+            "B": "To request feedback on a proposal",
+            "C": "To announce a new staff hire",
+            "D": "To schedule a team-building event"
+          },
+          "correct_answer": "A",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Mark's email announces the launch of the new expense report system."
+            },
+            "distractor_analysis": {
+              "B": "Proposal feedback is not mentioned.",
+              "C": "No new hire discussed.",
+              "D": "No team-building event mentioned."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "passage_set_number": 9,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "notice",
+          "text": "NOTICE: Office Closure\nDue to unforeseen circumstances, the office will be closed on Friday, September 3. Normal operations will resume on Monday, September 6. We apologize for any inconvenience this may cause.",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "email",
+          "text": "From: Alan Green <alan.green@company.com>\nTo: All Employees\nSubject: Office Closure\nDate: September 1\n\nDear All,\n\nAs you may have seen, the office will be closed this Friday. Please ensure all critical tasks are completed by Thursday. Let your manager know if you have any questions.\n\nBest,\nAlan Green",
+          "label": "Text 2"
+        },
+        {
+          "text_type": "message",
+          "text": "Slack Message: Team Channel\nSeptember 1, 3:00 PM\nAlan Green: Hi team, please check your emails regarding the office closure this Friday. Reach out if you need support to complete tasks by Thursday.",
+          "label": "Text 3"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 166,
+          "question_text": "When will the office reopen after the closure?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Friday, September 3",
+            "B": "Saturday, September 4",
+            "C": "Monday, September 6",
+            "D": "Tuesday, September 7"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The notice states that normal operations will resume on Monday, September 6."
+            },
+            "distractor_analysis": {
+              "A": "The office is closed on September 3.",
+              "B": "No reopening on Saturday mentioned.",
+              "D": "Operations resume on September 6, not 7."
+            }
+          }
+        },
+        {
+          "question_number": 167,
+          "question_text": "What action does Alan Green request in his email?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Work over the weekend",
+            "B": "Complete tasks by Thursday",
+            "C": "Report to the office on Friday",
+            "D": "Cancel meetings scheduled for Friday"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Alan requests that all critical tasks be completed by Thursday before the closure."
+            },
+            "distractor_analysis": {
+              "A": "No weekend work is mentioned.",
+              "C": "Office is closed on Friday.",
+              "D": "No mention of meeting cancellations."
+            }
+          }
+        },
+        {
+          "question_number": 168,
+          "question_text": "What is the purpose of Alan's Slack message?",
+          "source": "text_3_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To notify about an upcoming meeting",
+            "B": "To remind the team to check their emails",
+            "C": "To announce a new project",
+            "D": "To introduce a new team member"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Alan's Slack message serves as a reminder for the team to check emails regarding the office closure."
+            },
+            "distractor_analysis": {
+              "A": "No meeting announcement.",
+              "C": "No new project mentioned.",
+              "D": "No new team member introduction."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "passage_set_number": 10,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "email",
+          "text": "From: Tom Hardy <thardy@lawsolutions.com>\nTo: Project Team\nSubject: Contract Negotiation Update\nDate: June 15\n\nHi Team,\n\nI just finished a call with the client regarding the contract terms. They've requested an adjustment to the payment schedule. I'll be sending out a revised draft for your review by tomorrow.\n\nThanks,\nTom",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "document",
+          "text": "Contract Negotiation Notes:\n- Original payment schedule: 50% upfront, 50% upon completion\n- Client request: 30% upfront, 40% midway, 30% upon completion\n- Next steps: Review revised draft, feedback by end of week",
+          "label": "Text 2"
+        },
+        {
+          "text_type": "agenda",
+          "text": "Weekly Team Meeting Agenda\nDate: June 16\n1. Contract negotiation update\n2. Project timeline review\n3. Resource allocation\n4. Client feedback discussion",
+          "label": "Text 3"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 169,
+          "question_text": "What change did the client request regarding the contract?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Increase the project budget",
+            "B": "Adjust the payment schedule",
+            "C": "Extend the project timeline",
+            "D": "Add more team members"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The client's request was to adjust the payment schedule, as noted in the negotiation notes."
+            },
+            "distractor_analysis": {
+              "A": "No budget increase mentioned.",
+              "C": "No timeline extension mentioned.",
+              "D": "No request for more team members."
+            }
+          }
+        },
+        {
+          "question_number": 170,
+          "question_text": "When will Tom send the revised draft?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Today",
+            "B": "By tomorrow",
+            "C": "By end of week",
+            "D": "At the next meeting"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Tom mentions he will send out the revised draft by tomorrow."
+            },
+            "distractor_analysis": {
+              "A": "Not sending today.",
+              "C": "Feedback due by end of week, not the draft.",
+              "D": "Draft will be sent before the next meeting."
+            }
+          }
+        },
+        {
+          "question_number": 171,
+          "question_text": "What is the first item on the meeting agenda for June 16?",
+          "source": "text_3_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Project timeline review",
+            "B": "Contract negotiation update",
+            "C": "Resource allocation",
+            "D": "Client feedback discussion"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The first agenda item is the contract negotiation update."
+            },
+            "distractor_analysis": {
+              "A": "Timeline review is second.",
+              "C": "Resource allocation is third.",
+              "D": "Feedback discussion is fourth."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

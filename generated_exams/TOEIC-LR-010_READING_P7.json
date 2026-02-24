@@ -1,0 +1,907 @@
+{
+  "exam_id": "TOEIC-LR-010",
+  "part": 7,
+  "total_questions": 54,
+  "single_passages": [
+    {
+      "passage_set_number": 1,
+      "passage_type": "single",
+      "text_type": "email",
+      "passage": "From: Hannah Lee <h.lee@greenmarket.com>\nTo: All Staff\nSubject: New Recycling Initiative\nDate: April 14\n\nDear team,\n\nI am excited to announce that GreenMarket will be launching a new recycling initiative starting next month. We will be providing recycling bins in all office areas for paper, plastic, and metal. Please make sure to separate your waste accordingly. This effort is part of our commitment to environmental sustainability.\n\nThank you for your cooperation.\n\nBest regards,\nHannah Lee\nSustainability Coordinator",
+      "questions": [
+        {
+          "question_number": 147,
+          "question_text": "What is the purpose of the email?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a meeting with the staff",
+            "B": "To introduce a new recycling program",
+            "C": "To inform about a change in office hours",
+            "D": "To discuss a recent company event"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 148,
+          "question_text": "What are employees asked to do?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Attend a workshop on recycling",
+            "B": "Provide feedback on the initiative",
+            "C": "Use recycling bins for waste",
+            "D": "Submit a report on sustainability"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 149,
+          "question_text": "Who is Hannah Lee?",
+          "question_type": "inference",
+          "choices": {
+            "A": "An event coordinator",
+            "B": "A sustainability coordinator",
+            "C": "A human resources manager",
+            "D": "A financial analyst"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 2,
+      "passage_type": "single",
+      "text_type": "advertisement",
+      "passage": "Join us at the annual Tech Innovations Expo! This event will be held at the Downtown Conference Center from April 21-23. Discover the latest in technology, attend workshops, and network with industry leaders. Early bird tickets are available until March 31. For more details, visit our website at www.techexpo.com.",
+      "questions": [
+        {
+          "question_number": 150,
+          "question_text": "When is the early bird ticket deadline?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "April 21",
+            "B": "March 31",
+            "C": "April 23",
+            "D": "March 1"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 151,
+          "question_text": "What is NOT mentioned as a feature of the event?",
+          "question_type": "NOT/EXCEPT",
+          "choices": {
+            "A": "Workshops",
+            "B": "Networking opportunities",
+            "C": "A keynote speaker",
+            "D": "Latest technology displays"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 152,
+          "question_text": "Where will the event take place?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The City Hall",
+            "B": "Downtown Conference Center",
+            "C": "The Tech Park",
+            "D": "The Innovation Hub"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 3,
+      "passage_type": "single",
+      "text_type": "notice",
+      "passage": "NOTICE: Maintenance work will be carried out on the building's elevators on March 15 from 9:00 AM to 5:00 PM. During this time, only Stairwells A and B will be accessible. We apologize for any inconvenience and appreciate your understanding.",
+      "questions": [
+        {
+          "question_number": 153,
+          "question_text": "What is the purpose of the notice?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a new building policy",
+            "B": "To inform about elevator maintenance",
+            "C": "To provide emergency instructions",
+            "D": "To request feedback on services"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 154,
+          "question_text": "When will the maintenance take place?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 12",
+            "B": "March 15",
+            "C": "April 5",
+            "D": "April 15"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 4,
+      "passage_type": "single",
+      "text_type": "article",
+      "passage": "The tech industry is seeing a surge in demand for cybersecurity professionals. Companies are actively seeking individuals with skills in network security, data protection, and cyber threat analysis. As the digital landscape evolves, the need for experienced cybersecurity experts continues to grow.",
+      "questions": [
+        {
+          "question_number": 155,
+          "question_text": "What is the main topic of the article?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "The growth of the tech industry",
+            "B": "The demand for cybersecurity professionals",
+            "C": "Advancements in network technology",
+            "D": "Trends in digital marketing"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 156,
+          "question_text": "According to the article, what skills are companies looking for?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Web design and development",
+            "B": "Network security and data protection",
+            "C": "Cloud computing and server maintenance",
+            "D": "Software engineering and app development"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 5,
+      "passage_type": "single",
+      "text_type": "web page",
+      "passage": "Welcome to FitnessPro Gym! Our facilities include a fully-equipped gym, a swimming pool, and a variety of fitness classes. We offer flexible membership plans to suit your lifestyle. Sign up today and take the first step towards a healthier you!",
+      "questions": [
+        {
+          "question_number": 157,
+          "question_text": "What facilities does FitnessPro Gym offer?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A spa and sauna",
+            "B": "A fully-equipped gym and swimming pool",
+            "C": "Tennis courts and a basketball court",
+            "D": "A rock climbing wall"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 158,
+          "question_text": "What does FitnessPro Gym encourage potential members to do?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Participate in a trial session",
+            "B": "Sign up for a membership",
+            "C": "Join a competition",
+            "D": "Take a tour of the facility"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 159,
+          "question_text": "What type of membership plans are mentioned?",
+          "question_type": "inference",
+          "choices": {
+            "A": "Long-term only",
+            "B": "Yearly only",
+            "C": "Flexible",
+            "D": "Monthly only"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 6,
+      "passage_type": "single",
+      "text_type": "form",
+      "passage": "CONFERENCE REGISTRATION FORM\nName: _________________\nCompany: _________________\nEmail: _________________\nWorkshop Selection:\n[ ] Marketing Strategies\n[ ] Leadership Skills\n[ ] Financial Planning\nPlease submit this form by April 10.",
+      "questions": [
+        {
+          "question_number": 160,
+          "question_text": "What is the deadline to submit the form?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "April 1",
+            "B": "April 10",
+            "C": "April 15",
+            "D": "April 20"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 161,
+          "question_text": "Which of the following workshops is offered?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Public Speaking",
+            "B": "Time Management",
+            "C": "Leadership Skills",
+            "D": "Crisis Management"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 7,
+      "passage_type": "single",
+      "text_type": "letter",
+      "passage": "Dear Mr. Anderson,\n\nThank you for your recent purchase of our UltraClean vacuum cleaner. We hope you are satisfied with your purchase. Please find attached a user manual for optimal use and maintenance tips. Should you have any questions, feel free to contact our customer service team.\n\nSincerely,\nJessica Tran\nCustomer Relations Manager",
+      "questions": [
+        {
+          "question_number": 162,
+          "question_text": "What is included with the letter?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A coupon for future purchases",
+            "B": "A user manual",
+            "C": "A warranty card",
+            "D": "A product catalog"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 163,
+          "question_text": "Who is the sender of the letter?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Mr. Anderson",
+            "B": "A sales representative",
+            "C": "A customer service representative",
+            "D": "Jessica Tran"
+          },
+          "correct_answer": "D",
+          "difficulty": "easy"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 8,
+      "passage_type": "single",
+      "text_type": "review",
+      "passage": "I recently stayed at the Blue Lagoon Hotel and was impressed by the excellent customer service and spacious rooms. The breakfast buffet was delightful, offering a wide variety of options. However, the internet connection was slow, which was a minor inconvenience during my business trip.",
+      "questions": [
+        {
+          "question_number": 164,
+          "question_text": "What aspect of the hotel did the reviewer find disappointing?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The size of the rooms",
+            "B": "The breakfast buffet",
+            "C": "The internet connection",
+            "D": "The customer service"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 165,
+          "question_text": "How was the breakfast buffet described?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Limited in variety",
+            "B": "Delightful and varied",
+            "C": "Cold and unappetizing",
+            "D": "Complimentary with the stay"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 9,
+      "passage_type": "single",
+      "text_type": "memo",
+      "passage": "MEMO: Please be advised that the office will be closed on Friday, May 1st, in observance of Labor Day. Regular work hours will resume on Monday, May 4th. We hope you enjoy the holiday.",
+      "questions": [
+        {
+          "question_number": 166,
+          "question_text": "Why will the office be closed?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "For maintenance work",
+            "B": "For a staff retreat",
+            "C": "For Labor Day",
+            "D": "For a company event"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 167,
+          "question_text": "When will regular work hours resume?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "April 30th",
+            "B": "May 1st",
+            "C": "May 2nd",
+            "D": "May 4th"
+          },
+          "correct_answer": "D",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 10,
+      "passage_type": "single",
+      "text_type": "schedule",
+      "passage": "CONFERENCE SCHEDULE\n9:00 AM - Registration\n10:00 AM - Opening Keynote\n11:30 AM - Session 1: Innovation Trends\n1:00 PM - Lunch Break\n2:00 PM - Session 2: Market Analysis\n3:30 PM - Closing Remarks",
+      "questions": [
+        {
+          "question_number": 168,
+          "question_text": "What is scheduled to start at 11:30 AM?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Registration",
+            "B": "Opening Keynote",
+            "C": "Session 1: Innovation Trends",
+            "D": "Lunch Break"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 169,
+          "question_text": "When is the Lunch Break scheduled?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "11:30 AM",
+            "B": "1:00 PM",
+            "C": "2:00 PM",
+            "D": "3:30 PM"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "double_passages": [
+    {
+      "passage_set_number": 11,
+      "passage_type": "double",
+      "passages": [
+        {
+          "text_type": "email",
+          "text": "From: HR Department <hr@techcorp.com>\nTo: All Employees\nSubject: Upcoming Health Workshop\nDate: March 20\n\nDear Team,\n\nWe are pleased to invite you to participate in our upcoming Health and Wellness Workshop, scheduled for April 10 at 2:00 PM in Conference Room B. Topics will include stress management, healthy eating, and exercise tips. Please RSVP by April 5.\n\nBest,\nHR Team",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "response",
+          "text": "From: Emma Stone <e.stone@techcorp.com>\nTo: HR Department <hr@techcorp.com>\nSubject: Re: Upcoming Health Workshop\nDate: March 21\n\nHello,\n\nThank you for the invitation to the workshop. I would like to attend and will ensure to RSVP by the deadline. Could you please let me know if there will be any materials provided after the session?\n\nBest regards,\nEmma Stone\nMarketing Specialist",
+          "label": "Text 2"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 170,
+          "question_text": "What is the main topic of the workshop mentioned in Text 1?",
+          "source": "text_1_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "Team building activities",
+            "B": "Health and wellness",
+            "C": "Budget management",
+            "D": "Leadership training"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 171,
+          "question_text": "By when must employees RSVP for the workshop?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 21",
+            "B": "March 20",
+            "C": "April 5",
+            "D": "April 10"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 172,
+          "question_text": "What does Emma Stone want to know in her response?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The topics covered in the workshop",
+            "B": "The workshop's start time",
+            "C": "If materials will be provided",
+            "D": "The location of the workshop"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 173,
+          "question_text": "What can be inferred about the workshop from both texts?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "It is mandatory for all employees.",
+            "B": "It is open to external participants.",
+            "C": "It includes practical demonstrations.",
+            "D": "It is a voluntary event for employees."
+          },
+          "correct_answer": "D",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 174,
+          "question_text": "What position does Emma Stone hold?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "HR Specialist",
+            "B": "Marketing Specialist",
+            "C": "Sales Manager",
+            "D": "Operations Manager"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 12,
+      "passage_type": "double",
+      "passages": [
+        {
+          "text_type": "job_advertisement",
+          "text": "Position: Graphic Designer\nCompany: Creative Solutions Ltd.\nLocation: Remote\nResponsibilities include creating digital graphics, collaborating with the marketing team, and adhering to brand guidelines. Applicants must have a portfolio and at least three years of experience.\nApplication deadline: March 31.",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "cover_letter",
+          "text": "Dear Hiring Manager,\n\nI am writing to express my interest in the Graphic Designer position advertised by Creative Solutions Ltd. With four years of experience in digital design and a strong portfolio, I am confident in my ability to contribute to your team. I look forward to the opportunity to discuss my application further.\n\nSincerely,\nCarlos Mendoza",
+          "label": "Text 2"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 175,
+          "question_text": "What is required for the Graphic Designer position?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A master's degree",
+            "B": "A portfolio and three years of experience",
+            "C": "Experience in marketing",
+            "D": "Knowledge of web development"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 176,
+          "question_text": "What does Carlos Mendoza emphasize in his cover letter?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "His leadership skills",
+            "B": "His experience and portfolio",
+            "C": "His recent awards",
+            "D": "His language proficiency"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 177,
+          "question_text": "What aspect of the job does the applicant seem confident about?",
+          "source": "text_2_only",
+          "question_type": "inference",
+          "choices": {
+            "A": "Meeting brand guidelines",
+            "B": "Collaborating with developers",
+            "C": "Managing marketing campaigns",
+            "D": "Working on a remote basis"
+          },
+          "correct_answer": "A",
+          "difficulty": "hard"
+        },
+        {
+          "question_number": 178,
+          "question_text": "What is the application deadline for the position?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 31",
+            "B": "April 1",
+            "C": "April 5",
+            "D": "March 20"
+          },
+          "correct_answer": "A",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 179,
+          "question_text": "What can be inferred about Creative Solutions Ltd. from both texts?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "It is a new company.",
+            "B": "It offers remote work opportunities.",
+            "C": "It specializes in web development.",
+            "D": "It has a strict application process."
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "triple_passages": [
+    {
+      "passage_set_number": 13,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "email_chain",
+          "text": "From: Tom Reeves <t.reeves@acmewidgets.com>\nTo: Sales Team\nSubject: Q2 Sales Strategies\n\nHello Team,\n\nI would like to discuss our sales strategies for Quarter 2. Please prepare your reports on last quarter's performance and your projections for the upcoming months. We will meet on March 28 at 10:00 AM in the main conference room.\n\nBest,\nTom",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "follow-up_email",
+          "text": "From: Jessica Kim <j.kim@acmewidgets.com>\nTo: Tom Reeves\nSubject: Re: Q2 Sales Strategies\n\nHi Tom,\n\nThank you for organizing the meeting. I've compiled the data from last quarter and am finalizing the presentation. Please let me know if there's anything specific you would like me to include.\n\nRegards,\nJessica",
+          "label": "Text 2"
+        },
+        {
+          "text_type": "meeting_agenda",
+          "text": "ACME WIDGETS Q2 SALES STRATEGY MEETING\nDate: March 28\nTime: 10:00 AM\nLocation: Main Conference Room\nAgenda:\n1. Review of Q1 Sales Performance\n2. Discussion of Q2 Sales Targets\n3. Strategies and Initiatives",
+          "label": "Text 3"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 180,
+          "question_text": "What is the main purpose of Tom's email?",
+          "source": "text_1_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a new product",
+            "B": "To schedule a meeting",
+            "C": "To request feedback on a proposal",
+            "D": "To distribute a report"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 181,
+          "question_text": "What has Jessica already completed according to her email?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The presentation for Q2",
+            "B": "The data compilation for Q1",
+            "C": "The sales targets for Q2",
+            "D": "The agenda for the meeting"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 182,
+          "question_text": "According to the meeting agenda, what will be discussed first?",
+          "source": "text_3_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Strategies and Initiatives",
+            "B": "Discussion of Q2 Sales Targets",
+            "C": "Review of Q1 Sales Performance",
+            "D": "Team introductions"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 183,
+          "question_text": "What is suggested by the emails and the agenda?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "The sales team is underperforming.",
+            "B": "The meeting will last all day.",
+            "C": "Q2 targets will be challenging.",
+            "D": "The company values strategic planning."
+          },
+          "correct_answer": "D",
+          "difficulty": "hard"
+        },
+        {
+          "question_number": 184,
+          "question_text": "What information is NOT provided in the texts?",
+          "source": "cross_reference",
+          "question_type": "NOT/EXCEPT",
+          "choices": {
+            "A": "The location of the meeting",
+            "B": "The time of the meeting",
+            "C": "The exact sales targets for Q2",
+            "D": "The date of the meeting"
+          },
+          "correct_answer": "C",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 14,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "press_release",
+          "text": "GreenTech Corp Announces 2023 Sustainability Initiatives\nGreenTech Corp is proud to announce its 2023 sustainability initiatives, focusing on renewable energy and waste reduction. These efforts aim to decrease the company's carbon footprint by 20% by year-end.",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "internal_memo",
+          "text": "To: All Staff\nFrom: Environmental Officer\nSubject: Sustainability Initiative Participation\n\nWe encourage all employees to participate in our waste reduction programs. Details on how to get involved will be shared in next week's meeting.",
+          "label": "Text 2"
+        },
+        {
+          "text_type": "newsletter",
+          "text": "GreenTech's Commitment to Sustainability\nAt GreenTech, we believe in making a positive impact on the environment. Our latest initiatives include expanding our solar panel installations and encouraging employee participation in eco-friendly practices.",
+          "label": "Text 3"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 185,
+          "question_text": "What is the main focus of GreenTech's initiatives according to the press release?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Employee training",
+            "B": "Renewable energy and waste reduction",
+            "C": "New product launches",
+            "D": "Market expansion"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 186,
+          "question_text": "What is expected from employees as mentioned in the memo?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "To attend a workshop",
+            "B": "To participate in waste reduction programs",
+            "C": "To submit feedback on initiatives",
+            "D": "To lead a sustainability project"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 187,
+          "question_text": "What can be inferred about GreenTech's commitment from all texts?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "They prioritize short-term gains over long-term impact.",
+            "B": "They are reducing their workforce to cut costs.",
+            "C": "They are committed to environmental sustainability.",
+            "D": "They are shifting their focus to product development."
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 188,
+          "question_text": "What additional initiative is mentioned in the newsletter?",
+          "source": "text_3_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Installing solar panels",
+            "B": "Launching a new product",
+            "C": "Holding a press conference",
+            "D": "Hosting an annual meeting"
+          },
+          "correct_answer": "A",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 189,
+          "question_text": "What detail is NOT mentioned in any of the texts?",
+          "source": "cross_reference",
+          "question_type": "NOT/EXCEPT",
+          "choices": {
+            "A": "The specific date of the next meeting",
+            "B": "The percentage of carbon footprint reduction",
+            "C": "The target completion date for the initiatives",
+            "D": "The company's revenue from last year"
+          },
+          "correct_answer": "D",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 15,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "advertisement",
+          "text": "Join the Annual Business Leaders Conference this June in New York City. Keynotes from industry leaders, breakout sessions, and networking opportunities await. Register by May 15 for early bird discounts.",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "registration_confirmation",
+          "text": "Dear Alex,\n\nThank you for registering for the Annual Business Leaders Conference. Your registration ID is BL2023-456. Please check your email for further updates, and remember to book your accommodation.",
+          "label": "Text 2"
+        },
+        {
+          "text_type": "accommodation_info",
+          "text": "Special rates are available for conference attendees at the following hotels: Grand Plaza, City Inn, and Riverside Suites. For reservations, visit our website or contact the hotels directly.",
+          "label": "Text 3"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 190,
+          "question_text": "What is highlighted in the conference advertisement?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The list of keynote speakers",
+            "B": "The location of the event",
+            "C": "The early bird registration deadline",
+            "D": "The cost of attendance"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 191,
+          "question_text": "What does the registration confirmation email ask Alex to do?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Download the conference app",
+            "B": "Book accommodation",
+            "C": "Submit a presentation",
+            "D": "Volunteer for the event"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 192,
+          "question_text": "What information is provided about accommodation?",
+          "source": "text_3_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The list of recommended restaurants",
+            "B": "The transport options available",
+            "C": "The special rates for attendees",
+            "D": "The location of the conference venues"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 193,
+          "question_text": "What can be inferred about the conference from the texts?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "It offers online participation options.",
+            "B": "It attracts international speakers.",
+            "C": "It provides networking opportunities.",
+            "D": "It requires prior business experience."
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 194,
+          "question_text": "What is NOT mentioned in any text?",
+          "source": "cross_reference",
+          "question_type": "NOT/EXCEPT",
+          "choices": {
+            "A": "The specific topics of breakout sessions",
+            "B": "The registration fee amount",
+            "C": "The contact details for Riverside Suites",
+            "D": "The deadline for early bird discounts"
+          },
+          "correct_answer": "B",
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ],
+  "feedback": [
+    {
+      "question_number": 147,
+      "student_answer": "",
+      "correct_answer": "B",
+      "is_correct": null,
+      "feedback": {
+        "correct_answer_explanation": {
+          "text": "The email is intended to inform employees about a new recycling program. It clearly states 'I am excited to announce that GreenMarket will be launching a new recycling initiative starting next month.'",
+          "image_evidence": "",
+          "trap_type": null
+        },
+        "distractor_analysis": {
+          "A": {
+            "text": "The email does not mention a meeting.",
+            "trap_type": "irrelevant_content"
+          },
+          "C": {
+            "text": "No change in office hours is mentioned.",
+            "trap_type": "irrelevant_content"
+          },
+          "D": {
+            "text": "No recent company event is discussed.",
+            "trap_type": "irrelevant_content"
+          }
+        },
+        "skill_tested": "Main purpose identification",
+        "tip": "Identify the purpose by looking for phrases like 'announce,' 'inform,' or 'introduce.' They often indicate the main intent of the communication.",
+        "difficulty_note": "This was an easy item, where the main purpose is explicitly stated early in the text."
+      }
+    },
+    {
+      "question_number": 150,
+      "student_answer": "",
+      "correct_answer": "B",
+      "is_correct": null,
+      "feedback": {
+        "correct_answer_explanation": {
+          "text": "The advertisement directly states that early bird tickets are available until March 31.",
+          "image_evidence": "",
+          "trap_type": null
+        },
+        "distractor_analysis": {
+          "A": {
+            "text": "April 21 is the start date of the Tech Innovations Expo, not the ticket deadline.",
+            "trap_type": "misreading_dates"
+          },
+          "C": {
+            "text": "April 23 is the end date of the expo.",
+            "trap_type": "misreading_dates"
+          },
+          "D": {
+            "text": "March 1 is not mentioned in the text.",
+            "trap_type": "irrelevant_number"
+          }
+        },
+        "skill_tested": "Specific detail extraction",
+        "tip": "Pay attention to specific dates or numbers mentioned in announcements or advertisements, as they often hold key information.",
+        "difficulty_note": "This was an easy item because the date is clearly mentioned in the context."
+      }
+    }
+  ]
+}

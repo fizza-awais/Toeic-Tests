@@ -1,0 +1,31 @@
+Chunk keys: ['LISTENING_P1_P2', 'LISTENING_P3_P4', 'READING_P5_P6', 'READING_P7']
+
+=== LISTENING_P1_P2 ===
+  Top keys: ['exam_id', 'exam_type', 'generated_at', 'sections', 'metadata']
+  Section 0: keys=['section', 'time_minutes', 'total_questions', 'parts']
+    Part 1: keys=['part_number', 'part_name', 'question_count', 'items']
+      Container: 'items', count=6
+      Item[0] keys: ['audio_direction', 'audio_script', 'correct_answer', 'difficulty', 'distractor_strategies', 'feedback', 'image_description', 'question_number', 'topic_tags']
+    Part 2: keys=['part_number', 'part_name', 'question_count', 'items']
+      Container: 'items', count=25
+      Item[0] keys: ['audio_direction', 'audio_script', 'correct_answer', 'difficulty', 'distractor_strategies', 'feedback', 'question_number', 'topic_tags']
+
+=== LISTENING_P3_P4 ===
+  Top keys: ['exam_id', 'sections']
+  Section 0: keys=['part', 'questions']
+  Section 1: keys=['part', 'questions']
+
+=== READING_P5_P6 ===
+  Top keys: ['exam_id', 'exam_type', 'generated_at', 'sections', 'metadata']
+  Section 0: keys=['section', 'time_minutes', 'total_questions', 'parts']
+    Part 5: keys=['part_number', 'part_name', 'question_count', 'items']
+      Container: 'items', count=30
+      Item[0] keys: ['blank_position', 'category', 'choices', 'correct_answer', 'difficulty', 'explanation', 'feedback', 'question_number', 'sentence', 'topic_tags']
+    Part 6: keys=['part_number', 'part_name', 'question_count', 'items']
+      Container: 'items', count=4
+      Item[0] keys: ['questions', 'text_number', 'text_type', 'text_with_blanks']
+      Item[0].questions count: 4
+      Item[0].questions[0] keys: ['blank_type', 'choices', 'correct_answer', 'difficulty', 'explanation', 'feedback', 'question_number']
+
+=== READING_P7 ===
+  Top keys: ['exam_id', 'part', 'total_questions', 'single_passages', 'double_passages', 'triple_passages', 'feedback_bundle', 'metadata']

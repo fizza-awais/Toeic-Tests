@@ -1,0 +1,608 @@
+{
+  "exam_id": "TOEIC-LR-004",
+  "part": 7,
+  "passage_sets": [
+    {
+      "passage_set_number": 1,
+      "passage_type": "single",
+      "text_type": "email",
+      "passage": "From: Jane Doe <j.doe@innovatech.com>\nTo: Marketing Team\nSubject: Upcoming Product Launch Meeting\nDate: March 2\n\nHello Team,\n\nI hope this message finds you well. I am writing to remind you of the product launch meeting scheduled for March 10 at 10:00 A.M. in Conference Room B. Please prepare your marketing strategies and bring any relevant materials. Let me know if you have any questions.\n\nBest regards,\nJane Doe\nMarketing Director",
+      "questions": [
+        {
+          "question_number": 147,
+          "question_text": "What is the purpose of the email?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To cancel a meeting",
+            "B": "To request a strategy document",
+            "C": "To remind the team about a meeting",
+            "D": "To introduce a new product"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 148,
+          "question_text": "When is the meeting scheduled?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 2",
+            "B": "March 10",
+            "C": "March 12",
+            "D": "March 20"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 149,
+          "question_text": "What should team members bring to the meeting?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Laptops only",
+            "B": "Marketing strategies and materials",
+            "C": "Reports from previous meetings",
+            "D": "Product samples"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "marketing",
+        "meetings",
+        "corporate_communication"
+      ]
+    },
+    {
+      "passage_set_number": 2,
+      "passage_type": "single",
+      "text_type": "notice",
+      "passage": "NOTICE\nTo: All Employees\nSubject: Office Renovation Schedule\nDate: March 3\n\nPlease be advised that the renovation of the office will begin on March 15 and is expected to last for approximately two weeks. During this period, some areas of the building may be inaccessible. We apologize for any inconvenience this may cause and appreciate your cooperation.\n\nFacilities Management",
+      "questions": [
+        {
+          "question_number": 150,
+          "question_text": "What is the main purpose of this notice?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a company merger",
+            "B": "To notify staff about a renovation",
+            "C": "To change office hours",
+            "D": "To introduce new office policies"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 151,
+          "question_text": "When will the renovation start?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 3",
+            "B": "March 10",
+            "C": "March 15",
+            "D": "March 20"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 152,
+          "question_text": "How long is the renovation expected to last?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "One week",
+            "B": "Two weeks",
+            "C": "Three weeks",
+            "D": "Four weeks"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "office",
+        "facilities",
+        "notices"
+      ]
+    },
+    {
+      "passage_set_number": 3,
+      "passage_type": "single",
+      "text_type": "advertisement",
+      "passage": "Greenfield Fitness Center\nJoin now and enjoy unlimited access to our state-of-the-art facilities! Sign up for an annual membership by March 31 and receive a 20% discount. Members get free access to all classes, including yoga, pilates, and spinning. Visit our website for more details.",
+      "questions": [
+        {
+          "question_number": 153,
+          "question_text": "What is being offered in the advertisement?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A free trial membership",
+            "B": "A discount on annual memberships",
+            "C": "Free personal training sessions",
+            "D": "A free gym bag"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 154,
+          "question_text": "Until when is the discount available?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 15",
+            "B": "March 25",
+            "C": "March 31",
+            "D": "April 1"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 155,
+          "question_text": "What classes are mentioned in the advertisement?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Yoga, aerobics, and boxing",
+            "B": "Yoga, pilates, and spinning",
+            "C": "Pilates, martial arts, and cycling",
+            "D": "Spinning, dancing, and swimming"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        }
+      ],
+      "topic_tags": [
+        "health",
+        "fitness",
+        "promotions"
+      ]
+    },
+    {
+      "passage_set_number": 4,
+      "passage_type": "single",
+      "text_type": "article",
+      "passage": "In recent years, many businesses have adopted remote work policies, allowing employees to work from home. This change has led to increased productivity and better work-life balance for many workers. Companies report significant savings on office space and utilities.",
+      "questions": [
+        {
+          "question_number": 156,
+          "question_text": "What is the main benefit of remote work according to the article?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "Increased productivity",
+            "B": "Reduced commuting time",
+            "C": "Higher salaries",
+            "D": "More leisure activities"
+          },
+          "correct_answer": "A",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 157,
+          "question_text": "What have companies saved on due to remote work?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Employee benefits",
+            "B": "Office space and utilities",
+            "C": "Transportation costs",
+            "D": "Training programs"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 158,
+          "question_text": "What is implied about work-life balance?",
+          "question_type": "inference",
+          "choices": {
+            "A": "It has worsened for most employees.",
+            "B": "It has improved for many workers.",
+            "C": "It has remained the same.",
+            "D": "It is not affected by remote work."
+          },
+          "correct_answer": "B",
+          "difficulty": "hard"
+        }
+      ],
+      "topic_tags": [
+        "business",
+        "remote_work",
+        "productivity"
+      ]
+    },
+    {
+      "passage_set_number": 5,
+      "passage_type": "single",
+      "text_type": "review",
+      "passage": "The newly opened Bistro Bella delivers a delightful dining experience with its elegant decor and exquisite menu. While the food is exceptional, the service needs improvement. Customers have noted slow service times during peak hours.",
+      "questions": [
+        {
+          "question_number": 159,
+          "question_text": "What aspect of Bistro Bella does the review praise?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The menu variety",
+            "B": "The service speed",
+            "C": "The decor and food",
+            "D": "The location"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 160,
+          "question_text": "What is a criticism mentioned in the review?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "High prices",
+            "B": "Limited seating",
+            "C": "Slow service during peak hours",
+            "D": "Unfriendly staff"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 161,
+          "question_text": "What does the review suggest about Bistro Bella's food?",
+          "question_type": "inference",
+          "choices": {
+            "A": "It is unappetizing.",
+            "B": "It is overpriced.",
+            "C": "It is exceptional.",
+            "D": "It is limited in variety."
+          },
+          "correct_answer": "C",
+          "difficulty": "hard"
+        }
+      ],
+      "topic_tags": [
+        "dining",
+        "reviews",
+        "customer_service"
+      ]
+    },
+    {
+      "passage_set_number": 6,
+      "passage_type": "single",
+      "text_type": "web page",
+      "passage": "Welcome to TravelWorld! As a member, you can book flights, hotels, and rental cars all in one place. Our loyalty program offers points for each booking, redeemable for discounts. Check out our special deals for members this month.",
+      "questions": [
+        {
+          "question_number": 162,
+          "question_text": "What services does TravelWorld offer?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Flight bookings only",
+            "B": "Hotel and car rentals only",
+            "C": "Flights, hotels, and car rentals",
+            "D": "Only travel insurance"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 163,
+          "question_text": "How can members use their loyalty points?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "For cash rewards",
+            "B": "For discounts",
+            "C": "For free flights",
+            "D": "For hotel upgrades"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 164,
+          "question_text": "What is highlighted for members this month?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Special deals",
+            "B": "New membership tiers",
+            "C": "Increased flight options",
+            "D": "Loyalty point multipliers"
+          },
+          "correct_answer": "A",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "travel",
+        "membership",
+        "web_services"
+      ]
+    },
+    {
+      "passage_set_number": 7,
+      "passage_type": "single",
+      "text_type": "memo",
+      "passage": "To: All Staff\nFrom: IT Department\nSubject: Scheduled System Maintenance\nDate: March 5\n\nPlease be informed that there will be a scheduled system maintenance on March 10 from 1:00 A.M. to 5:00 A.M. During this time, all network services will be unavailable. We appreciate your understanding and will work to minimize downtime.",
+      "questions": [
+        {
+          "question_number": 165,
+          "question_text": "Who issued the memo?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The HR Department",
+            "B": "The IT Department",
+            "C": "The Administration Department",
+            "D": "The Facilities Department"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 166,
+          "question_text": "What is the memo about?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "A new software installation",
+            "B": "A scheduled system maintenance",
+            "C": "A change in office hours",
+            "D": "An employee meeting"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 167,
+          "question_text": "During what time will the system be unavailable?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "1:00 A.M. to 5:00 A.M.",
+            "B": "5:00 A.M. to 9:00 A.M.",
+            "C": "1:00 P.M. to 5:00 P.M.",
+            "D": "5:00 P.M. to 9:00 P.M."
+          },
+          "correct_answer": "A",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "IT",
+        "system_maintenance",
+        "memos"
+      ]
+    },
+    {
+      "passage_set_number": 8,
+      "passage_type": "double",
+      "passages": [
+        {
+          "text_type": "job_advertisement",
+          "text": "Position: Marketing Manager\nCompany: Bright Ideas Inc.\nLocation: San Francisco, CA\nResponsibilities: Develop marketing strategies, manage campaigns, oversee social media accounts. Requires 5+ years experience in marketing. Competitive salary and benefits package."
+        },
+        {
+          "text_type": "cover_letter",
+          "text": "Dear Hiring Manager,\nI am writing to express my interest in the Marketing Manager position at Bright Ideas Inc. With over six years of experience in developing successful campaigns and managing social media channels, I believe I am an ideal candidate for this role. I look forward to the opportunity to contribute to your team.\nSincerely,\nAlex Johnson"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 168,
+          "question_text": "What position is being advertised?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Sales Manager",
+            "B": "Marketing Manager",
+            "C": "Social Media Specialist",
+            "D": "Product Manager"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 169,
+          "question_text": "What does the applicant emphasize as relevant experience?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Overseeing product launches",
+            "B": "Developing successful campaigns",
+            "C": "Managing a sales team",
+            "D": "Designing websites"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 170,
+          "question_text": "What requirement in Text 1 does the applicant address in Text 2?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "5+ years experience in marketing",
+            "B": "Experience with international clients",
+            "C": "Fluency in multiple languages",
+            "D": "Experience in graphic design"
+          },
+          "correct_answer": "A",
+          "difficulty": "hard"
+        },
+        {
+          "question_number": 171,
+          "question_text": "What benefit is mentioned in the job advertisement?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Paid time off",
+            "B": "Flexible work hours",
+            "C": "Competitive salary and benefits",
+            "D": "Remote work option"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 172,
+          "question_text": "What is the tone of the applicant in the cover letter?",
+          "source": "text_2_only",
+          "question_type": "inference",
+          "choices": {
+            "A": "Confident",
+            "B": "Hesitant",
+            "C": "Indifferent",
+            "D": "Apologetic"
+          },
+          "correct_answer": "A",
+          "difficulty": "hard"
+        }
+      ],
+      "topic_tags": [
+        "employment",
+        "marketing",
+        "applications"
+      ]
+    },
+    {
+      "passage_set_number": 9,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "email",
+          "text": "From: Rachel Lin <r.lin@globetrotter.com>\nTo: Team Members\nSubject: Travel Expense Policy Update\n\nDear Team,\nWe are updating our travel expense policy to better support your business trips. Starting April 1, meal allowances will increase to $50 per day. Please review the full updated policy attached. Regards, Rachel"
+        },
+        {
+          "text_type": "policy_document",
+          "text": "TRAVEL EXPENSE POLICY\nEffective Date: April 1\n1. Meal Allowance: $50/day\n2. Hotel Reimbursement: Up to $150/night\n3. Transportation: Covering economy class airfare and standard car rentals\n- Receipts required for all expenses\n- Submit expense reports within 30 days"
+        },
+        {
+          "text_type": "reminder_email",
+          "text": "From: Rachel Lin <r.lin@globetrotter.com>\nTo: Team Members\nSubject: Reminder: Expense Report Submission\n\nHi Team,\nThis is a friendly reminder to submit your travel expense reports within 30 days of your return. Ensure all receipts are attached. Thank you!\nBest, Rachel"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 173,
+          "question_text": "What change has been made to the travel expense policy?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "Increase in hotel reimbursement",
+            "B": "Increase in meal allowances",
+            "C": "Change in transportation options",
+            "D": "Extension of expense report submission period"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 174,
+          "question_text": "What is required for all expenses?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A supervisor's approval",
+            "B": "A detailed itinerary",
+            "C": "Receipts",
+            "D": "A credit card statement"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 175,
+          "question_text": "By when must expense reports be submitted?",
+          "source": "text_3_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Within 15 days",
+            "B": "Within 30 days",
+            "C": "Within 45 days",
+            "D": "Within 60 days"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 176,
+          "question_text": "What is the purpose of the second email?",
+          "source": "text_3_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a policy update",
+            "B": "To provide an attachment",
+            "C": "To remind staff to submit reports",
+            "D": "To schedule a meeting"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 177,
+          "question_text": "What transportation costs are covered according to the policy?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "First-class air tickets",
+            "B": "All car rentals",
+            "C": "Economy class airfare",
+            "D": "Taxi fares"
+          },
+          "correct_answer": "C",
+          "difficulty": "hard"
+        }
+      ],
+      "topic_tags": [
+        "travel",
+        "expenses",
+        "corporate_policy"
+      ]
+    },
+    {
+      "passage_set_number": 10,
+      "passage_type": "single",
+      "text_type": "table",
+      "passage": "Project Schedule\n| Task                | Start Date | End Date   |\n|---------------------|------------|------------|\n| Research Phase      | March 1    | March 15   |\n| Development Phase   | March 16   | April 30   |\n| Testing Phase       | May 1      | May 15     |\n| Launch Phase        | May 16     | May 31     |",
+      "questions": [
+        {
+          "question_number": 178,
+          "question_text": "When is the Development Phase scheduled to end?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 15",
+            "B": "April 30",
+            "C": "May 15",
+            "D": "May 31"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 179,
+          "question_text": "What phase follows immediately after the Research Phase?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Development Phase",
+            "B": "Testing Phase",
+            "C": "Launch Phase",
+            "D": "Evaluation Phase"
+          },
+          "correct_answer": "A",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 180,
+          "question_text": "How long is the Testing Phase scheduled to last?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "10 days",
+            "B": "15 days",
+            "C": "20 days",
+            "D": "30 days"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "project_management",
+        "scheduling",
+        "timelines"
+      ]
+    }
+  ]
+}

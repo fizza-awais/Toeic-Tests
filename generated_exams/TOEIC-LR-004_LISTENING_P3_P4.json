@@ -1,0 +1,346 @@
+{
+  "exam_id": "TOEIC-LR-004",
+  "exam_type": "TOEIC_LISTENING_READING",
+  "generated_at": "2026-02-24T00:00:00Z",
+  "sections": [
+    {
+      "section": "LISTENING",
+      "time_minutes": 45,
+      "total_questions": 100,
+      "parts": [
+        {
+          "part_number": 3,
+          "part_name": "Conversations",
+          "question_count": 39,
+          "items": [
+            {
+              "conversation_number": 1,
+              "speaker_count": 2,
+              "has_graphic": true,
+              "graphic_type": "schedule",
+              "graphic_description": "[TABLE: Office Cleaning Schedule showing Monday (Conference Room), Tuesday (Break Room), Wednesday (Lobby)]",
+              "conversation_script": [
+                {
+                  "speaker": "F",
+                  "text": "Hi Tom, do you know when the conference room will be cleaned?"
+                },
+                {
+                  "speaker": "M",
+                  "text": "Let's check the schedule. It looks like it's scheduled for Monday."
+                },
+                {
+                  "speaker": "F",
+                  "text": "Great, we have a meeting there on Wednesday. So, it should be fine by then."
+                },
+                {
+                  "speaker": "M",
+                  "text": "Yes, and I'll make sure the break room is cleaned on Tuesday as well."
+                },
+                {
+                  "speaker": "F",
+                  "text": "Thanks! I appreciate your help."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 32,
+                  "question_text": "What are the speakers discussing?",
+                  "question_type": "main_idea",
+                  "choices": {
+                    "A": "Cleaning schedule",
+                    "B": "Meeting agenda",
+                    "C": "Project deadline",
+                    "D": "Office renovation"
+                  },
+                  "correct_answer": "A",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 33,
+                  "question_text": "Look at the graphic. When is the conference room scheduled to be cleaned?",
+                  "question_type": "graphic_reference",
+                  "choices": {
+                    "A": "Monday",
+                    "B": "Tuesday",
+                    "C": "Wednesday",
+                    "D": "Thursday"
+                  },
+                  "correct_answer": "A",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 34,
+                  "question_text": "What does the man promise to do?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Organize the meeting",
+                    "B": "Clean the conference room",
+                    "C": "Ensure the break room is cleaned",
+                    "D": "Prepare the agenda"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "office",
+                "scheduling",
+                "maintenance"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "American",
+                    "role": "employee"
+                  },
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "British",
+                    "role": "facility_manager"
+                  }
+                ],
+                "pace": "natural",
+                "total_duration_seconds": 45
+              }
+            },
+            {
+              "conversation_number": 2,
+              "speaker_count": 3,
+              "has_graphic": false,
+              "conversation_script": [
+                {
+                  "speaker": "M",
+                  "text": "Hi everyone, thanks for coming to the project meeting. How are we progressing with the new software update?"
+                },
+                {
+                  "speaker": "F",
+                  "text": "We're on track. The development team completed the first phase last week."
+                },
+                {
+                  "speaker": "M2",
+                  "text": "That's great news. Have you encountered any issues?"
+                },
+                {
+                  "speaker": "F",
+                  "text": "Just a few minor bugs, but we're confident they'll be fixed by Friday."
+                },
+                {
+                  "speaker": "M",
+                  "text": "Perfect. Let's aim to start the second phase by Monday."
+                },
+                {
+                  "speaker": "M2",
+                  "text": "I'll notify the team to prepare the necessary resources."
+                }
+              ],
+              "questions": [
+                {
+                  "question_number": 35,
+                  "question_text": "What is the main topic of the meeting?",
+                  "question_type": "main_idea",
+                  "choices": {
+                    "A": "Budget planning",
+                    "B": "Software update",
+                    "C": "Team restructuring",
+                    "D": "New client onboarding"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 36,
+                  "question_text": "When is the second phase expected to start?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Wednesday",
+                    "B": "Friday",
+                    "C": "Monday",
+                    "D": "Tuesday"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 37,
+                  "question_text": "What will the second male speaker do next?",
+                  "question_type": "next_action",
+                  "choices": {
+                    "A": "Fix the software bugs",
+                    "B": "Notify the development team",
+                    "C": "Conduct a team meeting",
+                    "D": "Prepare a presentation"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "technology",
+                "project_management",
+                "meetings"
+              ],
+              "audio_direction": {
+                "speakers": [
+                  {
+                    "id": "M",
+                    "gender": "male",
+                    "accent": "American",
+                    "role": "project_manager"
+                  },
+                  {
+                    "id": "F",
+                    "gender": "female",
+                    "accent": "British",
+                    "role": "software_developer"
+                  },
+                  {
+                    "id": "M2",
+                    "gender": "male",
+                    "accent": "Australian",
+                    "role": "tech_lead"
+                  }
+                ],
+                "pace": "natural",
+                "total_duration_seconds": 50
+              }
+            }
+          ]
+        },
+        {
+          "part_number": 4,
+          "part_name": "Talks",
+          "question_count": 30,
+          "items": [
+            {
+              "talk_number": 1,
+              "talk_type": "announcement",
+              "has_graphic": false,
+              "talk_script": "Good morning, employees. This is a reminder that the annual company picnic will take place this Saturday at the Riverside Park. The event starts at 10 A.M. and will feature games, food, and music. Please remember to bring your ID badges for entry. Family members are welcome. We look forward to seeing you all there.",
+              "questions": [
+                {
+                  "question_number": 71,
+                  "question_text": "What event is being announced?",
+                  "question_type": "main_purpose",
+                  "choices": {
+                    "A": "A company meeting",
+                    "B": "A training seminar",
+                    "C": "A company picnic",
+                    "D": "A fundraising gala"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 72,
+                  "question_text": "Where will the event take place?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "City Hall",
+                    "B": "Riverside Park",
+                    "C": "Main Auditorium",
+                    "D": "Conference Center"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 73,
+                  "question_text": "What should attendees bring?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "A picnic basket",
+                    "B": "Their ID badges",
+                    "C": "Musical instruments",
+                    "D": "Sports equipment"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "corporate_events",
+                "employee_engagement",
+                "announcements"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "female",
+                  "accent": "Canadian",
+                  "role": "event_coordinator"
+                },
+                "pace": "clear_moderate",
+                "total_duration_seconds": 40
+              }
+            },
+            {
+              "talk_number": 2,
+              "talk_type": "voicemail",
+              "has_graphic": true,
+              "graphic_type": "delivery_schedule",
+              "graphic_description": "[TABLE: Delivery Schedule showing Monday (Pending), Tuesday (Delivered), Wednesday (Pending)]",
+              "talk_script": "Hi, this is a message for Mr. Thompson. I'm calling to let you know that your order scheduled for delivery this Wednesday is currently pending. Please check the schedule for any updates. If you have any questions, feel free to contact our customer service department.",
+              "questions": [
+                {
+                  "question_number": 74,
+                  "question_text": "What is the purpose of the voicemail?",
+                  "question_type": "purpose",
+                  "choices": {
+                    "A": "To confirm a meeting",
+                    "B": "To notify about a delivery delay",
+                    "C": "To provide a tracking number",
+                    "D": "To apologize for an error"
+                  },
+                  "correct_answer": "B",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 75,
+                  "question_text": "According to the voicemail, when was the order supposed to be delivered?",
+                  "question_type": "specific_detail",
+                  "choices": {
+                    "A": "Monday",
+                    "B": "Tuesday",
+                    "C": "Wednesday",
+                    "D": "Thursday"
+                  },
+                  "correct_answer": "C",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 76,
+                  "question_text": "Look at the graphic. What is the status of Wednesday's delivery?",
+                  "question_type": "graphic_reference",
+                  "choices": {
+                    "A": "Pending",
+                    "B": "Delivered",
+                    "C": "Cancelled",
+                    "D": "In transit"
+                  },
+                  "correct_answer": "A",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "logistics",
+                "customer_service",
+                "voicemail"
+              ],
+              "audio_direction": {
+                "speaker": {
+                  "gender": "male",
+                  "accent": "American",
+                  "role": "customer_representative"
+                },
+                "pace": "clear_moderate",
+                "total_duration_seconds": 35
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

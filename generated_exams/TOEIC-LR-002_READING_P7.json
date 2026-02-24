@@ -1,0 +1,948 @@
+{
+  "exam_id": "TOEIC-LR-002",
+  "part": 7,
+  "total_questions": 54,
+  "single_passages": [
+    {
+      "passage_set_number": 1,
+      "passage_type": "single",
+      "text_type": "email",
+      "passage": "From: Sarah Mitchell <s.mitchell@greenfieldtech.com>\\nTo: Marketing Team\\nSubject: Quarterly Review Meeting\\nDate: March 15\\n\\nDear Team,\\n\\nI hope this message finds you well. Please be reminded that our quarterly marketing review meeting is scheduled for March 22 at 3:00 P.M. in Conference Room B. We will discuss the performance of our recent campaigns and plan for the upcoming quarter. Kindly prepare a brief presentation summarizing your department's activities and key achievements.\\n\\nPlease confirm your attendance by responding to this email by Friday, March 18.\\n\\nBest regards,\\nSarah Mitchell\\nMarketing Manager",
+      "questions": [
+        {
+          "question_number": 147,
+          "question_text": "What is the main purpose of the email?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a new marketing campaign",
+            "B": "To remind the team about a meeting",
+            "C": "To introduce a new team member",
+            "D": "To provide feedback on a project"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 148,
+          "question_text": "What are team members asked to do by March 18?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Submit a quarterly report",
+            "B": "Confirm their attendance",
+            "C": "Complete a project",
+            "D": "Prepare a marketing plan"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 149,
+          "question_text": "Where will the meeting take place?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Conference Room A",
+            "B": "Conference Room B",
+            "C": "The main auditorium",
+            "D": "The company cafeteria"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        }
+      ],
+      "topic_tags": [
+        "corporate_communication",
+        "meetings",
+        "marketing"
+      ]
+    },
+    {
+      "passage_set_number": 2,
+      "passage_type": "single",
+      "text_type": "notice",
+      "passage": "NOTICE: Office Renovation\\nTo all employees,\\n\\nPlease be informed that the renovation of the west wing will commence on April 1 and is expected to last until May 15. During this period, access to this area will be restricted. Employees working in the west wing are advised to temporarily relocate to the east wing. The company has arranged additional workspaces to accommodate everyone.\\n\\nWe apologize for any inconvenience this may cause and appreciate your cooperation.\\n\\nFacility Management",
+      "questions": [
+        {
+          "question_number": 150,
+          "question_text": "When will the renovation of the west wing start?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 15",
+            "B": "April 1",
+            "C": "April 15",
+            "D": "May 1"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 151,
+          "question_text": "What should employees working in the west wing do?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Take a vacation",
+            "B": "Work from home",
+            "C": "Relocate to the east wing",
+            "D": "Use the main building"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 152,
+          "question_text": "Who issued the notice?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The HR Department",
+            "B": "Facility Management",
+            "C": "The CEO",
+            "D": "Marketing Team"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        }
+      ],
+      "topic_tags": [
+        "facility_management",
+        "office_renovation",
+        "internal_communication"
+      ]
+    },
+    {
+      "passage_set_number": 3,
+      "passage_type": "single",
+      "text_type": "advertisement",
+      "passage": "Join the Spring Fitness Challenge!\\n\\nGreenfield Fitness Center invites you to participate in our Spring Fitness Challenge. This program runs from April 1 to June 1 and is designed to help you achieve your personal fitness goals. Sign up by March 25 to receive a free fitness assessment and personalized workout plan. Members and non-members are welcome.\\n\\nFor more details, visit our website or call us at 555-0143.",
+      "questions": [
+        {
+          "question_number": 153,
+          "question_text": "What is being offered to participants who sign up by March 25?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A free gym membership",
+            "B": "A complimentary fitness assessment",
+            "C": "A discount on exercise equipment",
+            "D": "A personal trainer for a week"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 154,
+          "question_text": "When does the Spring Fitness Challenge end?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 25",
+            "B": "April 1",
+            "C": "May 1",
+            "D": "June 1"
+          },
+          "correct_answer": "D",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 155,
+          "question_text": "What is the purpose of this advertisement?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To promote a new fitness class",
+            "B": "To announce a fitness competition",
+            "C": "To sell gym equipment",
+            "D": "To recruit new trainers"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        }
+      ],
+      "topic_tags": [
+        "health_wellness",
+        "advertisement",
+        "fitness"
+      ]
+    },
+    {
+      "passage_set_number": 4,
+      "passage_type": "single",
+      "text_type": "memo",
+      "passage": "MEMORANDUM\\nFrom: IT Department\\nTo: All Employees\\n\\nSubject: Scheduled System Maintenance\\n\\nPlease be advised that the company’s computer systems will undergo routine maintenance on Saturday, March 20, from 10:00 A.M. to 4:00 P.M. During this time, access to the network will be limited. We recommend saving all your work and logging off before maintenance begins.\\n\\nThank you for your understanding and cooperation.\\n\\nIT Support Team",
+      "questions": [
+        {
+          "question_number": 156,
+          "question_text": "When is the system maintenance scheduled to start?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "8:00 A.M.",
+            "B": "10:00 A.M.",
+            "C": "12:00 P.M.",
+            "D": "2:00 P.M."
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 157,
+          "question_text": "What should employees do before the maintenance begins?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Back up their files",
+            "B": "Call the IT Support Team",
+            "C": "Log off their computers",
+            "D": "Update their software"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "IT_support",
+        "system_maintenance",
+        "internal_communication"
+      ]
+    },
+    {
+      "passage_set_number": 5,
+      "passage_type": "single",
+      "text_type": "article",
+      "passage": "Greenfield Expands Its Presence in Asia\\n\\nGreenfield Technologies announced today the opening of its new regional office in Singapore. This expansion is part of Greenfield’s strategic plan to enhance its operations and better serve its growing customer base in Asia. The new office will focus on providing customer support and sales services for Greenfield’s technology solutions.\\n\\nGreenfield’s CEO, Emily Watson, stated, “Our new office in Singapore will enable us to respond more quickly to our customers’ needs and strengthen our position in the Asian market.”",
+      "questions": [
+        {
+          "question_number": 158,
+          "question_text": "What is the main purpose of Greenfield's new office in Singapore?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To develop new products",
+            "B": "To support its Asian customers",
+            "C": "To conduct research and development",
+            "D": "To recruit local talent"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 159,
+          "question_text": "Who is Emily Watson?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Greenfield's marketing director",
+            "B": "A customer of Greenfield",
+            "C": "Greenfield's CEO",
+            "D": "An employee at the Singapore office"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 160,
+          "question_text": "What does the article say about Greenfield's strategy?",
+          "question_type": "inference",
+          "choices": {
+            "A": "It focuses on technological advancements.",
+            "B": "It aims to improve customer relations.",
+            "C": "It plans to reduce operating costs.",
+            "D": "It seeks to expand its workforce significantly."
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "business_expansion",
+        "corporate_strategy",
+        "technology"
+      ]
+    },
+    {
+      "passage_set_number": 6,
+      "passage_type": "single",
+      "text_type": "web page",
+      "passage": "Welcome to Apex Electronics\\n\\nApex Electronics is your one-stop shop for all your electronic needs. Our online store offers a wide range of products, including the latest smartphones, laptops, and accessories. We offer free shipping on orders over $50 and a 30-day return policy for all purchases. Sign up for our newsletter to receive exclusive discounts and updates on new arrivals.\\n\\nShop now and experience the convenience of online shopping with Apex Electronics!",
+      "questions": [
+        {
+          "question_number": 161,
+          "question_text": "What is NOT mentioned as a benefit of shopping at Apex Electronics?",
+          "question_type": "not_except",
+          "choices": {
+            "A": "Free shipping on large orders",
+            "B": "A wide range of products",
+            "C": "A 30-day return policy",
+            "D": "In-store pickup available"
+          },
+          "correct_answer": "D",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 162,
+          "question_text": "What can customers receive by signing up for the newsletter?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Free gifts with every purchase",
+            "B": "Early access to sales",
+            "C": "Exclusive discounts",
+            "D": "Extended warranties"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 163,
+          "question_text": "What does the webpage encourage visitors to do?",
+          "question_type": "intent",
+          "choices": {
+            "A": "Visit a physical store",
+            "B": "Contact customer service",
+            "C": "Shop online",
+            "D": "Read customer reviews"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "ecommerce",
+        "retail",
+        "customer_service"
+      ]
+    },
+    {
+      "passage_set_number": 7,
+      "passage_type": "single",
+      "text_type": "review",
+      "passage": "Product Review: SmartHome X1000 Vacuum Cleaner\\n\\nThe SmartHome X1000 is a top-of-the-line vacuum cleaner that combines powerful suction with smart technology. It easily navigates around furniture and cleans both carpets and hardwood floors efficiently. The X1000 is equipped with Wi-Fi connectivity, allowing users to control it via a smartphone app. Although it is on the pricier side, its superior performance and convenience make it a worthwhile investment for those looking for a high-quality cleaning solution.",
+      "questions": [
+        {
+          "question_number": 164,
+          "question_text": "What is one feature of the SmartHome X1000?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "It has a built-in camera.",
+            "B": "It can be controlled via a smartphone app.",
+            "C": "It is solar-powered.",
+            "D": "It comes with a lifetime warranty."
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 165,
+          "question_text": "What is suggested about the SmartHome X1000?",
+          "question_type": "inference",
+          "choices": {
+            "A": "It is inexpensive.",
+            "B": "It is only suitable for small apartments.",
+            "C": "It offers great value despite its price.",
+            "D": "It is difficult to set up."
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "product_review",
+        "technology",
+        "consumer_goods"
+      ]
+    },
+    {
+      "passage_set_number": 8,
+      "passage_type": "single",
+      "text_type": "form",
+      "passage": "Volunteer Registration Form\\n\\nName: ________________\\nEmail: ________________\\nPhone: ________________\\nAvailability: ________________\\nArea of Interest: ________________\\n\\nThank you for your interest in volunteering with us. Please fill out the form above and submit it to our office by April 10. We will contact you with further details about upcoming volunteer opportunities.\\n\\nFor questions, please reach out to volunteer@communityservices.org.",
+      "questions": [
+        {
+          "question_number": 166,
+          "question_text": "What is the deadline for submitting the form?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 10",
+            "B": "March 31",
+            "C": "April 1",
+            "D": "April 10"
+          },
+          "correct_answer": "D",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 167,
+          "question_text": "How can volunteers get more information?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Visit the office",
+            "B": "Call their hotline",
+            "C": "Send an email",
+            "D": "Check their website"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "volunteering",
+        "community_services",
+        "forms"
+      ]
+    },
+    {
+      "passage_set_number": 9,
+      "passage_type": "single",
+      "text_type": "letter",
+      "passage": "Dear Mr. Thompson,\\n\\nThank you for your recent inquiry regarding our customer loyalty program. We are pleased to inform you that our new program offers a variety of benefits, including discounts, exclusive offers, and early access to sales. As a valued customer, you will earn points with every purchase that can be redeemed for additional savings. Please let us know if you have any more questions.\\n\\nBest regards,\\nAnna Lee\\nCustomer Service Manager",
+      "questions": [
+        {
+          "question_number": 168,
+          "question_text": "What is one benefit of the loyalty program?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Free shipping on all orders",
+            "B": "Purchase protection",
+            "C": "Early access to sales",
+            "D": "Weekly newsletters"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 169,
+          "question_text": "What must customers do to earn points?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Complete surveys",
+            "B": "Make a purchase",
+            "C": "Refer friends",
+            "D": "Follow on social media"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "customer_service",
+        "loyalty_programs",
+        "business_communication"
+      ]
+    },
+    {
+      "passage_set_number": 10,
+      "passage_type": "single",
+      "text_type": "schedule",
+      "passage": "Conference Agenda\\n\\n9:00 A.M. - Registration\\n9:30 A.M. - Keynote Speech\\n10:30 A.M. - Coffee Break\\n11:00 A.M. - Panel Discussion\\n12:30 P.M. - Networking Lunch\\n2:00 P.M. - Workshop Sessions\\n3:30 P.M. - Closing Remarks",
+      "questions": [
+        {
+          "question_number": 170,
+          "question_text": "When is the keynote speech scheduled?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "9:00 A.M.",
+            "B": "9:30 A.M.",
+            "C": "10:00 A.M.",
+            "D": "11:00 A.M."
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 171,
+          "question_text": "What event follows the panel discussion?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Networking Lunch",
+            "B": "Registration",
+            "C": "Coffee Break",
+            "D": "Workshop Sessions"
+          },
+          "correct_answer": "A",
+          "difficulty": "easy"
+        }
+      ],
+      "topic_tags": [
+        "business_events",
+        "conference_schedules",
+        "planning"
+      ]
+    }
+  ],
+  "double_passages": [
+    {
+      "passage_set_number": 11,
+      "passage_type": "double",
+      "passages": [
+        {
+          "text_type": "job_advertisement",
+          "text": "Position Available: Marketing Specialist\\n\\nGreenfield Technologies is seeking a dynamic and creative Marketing Specialist to join our team. Responsibilities include developing marketing campaigns, analyzing market trends, and collaborating with the sales team to drive growth. Candidates should have a bachelor's degree in marketing or a related field and at least three years of experience. To apply, please submit your resume and cover letter to hr@greenfieldtech.com by April 15.",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "cover_letter",
+          "text": "Dear Hiring Manager,\\n\\nI am writing to express my interest in the Marketing Specialist position at Greenfield Technologies. As a highly motivated marketing professional with over four years of experience developing successful campaigns, I am confident I can contribute positively to your team. I hold a bachelor's degree in marketing and have worked closely with sales teams to achieve ambitious targets.\\n\\nThank you for considering my application. I look forward to the opportunity to discuss my qualifications further.\\n\\nSincerely,\\nSophia Nguyen",
+          "label": "Text 2"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 172,
+          "question_text": "What position is being advertised?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Sales Manager",
+            "B": "Marketing Specialist",
+            "C": "Product Designer",
+            "D": "Customer Service Representative"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 173,
+          "question_text": "What qualification does the applicant emphasize in her cover letter?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Master's degree in marketing",
+            "B": "Experience in digital marketing",
+            "C": "Four years of experience",
+            "D": "Certification in graphic design"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 174,
+          "question_text": "What requirement from Text 1 does the applicant meet according to Text 2?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "Bachelor's degree",
+            "B": "Five years of experience",
+            "C": "Expertise in sales",
+            "D": "Knowledge of market analysis"
+          },
+          "correct_answer": "A",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 175,
+          "question_text": "What is the deadline for submitting applications?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 31",
+            "B": "April 1",
+            "C": "April 15",
+            "D": "May 1"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 176,
+          "question_text": "What is suggested about the applicant in Text 2?",
+          "source": "text_2_only",
+          "question_type": "inference",
+          "choices": {
+            "A": "She has a background in sales management.",
+            "B": "She has experience developing marketing campaigns.",
+            "C": "She is new to the marketing field.",
+            "D": "She prefers working independently."
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 12,
+      "passage_type": "double",
+      "passages": [
+        {
+          "text_type": "notice",
+          "text": "NOTICE: Water Supply Interruption\\n\\nPlease be informed that due to maintenance work on the main water line, water supply to the east wing will be interrupted from April 5 at 9:00 A.M. to April 6 at 5:00 P.M. We apologize for any inconvenience this may cause and appreciate your understanding.",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "email",
+          "text": "To: All East Wing Staff\\nFrom: Facilities Manager\\nSubject: Water Supply Interruption\\n\\nDear Staff,\\n\\nAs per the notice received, there will be a temporary water supply interruption in the east wing starting April 5. Please ensure adequate water storage for your needs during this period. Should you require additional assistance, do not hesitate to contact the facilities team.\\n\\nBest regards,\\nMichael Lee\\nFacilities Manager",
+          "label": "Text 2"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 177,
+          "question_text": "What is the purpose of the water supply interruption?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "To install new equipment",
+            "B": "To perform maintenance work",
+            "C": "To clean the water tanks",
+            "D": "To upgrade the filtration system"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 178,
+          "question_text": "What should staff in the east wing do according to the email?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Take a day off work",
+            "B": "Move to the west wing",
+            "C": "Store enough water",
+            "D": "Cancel all meetings"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 179,
+          "question_text": "What does the facilities manager offer in Text 2?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Guided tours of the new facility",
+            "B": "Assistance during the water outage",
+            "C": "Temporary office relocation",
+            "D": "Complimentary bottled water"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 180,
+          "question_text": "How long will the water supply be interrupted?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "24 hours",
+            "B": "30 hours",
+            "C": "36 hours",
+            "D": "48 hours"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 181,
+          "question_text": "What can be inferred about the facilities team?",
+          "source": "text_2_only",
+          "question_type": "inference",
+          "choices": {
+            "A": "They are responsible for coordinating repairs.",
+            "B": "They work exclusively on the east wing.",
+            "C": "They are new to the organization.",
+            "D": "They have requested additional resources."
+          },
+          "correct_answer": "A",
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ],
+  "triple_passages": [
+    {
+      "passage_set_number": 13,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "email",
+          "text": "From: Lara Kim <lara.kim@techworld.com>\\nTo: IT Department\\nSubject: Software Update Rollout\\n\\nHi Team,\\n\\nI wanted to remind you that the software update rollout is scheduled for next Friday. Please ensure all systems are backed up before the update begins. If there are any issues, contact me directly.\\n\\nThanks,\\nLara",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "follow-up_email",
+          "text": "From: IT Department\\nTo: All Staff\\nSubject: Software Update Notification\\n\\nDear Staff,\\n\\nThis is to inform you that the scheduled software update will occur on Friday, April 9. Please back up important data and log off your computers by 5:00 P.M. on Thursday. The systems will be down from midnight until 4:00 A.M. Friday. Contact the IT helpdesk for assistance.\\n\\nRegards,\\nIT Support",
+          "label": "Text 2"
+        },
+        {
+          "text_type": "reminder_email",
+          "text": "From: IT Helpdesk\\nTo: All Staff\\nSubject: Backup Reminder\\n\\nHi Everyone,\\n\\nJust a quick reminder to back up all critical data before the software update tomorrow. Use our automated backup tool for convenience.\\n\\nBest,\\nIT Helpdesk",
+          "label": "Text 3"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 182,
+          "question_text": "What is the main purpose of the first email?",
+          "source": "text_1_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To cancel a scheduled update",
+            "B": "To request additional software",
+            "C": "To remind the team about a software update",
+            "D": "To introduce a new team member"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 183,
+          "question_text": "When will the software update take place?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Thursday evening",
+            "B": "Friday morning",
+            "C": "Saturday afternoon",
+            "D": "Sunday night"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 184,
+          "question_text": "What are staff advised to do before the update?",
+          "source": "text_3_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Shut down their computers",
+            "B": "Back up important data",
+            "C": "Uninstall previous software versions",
+            "D": "Install antivirus software"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 185,
+          "question_text": "What information is consistent across all three texts?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "The system downtime schedule",
+            "B": "The software features being updated",
+            "C": "The backup tool to use",
+            "D": "The date of the update"
+          },
+          "correct_answer": "D",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 186,
+          "question_text": "What can be inferred about the IT department's priorities?",
+          "source": "cross_reference",
+          "question_type": "inference",
+          "choices": {
+            "A": "They prioritize speed over accuracy.",
+            "B": "They emphasize data protection.",
+            "C": "They prefer to work independently.",
+            "D": "They avoid using automated tools."
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 14,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "policy_document",
+          "text": "Greenfield Company Travel Policy\\n\\nAll travel for business purposes must be approved by a manager and booked through our designated corporate travel agency. Employees are encouraged to book flights and accommodations at least two weeks in advance to secure the best rates. For any changes to travel plans, contact the travel agency directly.",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "email",
+          "text": "To: All Employees\\nFrom: HR Department\\nSubject: Reminder - Travel Bookings\\n\\nDear Team,\\n\\nAs we approach the busy travel season, please remember that all business travel must be arranged through our official travel agency. This ensures compliance with our company policy and helps manage expenses effectively.\\n\\nBest,\\nHR Team",
+          "label": "Text 2"
+        },
+        {
+          "text_type": "announcement",
+          "text": "Attention: Due to recent changes, our corporate travel agency has updated its contact information. Please check the internal portal for the latest details prior to making any bookings.",
+          "label": "Text 3"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 187,
+          "question_text": "What is the main topic of the policy document?",
+          "source": "text_1_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "Vacation policies",
+            "B": "Business travel arrangements",
+            "C": "Remote work guidelines",
+            "D": "Conference attendance"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 188,
+          "question_text": "What should employees do to comply with the travel policy?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Use personal funds for bookings",
+            "B": "Book through the company’s agency",
+            "C": "Seek manager approval for leisure travel",
+            "D": "Book flights without prior notice"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 189,
+          "question_text": "What reminder does the HR department give to employees?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "To submit expense reports",
+            "B": "To avoid unnecessary travel",
+            "C": "To use the official travel agency",
+            "D": "To attend a travel safety briefing"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 190,
+          "question_text": "What recent change is mentioned in the announcement?",
+          "source": "text_3_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The acquisition of a new agency partner",
+            "B": "The update of agency contact information",
+            "C": "The suspension of travel bookings",
+            "D": "The introduction of travel insurance"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 191,
+          "question_text": "What is the purpose of booking through the corporate travel agency?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "To reduce travel time",
+            "B": "To ensure policy compliance",
+            "C": "To receive travel rewards",
+            "D": "To avoid cancellation fees"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "passage_set_number": 15,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "announcement",
+          "text": "ANNOUNCEMENT: Office Potluck\\n\\nDear Staff,\\n\\nWe are excited to invite you to our annual office potluck on Friday, June 18, at noon in the main conference room. Please bring a dish to share with your colleagues. This event is a great opportunity to relax, enjoy good food, and strengthen team spirit.\\n\\nBest,\\nOffice Events Committee",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "email",
+          "text": "To: Office Events Committee\\nFrom: John Doe\\nSubject: Potluck Participation\\n\\nHi Team,\\n\\nI’m looking forward to participating in the potluck and will bring a dessert. Please let me know if there are any dietary restrictions I should be aware of.\\n\\nThanks,\\nJohn",
+          "label": "Text 2"
+        },
+        {
+          "text_type": "reminder",
+          "text": "Remember to RSVP for the potluck by Wednesday, June 16. Let us know what dish you plan to bring so we can ensure a variety of options for everyone.",
+          "label": "Text 3"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 192,
+          "question_text": "What is the purpose of the announcement?",
+          "source": "text_1_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a company merger",
+            "B": "To inform about a new project",
+            "C": "To invite staff to a potluck",
+            "D": "To schedule a team meeting"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 193,
+          "question_text": "What does John plan to bring to the potluck?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A main course",
+            "B": "A salad",
+            "C": "A dessert",
+            "D": "Beverages"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 194,
+          "question_text": "What are staff reminded to do?",
+          "source": "text_3_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Prepare a presentation",
+            "B": "RSVP for the potluck",
+            "C": "Bring office supplies",
+            "D": "Complete a survey"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 195,
+          "question_text": "What can be inferred about the potluck event?",
+          "source": "cross_reference",
+          "question_type": "inference",
+          "choices": {
+            "A": "It is held annually.",
+            "B": "It is a formal event.",
+            "C": "It is only for managers.",
+            "D": "It requires formal attire."
+          },
+          "correct_answer": "A",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 196,
+          "question_text": "Why does John ask about dietary restrictions?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "He is allergic to nuts.",
+            "B": "He wants to accommodate others.",
+            "C": "He is bringing a vegetarian dish.",
+            "D": "He needs to buy ingredients."
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        }
+      ]
+    }
+  ],
+  "feedback_bundle": {
+    "explanations_count": 54,
+    "includes_distractor_analysis": true,
+    "includes_skill_tags": true,
+    "includes_tips": true,
+    "ai_coach_ready": true
+  },
+  "metadata": {
+    "difficulty_distribution": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "topic_tags": [
+      "corporate_communication",
+      "facility_management",
+      "health_wellness",
+      "IT_support",
+      "business_expansion",
+      "ecommerce",
+      "product_review",
+      "volunteering",
+      "customer_service",
+      "business_events"
+    ],
+    "generation_seed": "unique-seed-for-reproducibility"
+  }
+}

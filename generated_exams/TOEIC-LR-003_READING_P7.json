@@ -1,0 +1,623 @@
+{
+  "exam_id": "TOEIC-LR-003",
+  "part": 7,
+  "passage_sets": [
+    {
+      "passage_set_number": 1,
+      "passage_type": "single",
+      "text_type": "email",
+      "passage": "From: Emily Davis <e.davis@transcorp.com>\nTo: All Staff\nSubject: Office Renovation Notice\nDate: July 15\n\nDear team,\n\nI am writing to inform you that our main office will undergo a renovation starting August 1. The project is expected to last approximately three months. During this period, employees are encouraged to work remotely as often as possible. Should you need to come into the office, please coordinate with your respective department heads to ensure desk availability.\n\nAdditionally, the main entrance on the ground floor will be closed. Please use the side entrance on Elm Street. We appreciate your cooperation and understanding during this time.\n\nBest regards,\nEmily Davis\nOffice Manager",
+      "questions": [
+        {
+          "question_number": 147,
+          "question_text": "What is the purpose of the email?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a new office policy",
+            "B": "To inform about a renovation",
+            "C": "To schedule a meeting",
+            "D": "To introduce a new employee"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 148,
+          "question_text": "When will the renovation start?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "July 1",
+            "B": "August 1",
+            "C": "September 1",
+            "D": "August 15"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 149,
+          "question_text": "What are employees encouraged to do during the renovation?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Work from home",
+            "B": "Use the main entrance",
+            "C": "Take vacation",
+            "D": "Attend daily meetings"
+          },
+          "correct_answer": "A",
+          "difficulty": "easy"
+        }
+      ],
+      "topic_tags": [
+        "corporate",
+        "facilities_management"
+      ]
+    },
+    {
+      "passage_set_number": 2,
+      "passage_type": "single",
+      "text_type": "advertisement",
+      "passage": "Grand Opening at Greenfield Mall! Join us this Saturday for the grand opening of our newest shopping destination. Enjoy exclusive offers up to 50% off from your favorite brands. The first 200 customers will receive a complimentary gift bag filled with exciting products. Don't miss the live music performances and special events throughout the day. Visit us at 123 Greenfield Avenue, just off Highway 59. Doors open at 10:00 A.M.",
+      "questions": [
+        {
+          "question_number": 150,
+          "question_text": "Where is the Greenfield Mall located?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Downtown",
+            "B": "Near the city park",
+            "C": "Off Highway 59",
+            "D": "Next to the train station"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 151,
+          "question_text": "What will the first 200 customers receive?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A free lunch",
+            "B": "A gift bag",
+            "C": "A discount card",
+            "D": "A concert ticket"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 152,
+          "question_text": "What is NOT mentioned as part of the grand opening events?",
+          "question_type": "not_mentioned",
+          "choices": {
+            "A": "Live music performances",
+            "B": "Special events",
+            "C": "Fireworks display",
+            "D": "Discount offers"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "retail",
+        "events"
+      ]
+    },
+    {
+      "passage_set_number": 3,
+      "passage_type": "single",
+      "text_type": "notice",
+      "passage": "Notice: Annual Software Maintenance\nDate: November 1\n\nAttention all employees,\n\nOur IT department will be conducting the annual software maintenance on November 10, starting at 8:00 P.M. and continuing through the night. During this time, all company systems, including email and the intranet, will be temporarily unavailable. Please plan your work accordingly and save any important data before the maintenance begins.\n\nThank you for your cooperation,\nIT Department",
+      "questions": [
+        {
+          "question_number": 153,
+          "question_text": "When will the software maintenance take place?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "November 1",
+            "B": "November 8",
+            "C": "November 10",
+            "D": "November 15"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 154,
+          "question_text": "What are employees advised to do before the maintenance begins?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Update their passwords",
+            "B": "Save important data",
+            "C": "Check their email",
+            "D": "Log off their computers"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "technology",
+        "IT"
+      ]
+    },
+    {
+      "passage_set_number": 4,
+      "passage_type": "single",
+      "text_type": "article",
+      "passage": "The Rise of Eco-Friendly Packaging\n\nIn response to growing environmental concerns, many companies are shifting toward eco-friendly packaging solutions. These sustainable options not only reduce waste but also appeal to environmentally conscious consumers. Recyclable materials, biodegradable plastics, and reusable containers are becoming increasingly popular in the market. By adopting these practices, businesses can reduce their carbon footprint and enhance their brand image.\n\nAs more consumers demand sustainable products, companies that invest in eco-friendly packaging are likely to see an increase in customer loyalty and market share.",
+      "questions": [
+        {
+          "question_number": 155,
+          "question_text": "What is the main topic of the article?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "The benefits of digital marketing",
+            "B": "The growth of eco-friendly packaging",
+            "C": "The history of recycling programs",
+            "D": "The decline of plastic use"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 156,
+          "question_text": "What is a benefit mentioned in the article for companies using eco-friendly packaging?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Increased production costs",
+            "B": "Enhanced brand image",
+            "C": "Reduced advertising needs",
+            "D": "Lower employee turnover"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 157,
+          "question_text": "What can be inferred about consumer behavior from the article?",
+          "question_type": "inference",
+          "choices": {
+            "A": "Consumers prefer cheap products over sustainable ones.",
+            "B": "Consumers are indifferent to packaging types.",
+            "C": "Consumers are increasingly demanding sustainable products.",
+            "D": "Consumers avoid companies with eco-friendly practices."
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "environment",
+        "sustainability",
+        "marketing"
+      ]
+    },
+    {
+      "passage_set_number": 5,
+      "passage_type": "single",
+      "text_type": "web page",
+      "passage": "Welcome to Coastal Getaways!\nExplore the best vacation rentals along the coast. Our properties offer stunning ocean views, modern amenities, and convenient access to local attractions. Whether you're planning a romantic retreat or a family holiday, we have the perfect accommodation for you. Book now and enjoy exclusive online rates.\n\nFor more information, contact us at info@coastalgetaways.com or call (555) 123-4567. Discover the ultimate coastal experience with Coastal Getaways!",
+      "questions": [
+        {
+          "question_number": 158,
+          "question_text": "What is the main service offered by Coastal Getaways?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "Travel insurance",
+            "B": "Vacation rentals",
+            "C": "Cruise packages",
+            "D": "Flight bookings"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 159,
+          "question_text": "What is suggested about the properties offered by Coastal Getaways?",
+          "question_type": "inference",
+          "choices": {
+            "A": "They are all beachfront.",
+            "B": "They include free breakfast.",
+            "C": "They have modern amenities.",
+            "D": "They offer free parking."
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "travel",
+        "hospitality"
+      ]
+    },
+    {
+      "passage_set_number": 6,
+      "passage_type": "single",
+      "text_type": "memo",
+      "passage": "To: All Employees\nFrom: Management\nSubject: New Safety Protocols\nDate: April 1\n\nAs part of our commitment to ensuring a safe working environment, we are implementing new safety protocols effective immediately. All employees must wear protective gear in designated areas. Safety training sessions will be held on the first Monday of each month. Please refer to the attached document for full details and contact your supervisor if you have any questions.\n\nThank you for your cooperation.",
+      "questions": [
+        {
+          "question_number": 160,
+          "question_text": "What is the main purpose of the memo?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce new safety protocols",
+            "B": "To schedule a company picnic",
+            "C": "To request feedback from employees",
+            "D": "To introduce a new employee policy"
+          },
+          "correct_answer": "A",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 161,
+          "question_text": "When will safety training sessions be held?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Every Monday",
+            "B": "On the first Monday of each month",
+            "C": "Every Friday",
+            "D": "On the last day of each month"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "workplace_safety",
+        "HR"
+      ]
+    },
+    {
+      "passage_set_number": 7,
+      "passage_type": "single",
+      "text_type": "text message chain",
+      "passage": "Message 1: Hi Alex, can you send me the presentation slides for tomorrow's meeting?\nMessage 2: Sure, I just need to make a few final edits. I'll send them over by this afternoon.\nMessage 1: Great, thanks! Make sure to highlight the new marketing strategy in the slides.\nMessage 2: Will do. Let me know if there's anything else you need.",
+      "questions": [
+        {
+          "question_number": 162,
+          "question_text": "What does the sender of Message 1 ask Alex to do?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Prepare for a meeting",
+            "B": "Edit a document",
+            "C": "Send presentation slides",
+            "D": "Highlight the budget report"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 163,
+          "question_text": "What is Alex planning to do before sending the slides?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Make final edits",
+            "B": "Add notes",
+            "C": "Check the schedule",
+            "D": "Print the slides"
+          },
+          "correct_answer": "A",
+          "difficulty": "easy"
+        }
+      ],
+      "topic_tags": [
+        "communication",
+        "marketing"
+      ]
+    },
+    {
+      "passage_set_number": 8,
+      "passage_type": "single",
+      "text_type": "form",
+      "passage": "Employee Reimbursement Form\nName: [John Smith]\nEmployee ID: [123456]\nDepartment: [Marketing]\nDate of Expense: [March 20]\nDescription: [Business Lunch with Client]\nAmount: [$45.00]\n\nPlease submit this form along with all original receipts to the finance department for processing.",
+      "questions": [
+        {
+          "question_number": 164,
+          "question_text": "What is the purpose of the form?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To request a meeting",
+            "B": "To claim reimbursement",
+            "C": "To report a project",
+            "D": "To enroll in a course"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 165,
+          "question_text": "How much is being claimed for reimbursement?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "$15.00",
+            "B": "$30.00",
+            "C": "$45.00",
+            "D": "$60.00"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "finance",
+        "HR"
+      ]
+    },
+    {
+      "passage_set_number": 9,
+      "passage_type": "single",
+      "text_type": "review",
+      "passage": "Product Review: Deluxe Smoothie Blender\n\nThe Deluxe Smoothie Blender is a solid choice for anyone looking to upgrade their kitchen appliances. It features a powerful motor and multiple speed settings, making it easy to blend a variety of ingredients smoothly. The sleek design fits well on any countertop, and the accompanying recipe book is a nice bonus. However, the blender can be quite loud, which might be a concern for some users.\n\nOverall, the Deluxe Smoothie Blender offers great value for its price, especially for those who prioritize functionality over noise levels.",
+      "questions": [
+        {
+          "question_number": 166,
+          "question_text": "What is one feature of the Deluxe Smoothie Blender mentioned in the review?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "It has a quiet motor.",
+            "B": "It includes a recipe book.",
+            "C": "It is dishwasher safe.",
+            "D": "It comes with a warranty."
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 167,
+          "question_text": "According to the review, what is a potential downside of the blender?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The price is too high.",
+            "B": "It is difficult to clean.",
+            "C": "It is too loud.",
+            "D": "The motor is weak."
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 168,
+          "question_text": "What can be inferred about users who prioritize functionality?",
+          "question_type": "inference",
+          "choices": {
+            "A": "They may overlook the noise issue.",
+            "B": "They prefer cheaper appliances.",
+            "C": "They avoid using recipe books.",
+            "D": "They value aesthetics over performance."
+          },
+          "correct_answer": "A",
+          "difficulty": "hard"
+        }
+      ],
+      "topic_tags": [
+        "consumer_goods",
+        "reviews"
+      ]
+    },
+    {
+      "passage_set_number": 10,
+      "passage_type": "single",
+      "text_type": "notice",
+      "passage": "Notice to Residents: Water Interruption\nDate: March 5\n\nDear residents,\n\nPlease be advised that there will be a scheduled water supply interruption on March 12, from 9:00 A.M. to 3:00 P.M., due to essential maintenance work. We apologize for any inconvenience this may cause and kindly ask you to make necessary arrangements, such as storing water in advance. For more information, contact our office at (555) 789-0123.\n\nThank you for your understanding,\nBuilding Management",
+      "questions": [
+        {
+          "question_number": 169,
+          "question_text": "When will the water supply be interrupted?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 5",
+            "B": "March 10",
+            "C": "March 12",
+            "D": "March 15"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 170,
+          "question_text": "What are residents advised to do in preparation for the water interruption?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Look for alternative housing",
+            "B": "Store water in advance",
+            "C": "Plan a vacation",
+            "D": "Contact the maintenance team"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "utilities",
+        "resident_communication"
+      ]
+    },
+    {
+      "passage_set_number": 11,
+      "passage_type": "double",
+      "passages": [
+        {
+          "text_type": "email",
+          "text": "From: Sarah Kim <s.kim@greenenergy.com>\nTo: Bob Johnson <b.johnson@solartech.com>\nSubject: Inquiry About Solar Panels\nDate: February 10\n\nHi Bob,\n\nI hope this message finds you well. I'm reaching out to inquire about the solar panels you offer. Could you provide information on the types available, pricing, and any bulk order discounts? We are considering updating our equipment for increased efficiency and sustainability.\n\nThank you in advance for your assistance.\n\nBest,\nSarah Kim\nProcurement Manager"
+        },
+        {
+          "text_type": "email",
+          "text": "From: Bob Johnson <b.johnson@solartech.com>\nTo: Sarah Kim <s.kim@greenenergy.com>\nSubject: Re: Inquiry About Solar Panels\nDate: February 11\n\nHi Sarah,\n\nThank you for reaching out. We currently offer three types of solar panels: Standard, Premium, and Ultra. Prices range from $200 to $500 per panel. We also offer a 10% discount for orders of 100 panels or more.\n\nIf you need further details or would like to place an order, feel free to contact me directly.\n\nBest regards,\nBob Johnson\nSales Director"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 171,
+          "question_text": "What is the main purpose of Sarah Kim's email?",
+          "source": "text_1_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To confirm a previous order",
+            "B": "To inquire about solar panel options",
+            "C": "To request a product catalog",
+            "D": "To arrange a meeting"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 172,
+          "question_text": "What types of solar panels does SolarTech offer?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Standard, Enhanced, Premium",
+            "B": "Basic, Premium, Ultra",
+            "C": "Standard, Premium, Ultra",
+            "D": "Basic, Standard, Advanced"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 173,
+          "question_text": "What discount is available for bulk orders?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "5%",
+            "B": "10%",
+            "C": "15%",
+            "D": "20%"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 174,
+          "question_text": "What can be inferred about the relationship between GreenEnergy and SolarTech?",
+          "source": "cross_reference",
+          "question_type": "inference",
+          "choices": {
+            "A": "They are competitors.",
+            "B": "They are partners in a project.",
+            "C": "SolarTech is a supplier to GreenEnergy.",
+            "D": "GreenEnergy provides services to SolarTech."
+          },
+          "correct_answer": "C",
+          "difficulty": "hard"
+        },
+        {
+          "question_number": 175,
+          "question_text": "Where in Text 2 should the following sentence be inserted? 'We also have installation services available upon request.'",
+          "source": "text_2_only",
+          "question_type": "sentence_insertion",
+          "choices": {
+            "A": "After 'range from $200 to $500 per panel.'",
+            "B": "After 'offer a 10% discount for orders of 100 panels or more.'",
+            "C": "After 'feel free to contact me directly.'",
+            "D": "Before 'Hi Sarah,'"
+          },
+          "correct_answer": "A",
+          "difficulty": "hard"
+        }
+      ],
+      "topic_tags": [
+        "technology",
+        "business_communication"
+      ]
+    },
+    {
+      "passage_set_number": 12,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "job advertisement",
+          "text": "Job Opening: Marketing Specialist\nCompany: Techtopia\nLocation: San Francisco, CA\n\nTechtopia is seeking a talented Marketing Specialist to join our dynamic team. The ideal candidate will have a bachelor's degree in marketing or a related field, at least 3 years of experience, and strong analytical skills. Responsibilities include developing marketing strategies, managing campaigns, and analyzing market trends. Competitive salary and benefits package offered. Apply by submitting your resume and cover letter to hr@techtopia.com."
+        },
+        {
+          "text_type": "cover letter",
+          "text": "Dear Hiring Manager,\n\nI am writing to express my interest in the Marketing Specialist position at Techtopia. With a bachelor's degree in marketing and over 4 years of experience in developing successful campaigns, I am confident in my ability to contribute effectively to your team. My skills in data analysis and strategic planning align well with the job requirements. I look forward to the opportunity to discuss how I can support your marketing initiatives.\n\nSincerely,\nLaura Grant"
+        },
+        {
+          "text_type": "email",
+          "text": "From: HR Department <hr@techtopia.com>\nTo: Laura Grant <l.grant@email.com>\nSubject: Thank You for Your Application\n\nDear Laura,\n\nThank you for applying for the Marketing Specialist position at Techtopia. We have received your application and are currently reviewing all submissions. We will contact you if you are selected for an interview.\n\nBest regards,\nHR Department"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 176,
+          "question_text": "What is the primary responsibility of the Marketing Specialist according to the job ad?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Managing financial reports",
+            "B": "Developing marketing strategies",
+            "C": "Conducting employee training",
+            "D": "Overseeing office supplies"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 177,
+          "question_text": "How many years of experience does Laura Grant have?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "2 years",
+            "B": "3 years",
+            "C": "4 years",
+            "D": "5 years"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 178,
+          "question_text": "What skill does Laura emphasize in her cover letter that aligns with the job requirements?",
+          "source": "cross_reference",
+          "question_type": "cross_text_reference",
+          "choices": {
+            "A": "Project management",
+            "B": "Data analysis",
+            "C": "Customer service",
+            "D": "Technical writing"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 179,
+          "question_text": "What can be inferred from the HR Department's email?",
+          "source": "text_3_only",
+          "question_type": "inference",
+          "choices": {
+            "A": "Laura Grant is guaranteed an interview.",
+            "B": "The position has been filled.",
+            "C": "Techtopia values thorough review processes.",
+            "D": "Laura Grant needs to provide more documents."
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 180,
+          "question_text": "Where in Text 1 should the following sentence be inserted? 'Candidates with experience in digital marketing are preferred.'",
+          "source": "text_1_only",
+          "question_type": "sentence_insertion",
+          "choices": {
+            "A": "After 'join our dynamic team.'",
+            "B": "After 'strong analytical skills.'",
+            "C": "After 'managing campaigns.'",
+            "D": "Before 'Competitive salary and benefits package offered.'"
+          },
+          "correct_answer": "B",
+          "difficulty": "hard"
+        }
+      ],
+      "topic_tags": [
+        "HR",
+        "job_application"
+      ]
+    }
+  ]
+}

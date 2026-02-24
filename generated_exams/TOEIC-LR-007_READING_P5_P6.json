@@ -1,0 +1,847 @@
+{
+  "exam_id": "TOEIC-LR-007",
+  "exam_type": "TOEIC_LISTENING_READING",
+  "generated_at": "2026-02-24T00:00:00Z",
+  "sections": [
+    {
+      "section": "READING",
+      "time_minutes": 75,
+      "total_questions": 46,
+      "parts": [
+        {
+          "part_number": 5,
+          "part_name": "Incomplete Sentences",
+          "question_count": 30,
+          "items": [
+            {
+              "question_number": 101,
+              "category": "vocabulary",
+              "sentence": "The new marketing campaign is expected to ------- sales by 20% this quarter.",
+              "choices": {
+                "A": "increase",
+                "B": "decrease",
+                "C": "decline",
+                "D": "enhance"
+              },
+              "correct_answer": "A",
+              "explanation": "The correct choice is (A) 'increase' because it completes the sentence, indicating a positive effect on sales, aligning with the purpose of a marketing campaign.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "marketing",
+                "business_strategy"
+              ]
+            },
+            {
+              "question_number": 102,
+              "category": "verb_form",
+              "sentence": "Since the merger, the company ------- new policies to better integrate the teams.",
+              "choices": {
+                "A": "impose",
+                "B": "imposed",
+                "C": "imposing",
+                "D": "has imposed"
+              },
+              "correct_answer": "D",
+              "explanation": "The phrase 'Since the merger' suggests a past event continuing to the present, requiring the present perfect tense 'has imposed'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate_management",
+                "mergers"
+              ]
+            },
+            {
+              "question_number": 103,
+              "category": "prepositions",
+              "sentence": "Employees must submit their travel expense reports ------- Friday each week.",
+              "choices": {
+                "A": "on",
+                "B": "by",
+                "C": "at",
+                "D": "in"
+              },
+              "correct_answer": "B",
+              "explanation": "The preposition 'by' is used to indicate a deadline, meaning before or on Friday.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "finance",
+                "travel"
+              ]
+            },
+            {
+              "question_number": 104,
+              "category": "word_form",
+              "sentence": "Each department is responsible for ------- its budget for the fiscal year.",
+              "choices": {
+                "A": "manage",
+                "B": "manages",
+                "C": "managed",
+                "D": "managing"
+              },
+              "correct_answer": "D",
+              "explanation": "The gerund 'managing' follows the preposition 'for', indicating the action each department must take.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "finance",
+                "budgeting"
+              ]
+            },
+            {
+              "question_number": 105,
+              "category": "conjunctions",
+              "sentence": "The CEO will announce the new initiative ------- the board meeting next Monday.",
+              "choices": {
+                "A": "during",
+                "B": "between",
+                "C": "for",
+                "D": "since"
+              },
+              "correct_answer": "A",
+              "explanation": "'During' is the correct conjunction to indicate the time the announcement will be made.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "corporate_management",
+                "meetings"
+              ]
+            },
+            {
+              "question_number": 106,
+              "category": "subject_verb_agreement",
+              "sentence": "Neither the manager nor the employees ------- aware of the policy change.",
+              "choices": {
+                "A": "was",
+                "B": "were",
+                "C": "is",
+                "D": "be"
+              },
+              "correct_answer": "B",
+              "explanation": "In 'neither...nor' constructions, the verb agrees with the noun closest to it. 'Employees' is plural, so 'were' is correct.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "human_resources",
+                "policies"
+              ]
+            },
+            {
+              "question_number": 107,
+              "category": "word_choice",
+              "sentence": "The technician ------- repaired the faulty circuit board within two hours.",
+              "choices": {
+                "A": "efficiently",
+                "B": "efficiency",
+                "C": "efficient",
+                "D": "efficiency's"
+              },
+              "correct_answer": "A",
+              "explanation": "An adverb 'efficiently' is needed to describe how the technician repaired the board.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "repair"
+              ]
+            },
+            {
+              "question_number": 108,
+              "category": "comparatives",
+              "sentence": "This year's sales figures are significantly ------- than last year's.",
+              "choices": {
+                "A": "high",
+                "B": "higher",
+                "C": "highest",
+                "D": "highly"
+              },
+              "correct_answer": "B",
+              "explanation": "The comparative 'higher' is used to compare sales figures between two years.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "finance",
+                "sales"
+              ]
+            },
+            {
+              "question_number": 109,
+              "category": "pronouns",
+              "sentence": "Each employee should ensure that ------- work is completed by the deadline.",
+              "choices": {
+                "A": "his",
+                "B": "their",
+                "C": "her",
+                "D": "its"
+              },
+              "correct_answer": "B",
+              "explanation": "'Their' is used as a singular gender-neutral pronoun for 'each employee'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "human_resources",
+                "workplace"
+              ]
+            },
+            {
+              "question_number": 110,
+              "category": "vocabulary",
+              "sentence": "The committee will meet to discuss the ------- of the new policy on productivity.",
+              "choices": {
+                "A": "impact",
+                "B": "impression",
+                "C": "expression",
+                "D": "impressionism"
+              },
+              "correct_answer": "A",
+              "explanation": "The word 'impact' is correctly used to discuss the effect of something on productivity.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate_management",
+                "policy"
+              ]
+            },
+            {
+              "question_number": 111,
+              "category": "word_form",
+              "sentence": "The ------- of the project depends largely on the team's cooperation.",
+              "choices": {
+                "A": "success",
+                "B": "succeed",
+                "C": "successful",
+                "D": "successfully"
+              },
+              "correct_answer": "A",
+              "explanation": "'Success' is a noun and is correctly used as the subject of the sentence.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "project_management",
+                "teamwork"
+              ]
+            },
+            {
+              "question_number": 112,
+              "category": "prepositions",
+              "sentence": "Please submit your application form ------- email.",
+              "choices": {
+                "A": "by",
+                "B": "through",
+                "C": "via",
+                "D": "on"
+              },
+              "correct_answer": "C",
+              "explanation": "'Via' is used to indicate the means of submission, which is email in this context.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "human_resources",
+                "applications"
+              ]
+            },
+            {
+              "question_number": 113,
+              "category": "verb_tense",
+              "sentence": "By the time the guests arrive, the staff ------- the room.",
+              "choices": {
+                "A": "will prepare",
+                "B": "will have prepared",
+                "C": "prepares",
+                "D": "prepared"
+              },
+              "correct_answer": "B",
+              "explanation": "The future perfect tense 'will have prepared' is used for actions that will be completed before another future event.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "hospitality",
+                "events"
+              ]
+            },
+            {
+              "question_number": 114,
+              "category": "conjunctions",
+              "sentence": "The report is due Friday, ------- we will discuss it at Monday's meeting.",
+              "choices": {
+                "A": "so",
+                "B": "yet",
+                "C": "or",
+                "D": "because"
+              },
+              "correct_answer": "A",
+              "explanation": "The conjunction 'so' indicates a cause-effect relationship, thus connecting the completion of the report with the discussion.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "meetings",
+                "scheduling"
+              ]
+            },
+            {
+              "question_number": 115,
+              "category": "word_choice",
+              "sentence": "The library books are overdue and must be ------- immediately.",
+              "choices": {
+                "A": "returned",
+                "B": "returned",
+                "C": "return",
+                "D": "returns"
+              },
+              "correct_answer": "A",
+              "explanation": "The verb 'returned' is correctly used here as a past participle with the auxiliary verb 'must be'.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "education",
+                "libraries"
+              ]
+            },
+            {
+              "question_number": 116,
+              "category": "vocabulary",
+              "sentence": "The staff meeting has been ------- to next Wednesday due to an unexpected event.",
+              "choices": {
+                "A": "postponed",
+                "B": "advanced",
+                "C": "canceled",
+                "D": "scheduled"
+              },
+              "correct_answer": "A",
+              "explanation": "The verb 'postponed' means to delay or move to a later time, which fits the context of rescheduling.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "corporate_management",
+                "scheduling"
+              ]
+            },
+            {
+              "question_number": 117,
+              "category": "pronouns",
+              "sentence": "The director and her team presented ------- findings at the conference.",
+              "choices": {
+                "A": "its",
+                "B": "their",
+                "C": "his",
+                "D": "hers"
+              },
+              "correct_answer": "B",
+              "explanation": "'Their' is the correct pronoun referring to a group (the director and her team).",
+              "difficulty": "medium",
+              "topic_tags": [
+                "presentations",
+                "teamwork"
+              ]
+            },
+            {
+              "question_number": 118,
+              "category": "comparatives",
+              "sentence": "This manual is far more comprehensive ------- the previous edition.",
+              "choices": {
+                "A": "to",
+                "B": "than",
+                "C": "as",
+                "D": "like"
+              },
+              "correct_answer": "B",
+              "explanation": "The structure 'more...than' is a standard comparative form indicating greater extent or degree.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "documentation",
+                "manuals"
+              ]
+            },
+            {
+              "question_number": 119,
+              "category": "verb_form",
+              "sentence": "If the device ------- properly, please restart it.",
+              "choices": {
+                "A": "doesn't work",
+                "B": "didn't work",
+                "C": "won't work",
+                "D": "hasn't worked"
+              },
+              "correct_answer": "A",
+              "explanation": "The present simple 'doesn't work' is used for general conditions or current situations.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "troubleshooting"
+              ]
+            },
+            {
+              "question_number": 120,
+              "category": "conjunctions",
+              "sentence": "The project will continue ------- funding is available.",
+              "choices": {
+                "A": "unless",
+                "B": "until",
+                "C": "as long as",
+                "D": "if not"
+              },
+              "correct_answer": "C",
+              "explanation": "'As long as' implies a condition under which the project will continue, provided there's adequate funding.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "project_management",
+                "finance"
+              ]
+            },
+            {
+              "question_number": 121,
+              "category": "prepositions",
+              "sentence": "The consultant was hired ------- her expertise in cybersecurity.",
+              "choices": {
+                "A": "for",
+                "B": "with",
+                "C": "by",
+                "D": "in"
+              },
+              "correct_answer": "A",
+              "explanation": "'For' is used to indicate the reason why someone was hired, in this case, her expertise.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "security"
+              ]
+            },
+            {
+              "question_number": 122,
+              "category": "vocabulary",
+              "sentence": "The conference attendees were ------- impressed by the keynote speaker.",
+              "choices": {
+                "A": "deeply",
+                "B": "depth",
+                "C": "deepen",
+                "D": "deep"
+              },
+              "correct_answer": "A",
+              "explanation": "The adverb 'deeply' is used here to emphasize the level of impression.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "conferences",
+                "presentations"
+              ]
+            },
+            {
+              "question_number": 123,
+              "category": "subject_verb_agreement",
+              "sentence": "The number of applicants ------- steadily increasing since the announcement.",
+              "choices": {
+                "A": "is",
+                "B": "are",
+                "C": "has been",
+                "D": "have been"
+              },
+              "correct_answer": "C",
+              "explanation": "'The number of' is singular, so the verb 'has been' is correct to indicate an ongoing increase.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "human_resources",
+                "recruitment"
+              ]
+            },
+            {
+              "question_number": 124,
+              "category": "verb_form",
+              "sentence": "After reviewing the proposal, the committee ------- any immediate changes.",
+              "choices": {
+                "A": "doesn't recommend",
+                "B": "didn't recommend",
+                "C": "won't recommend",
+                "D": "hasn't recommended"
+              },
+              "correct_answer": "A",
+              "explanation": "Present simple 'doesn't recommend' is used for a general negation applicable now.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate_management",
+                "decision_making"
+              ]
+            },
+            {
+              "question_number": 125,
+              "category": "conjunctions",
+              "sentence": "All employees will receive a bonus ------- the company meets its annual targets.",
+              "choices": {
+                "A": "if",
+                "B": "unless",
+                "C": "since",
+                "D": "although"
+              },
+              "correct_answer": "A",
+              "explanation": "'If' introduces a condition under which something will happen.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "finance",
+                "employee_benefits"
+              ]
+            },
+            {
+              "question_number": 126,
+              "category": "word_form",
+              "sentence": "The manager expressed her ------- about the project timeline.",
+              "choices": {
+                "A": "concern",
+                "B": "concerned",
+                "C": "concerning",
+                "D": "concerns"
+              },
+              "correct_answer": "A",
+              "explanation": "'Concern' is a noun, correctly used to express what the manager has.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "project_management",
+                "communication"
+              ]
+            },
+            {
+              "question_number": 127,
+              "category": "vocabulary",
+              "sentence": "This software update will ------- improve the system's performance.",
+              "choices": {
+                "A": "significantly",
+                "B": "significant",
+                "C": "signify",
+                "D": "significance"
+              },
+              "correct_answer": "A",
+              "explanation": "The adverb 'significantly' is required here to modify the verb 'improve'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "software"
+              ]
+            },
+            {
+              "question_number": 128,
+              "category": "verb_tense",
+              "sentence": "She ------- the contract by the end of this week.",
+              "choices": {
+                "A": "will sign",
+                "B": "signed",
+                "C": "signs",
+                "D": "has signed"
+              },
+              "correct_answer": "A",
+              "explanation": "The future simple 'will sign' is used for actions expected to occur.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "legal",
+                "contracts"
+              ]
+            },
+            {
+              "question_number": 129,
+              "category": "word_choice",
+              "sentence": "The survey results were not what we had -------.",
+              "choices": {
+                "A": "expected",
+                "B": "expectation",
+                "C": "expecting",
+                "D": "expect"
+              },
+              "correct_answer": "A",
+              "explanation": "The verb 'expected' is correctly used in the past tense to complete the sentence.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "market_research",
+                "results"
+              ]
+            },
+            {
+              "question_number": 130,
+              "category": "prepositions",
+              "sentence": "The new regulations will come into effect ------- July.",
+              "choices": {
+                "A": "at",
+                "B": "on",
+                "C": "in",
+                "D": "by"
+              },
+              "correct_answer": "C",
+              "explanation": "'In' is used for months and years in time expressions, making it correct here.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "compliance",
+                "regulations"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": 6,
+          "part_name": "Text Completion",
+          "question_count": 16,
+          "items": [
+            {
+              "text_number": 1,
+              "text_type": "email",
+              "text_with_blanks": "To: Marketing Team\nFrom: John Stevens <john.stevens@company.com>\nSubject: Upcoming Product Launch\n\nDear Team,\n\nI am pleased to announce that our new product will be launched on April 5th. This is an exciting opportunity for us to demonstrate our capabilities and ------- to the market.\n\n(131) Please ensure that all marketing materials are ready by the end of March. This includes press releases, social media posts, and email campaigns. ------- The design team has also been informed to prepare visuals that capture the essence of our product. (132)\n\nMoreover, I would like to remind you that coordination between departments is crucial for the success of this launch. As such, weekly meetings will be held to track progress and address any issues.\n\nThank you for your cooperation and hard work.\n\nBest regards,\nJohn Stevens\nMarketing Director",
+              "questions": [
+                {
+                  "question_number": 131,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "impact",
+                    "B": "response",
+                    "C": "reach",
+                    "D": "approach"
+                  },
+                  "correct_answer": "C",
+                  "explanation": "'Reach' is the correct choice as it refers to extending the product's influence or market presence.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 132,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The product launch is a result of months of planning and development.",
+                    "B": "The design team has also been informed to prepare visuals that capture the essence of our product.",
+                    "C": "The budget for this project has been approved by the finance department.",
+                    "D": "Customer feedback will be gathered after the launch."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'The design team has also been informed to prepare visuals...' logically follows the sentence about preparing marketing materials.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 133,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "cooperates",
+                    "B": "cooperative",
+                    "C": "cooperating",
+                    "D": "cooperation"
+                  },
+                  "correct_answer": "D",
+                  "explanation": "'Cooperation' is a noun that fits the context of a mutually beneficial effort.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 134,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "effort",
+                    "B": "initiative",
+                    "C": "campaign",
+                    "D": "strategy"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Initiative' is appropriate as it refers to a new plan or strategy being launched.",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "marketing",
+                "product_launch",
+                "coordination"
+              ]
+            },
+            {
+              "text_number": 2,
+              "text_type": "memo",
+              "text_with_blanks": "MEMO\nTo: All Employees\nFrom: HR Department\nSubject: New Health Benefits Program\nDate: March 15\n\nWe are excited to inform you about our new health benefits program that will take effect from April 1. This program is designed to provide comprehensive coverage and improve the overall well-being of our employees.\n\n(135) The new benefits include dental and vision coverage, which were not part of the previous plan.\n\nPlease attend the information session scheduled for March 25 in the main conference room, where the details of the program will be explained. (136) Employees who wish to enroll must submit their applications by March 31.\n\nWe believe this program will greatly enhance the quality of life for our team members. ------- For more details, visit the HR portal or contact the department directly.\n\nBest regards,\nThe HR Team",
+              "questions": [
+                {
+                  "question_number": 135,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "For example, the company will offer a new retirement savings plan.",
+                    "B": "Additionally, telehealth services will be available to all employees.",
+                    "C": "The new benefits include dental and vision coverage, which were not part of the previous plan.",
+                    "D": "This change reflects our commitment to employee health."
+                  },
+                  "correct_answer": "C",
+                  "explanation": "The sentence about additional benefits logically follows the introductory sentence about the new program.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 136,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "enrolled",
+                    "B": "enroll",
+                    "C": "enrollment",
+                    "D": "enrolling"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Enroll' fits grammatically as the action employees are encouraged to take.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 137,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "enhances",
+                    "B": "enhanced",
+                    "C": "enhancing",
+                    "D": "enhance"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Enhances' is a verb in the present simple tense, agreeing with 'program' as its subject.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 138,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "details",
+                    "B": "applications",
+                    "C": "sessions",
+                    "D": "benefits"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Details' makes sense in the context of providing more information to employees.",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "human_resources",
+                "employee_benefits",
+                "well-being"
+              ]
+            },
+            {
+              "text_number": 3,
+              "text_type": "advertisement",
+              "text_with_blanks": "Grand Opening of The Green Leaf Café!\nJoin us on May 1st for the grand opening of our new location at 123 Main Street. We are thrilled to bring our organic and locally sourced dishes to your neighborhood.\n\n(139) To celebrate, we are offering a 20% discount on all menu items throughout the opening weekend. Be sure to try our signature salads, fresh juices, and delicious desserts.\n\nWe are committed to providing a healthy dining experience in a welcoming atmosphere. Our doors open at 8 AM, and the first 50 guests will receive a free coffee with their meal. ------- Visit our website for more details and to view our menu. (140)\n\nWe look forward to serving you!\nThe Green Leaf Café Team",
+              "questions": [
+                {
+                  "question_number": 139,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "We invite all community members to join us for this special event.",
+                    "B": "Our café will also feature live music during the weekend.",
+                    "C": "We are offering a 20% discount on all menu items throughout the opening weekend.",
+                    "D": "Our ingredients are sourced from local farms."
+                  },
+                  "correct_answer": "C",
+                  "explanation": "The sentence about the discount logically follows the invitation to the grand opening, emphasizing the promotional offer.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 140,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "nearby",
+                    "B": "online",
+                    "C": "inside",
+                    "D": "above"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Online' is the correct choice, fitting the context of directing customers to visit a website.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 141,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "welcomes",
+                    "B": "welcomed",
+                    "C": "welcoming",
+                    "D": "welcome"
+                  },
+                  "correct_answer": "D",
+                  "explanation": "'Welcome' is an imperative verb form fitting the context of inviting guests.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 142,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "menu",
+                    "B": "promotion",
+                    "C": "event",
+                    "D": "policy"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Menu' makes sense in the context of describing what can be viewed on the website.",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "hospitality",
+                "promotions",
+                "retail"
+              ]
+            },
+            {
+              "text_number": 4,
+              "text_type": "article",
+              "text_with_blanks": "Technology Trends of 2026\nIn recent years, artificial intelligence has rapidly transformed numerous industries. From healthcare to finance, AI is changing the way businesses operate and interact with their customers.\n\n(143) One significant trend is the increasing use of AI in customer service. Companies are deploying chatbots to handle routine inquiries, allowing human agents to focus on more complex issues.\n\nAdditionally, AI-driven analytics are providing businesses with insights that were previously impossible to obtain. Companies can now analyze vast amounts of data to make more informed decisions. ------- However, the rise of AI also raises concerns about data privacy and security. (144)\n\nAs we move further into 2026, it is clear that technology will continue to evolve at a rapid pace, offering both opportunities and challenges.\n\n(145) For more insights on technology trends, visit our website or subscribe to our newsletter.",
+              "questions": [
+                {
+                  "question_number": 143,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "AI is expected to create new job opportunities in tech sectors.",
+                    "B": "One significant trend is the increasing use of AI in customer service.",
+                    "C": "The government is investing heavily in AI research.",
+                    "D": "AI technologies require substantial initial investment."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'One significant trend is the increasing use of AI in customer service.' fits well as it aligns with the following sentence about chatbots.",
+                  "difficulty": "hard"
+                },
+                {
+                  "question_number": 144,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "consequently",
+                    "B": "therefore",
+                    "C": "however",
+                    "D": "also"
+                  },
+                  "correct_answer": "C",
+                  "explanation": "'However' introduces a contrasting idea, which is appropriate here to transition from benefits to concerns.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 145,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "provides",
+                    "B": "providing",
+                    "C": "provide",
+                    "D": "provided"
+                  },
+                  "correct_answer": "C",
+                  "explanation": "'Provide' is the correct infinitive form used after 'can'.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 146,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "trends",
+                    "B": "changes",
+                    "C": "patterns",
+                    "D": "developments"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Trends' is suitable for discussing ongoing changes in technology.",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "technology",
+                "AI",
+                "business"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feedback_bundle": {
+    "explanations_count": 46,
+    "includes_distractor_analysis": true,
+    "includes_skill_tags": true,
+    "includes_tips": true,
+    "ai_coach_ready": true
+  },
+  "metadata": {
+    "difficulty_distribution": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "topic_tags": [
+      "marketing",
+      "corporate_management",
+      "finance",
+      "technology",
+      "human_resources",
+      "hospitality"
+    ],
+    "generation_seed": "unique-seed-for-reproducibility"
+  }
+}

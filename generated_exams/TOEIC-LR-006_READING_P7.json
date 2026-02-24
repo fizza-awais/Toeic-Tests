@@ -1,0 +1,633 @@
+{
+  "part": 7,
+  "exam_id": "TOEIC-LR-006",
+  "questions": [
+    {
+      "passage_set_number": 1,
+      "passage_type": "single",
+      "text_type": "email",
+      "passage": "From: Jennifer Lee <j.lee@greensolutions.com>\nTo: All Staff\nSubject: Office Recycling Initiative\nDate: May 2\n\nDear Team,\n\nI am excited to announce the launch of our new office recycling program starting next week. We will have clearly labeled bins for paper, plastics, and metals available in common areas. Please make sure to sort your recyclables accordingly. Let's work together to reduce our environmental impact and make our office a greener place!\n\nBest regards,\nJennifer Lee\nSustainability Coordinator",
+      "questions": [
+        {
+          "question_number": 147,
+          "question_text": "What is the main purpose of the email?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a new employee",
+            "B": "To inform about a new recycling program",
+            "C": "To schedule a meeting",
+            "D": "To report office expenses"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 148,
+          "question_text": "What are employees asked to do?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Attend a training session",
+            "B": "Sort their recyclables into bins",
+            "C": "Submit a recycling report",
+            "D": "Join a green committee"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 149,
+          "question_text": "Who is Jennifer Lee?",
+          "question_type": "inference",
+          "choices": {
+            "A": "A new employee",
+            "B": "A sustainability coordinator",
+            "C": "A financial officer",
+            "D": "An intern"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        }
+      ],
+      "topic_tags": [
+        "environment",
+        "office_policy",
+        "sustainability"
+      ]
+    },
+    {
+      "passage_set_number": 2,
+      "passage_type": "single",
+      "text_type": "advertisement",
+      "passage": "Join our Annual Spring Sale at Greenfield Gardens!\n\nEnjoy discounts up to 50% on all gardening supplies, including plants, tools, and outdoor furniture. Visit us from April 25 to May 5 for the best deals of the season. Our store is open daily from 9 AM to 8 PM. Don't miss out on the chance to revamp your garden at unbeatable prices!\n\nFor more information, visit our website at www.greenfieldgardens.com or call us at (555) 123-6789.",
+      "questions": [
+        {
+          "question_number": 150,
+          "question_text": "When does the sale end?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "April 25",
+            "B": "May 5",
+            "C": "May 10",
+            "D": "May 15"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 151,
+          "question_text": "What is NOT mentioned as part of the sale?",
+          "question_type": "NOT/EXCEPT",
+          "choices": {
+            "A": "Plants",
+            "B": "Tools",
+            "C": "Outdoor furniture",
+            "D": "Seeds"
+          },
+          "correct_answer": "D",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 152,
+          "question_text": "What is the purpose of the advertisement?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a new store opening",
+            "B": "To promote a seasonal sale",
+            "C": "To provide gardening tips",
+            "D": "To recruit new members"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "retail",
+        "advertisement",
+        "sales"
+      ]
+    },
+    {
+      "passage_set_number": 3,
+      "passage_type": "single",
+      "text_type": "notice",
+      "passage": "NOTICE: Temporary Office Closure\n\nDue to scheduled maintenance, our office will be closed from June 3 to June 5. During this period, all employees are expected to work remotely. Please ensure that you have access to all necessary files and tools before the closure. If you require assistance, contact IT support at support@company.com.\n\nThank you for your cooperation.\nManagement",
+      "questions": [
+        {
+          "question_number": 153,
+          "question_text": "How long will the office be closed?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "One day",
+            "B": "Two days",
+            "C": "Three days",
+            "D": "Four days"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 154,
+          "question_text": "What should employees do before the closure?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Attend a meeting",
+            "B": "Backup their data",
+            "C": "Work overtime",
+            "D": "Ensure access to necessary tools"
+          },
+          "correct_answer": "D",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "office_policy",
+        "IT_support",
+        "remote_work"
+      ]
+    },
+    {
+      "passage_set_number": 4,
+      "passage_type": "single",
+      "text_type": "web page",
+      "passage": "Welcome to City Fitness Gym!\n\nWe offer a wide range of classes, from yoga and pilates to high-intensity interval training (HIIT). Our facilities include state-of-the-art equipment, a swimming pool, and a sauna. Join us today and receive a complimentary personal training session.\n\nVisit us at www.cityfitness.com for more information and to sign up for a membership. Our friendly staff is here to help you achieve your fitness goals!",
+      "questions": [
+        {
+          "question_number": 155,
+          "question_text": "What is offered for free to new members?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A gym bag",
+            "B": "A personal training session",
+            "C": "A month of free membership",
+            "D": "Nutrition consultation"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 156,
+          "question_text": "What facilities does the gym have?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A basketball court",
+            "B": "A swimming pool",
+            "C": "A tennis court",
+            "D": "A rock climbing wall"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 157,
+          "question_text": "What is the main purpose of the web page?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To sell gym equipment",
+            "B": "To announce a new class",
+            "C": "To promote gym memberships",
+            "D": "To offer online classes"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "fitness",
+        "membership",
+        "advertisement"
+      ]
+    },
+    {
+      "passage_set_number": 5,
+      "passage_type": "single",
+      "text_type": "article",
+      "passage": "The Rise of Remote Work\n\nIn recent years, remote work has become increasingly popular, driven by advancements in technology and the need for flexibility. Many companies now offer remote work options to attract and retain talent. Studies show that remote work can lead to increased productivity and job satisfaction, as employees enjoy a better work-life balance.\n\nHowever, remote work also presents challenges, such as maintaining team cohesion and managing remote teams effectively. Successful remote work strategies include clear communication, regular virtual meetings, and the use of collaboration tools.",
+      "questions": [
+        {
+          "question_number": 158,
+          "question_text": "What is one benefit of remote work mentioned in the article?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Higher salaries",
+            "B": "Increased productivity",
+            "C": "More vacation time",
+            "D": "Reduced office expenses"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 159,
+          "question_text": "What is suggested as a challenge of remote work?",
+          "question_type": "inference",
+          "choices": {
+            "A": "Limited job opportunities",
+            "B": "Lack of motivation",
+            "C": "Maintaining team cohesion",
+            "D": "Increased commuting costs"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 160,
+          "question_text": "What is the main purpose of the article?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To promote new office technology",
+            "B": "To discuss the benefits and challenges of remote work",
+            "C": "To announce a new remote work policy",
+            "D": "To highlight a specific company's success"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "technology",
+        "remote_work",
+        "business_trends"
+      ]
+    },
+    {
+      "passage_set_number": 6,
+      "passage_type": "single",
+      "text_type": "form",
+      "passage": "Registration Form: Annual Tech Conference\n\nName: ______________________\nCompany: ______________________\nEmail: ______________________\nPreferred Days to Attend:\n- Day 1: Keynote Speech and Workshops\n- Day 2: Networking and Exhibitions\n- Day 3: Panel Discussions and Closing Remarks\n\nPlease submit the completed form to register@techconf.com by August 15. Early registrants will receive a discount on the registration fee.",
+      "questions": [
+        {
+          "question_number": 161,
+          "question_text": "What information is required to complete the registration form?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Postal address",
+            "B": "Phone number",
+            "C": "Email",
+            "D": "Job title"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 162,
+          "question_text": "What is offered to early registrants?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A free lunch",
+            "B": "A keynote speech",
+            "C": "A panel discussion",
+            "D": "A discount on the registration fee"
+          },
+          "correct_answer": "D",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "conference",
+        "registration",
+        "networking"
+      ]
+    },
+    {
+      "passage_set_number": 7,
+      "passage_type": "double",
+      "passages": [
+        {
+          "text_type": "email",
+          "text": "From: Anna Peterson <a.peterson@techinnovators.com>\nTo: Sales Team\nSubject: Upcoming Trade Show\n\nHello everyone,\n\nI wanted to remind you about the upcoming trade show on September 20. Please make sure that our booth is fully staffed throughout the event. We need engaging materials to attract potential clients. Let me know if you have any questions.\n\nBest regards,\nAnna",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "email",
+          "text": "From: Mark Johnson <m.johnson@techinnovators.com>\nTo: Anna Peterson\nSubject: Re: Upcoming Trade Show\n\nHi Anna,\n\nThanks for the reminder. I'll ensure that our team has enough brochures and giveaways for the event. Also, I've arranged for the demo equipment to be set up the day before. Looking forward to a successful show.\n\nBest,\nMark",
+          "label": "Text 2"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 163,
+          "question_text": "What event are the emails discussing?",
+          "source": "cross_reference",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "A company picnic",
+            "B": "A trade show",
+            "C": "A sales meeting",
+            "D": "A product launch"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 164,
+          "question_text": "According to Text 1, what is Anna's role?",
+          "source": "text_1_only",
+          "question_type": "inference",
+          "choices": {
+            "A": "Sales Team Manager",
+            "B": "Marketing Director",
+            "C": "Event Coordinator",
+            "D": "Product Designer"
+          },
+          "correct_answer": "A",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 165,
+          "question_text": "What has Mark arranged for the trade show?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Guest speakers",
+            "B": "Demo equipment setup",
+            "C": "Catering services",
+            "D": "Transportation"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 166,
+          "question_text": "What can be inferred about the sales team?",
+          "source": "cross_reference",
+          "question_type": "inference",
+          "choices": {
+            "A": "They are new to trade shows.",
+            "B": "They need more training.",
+            "C": "They have experience with events.",
+            "D": "They lack the necessary materials."
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 167,
+          "question_text": "What does Anna ask the sales team to do?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Prepare a sales presentation",
+            "B": "Staff the booth",
+            "C": "Design new brochures",
+            "D": "Schedule client meetings"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "trade_show",
+        "sales",
+        "team_management"
+      ]
+    },
+    {
+      "passage_set_number": 8,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "email",
+          "text": "From: Carlos Ramirez <c.ramirez@fasttrack.com>\nTo: Logistics Team\nSubject: Shipment Delays\n\nDear Team,\n\nWe have encountered delays in our shipment due to adverse weather conditions. Please communicate this to our clients and provide them with updated delivery times. Ensure that we have additional staff on hand to handle any inquiries.\n\nRegards,\nCarlos",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "internal memo",
+          "text": "MEMO\n\nTo: Logistics Team\nFrom: Management\nSubject: Contingency Plans\n\nIn light of the recent shipment delays, we are implementing contingency measures. Please coordinate with our local distributors to expedite deliveries. Additional support has been allocated for customer communication.\n\nThank you for your cooperation.",
+          "label": "Text 2"
+        },
+        {
+          "text_type": "customer feedback",
+          "text": "Feedback\n\nCustomer: Lisa Nguyen\n\nComments: I appreciate being informed about the shipment delay. The customer service team was very responsive and helpful in providing an updated timeline. Thank you for the proactive communication.",
+          "label": "Text 3"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 168,
+          "question_text": "What is the main topic of the email from Carlos Ramirez?",
+          "source": "text_1_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "Introducing a new product",
+            "B": "Announcing shipment delays",
+            "C": "Planning a company event",
+            "D": "Requesting feedback"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 169,
+          "question_text": "What contingency measure is mentioned in the memo?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Hiring temporary workers",
+            "B": "Expanding the warehouse",
+            "C": "Coordinating with local distributors",
+            "D": "Increasing advertising budget"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 170,
+          "question_text": "What does Lisa Nguyen appreciate in her feedback?",
+          "source": "text_3_only",
+          "question_type": "inference",
+          "choices": {
+            "A": "The quality of the product",
+            "B": "The speed of delivery",
+            "C": "The proactive communication",
+            "D": "The new customer service policy"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 171,
+          "question_text": "What can be inferred about the company's response to the shipment issue?",
+          "source": "cross_reference",
+          "question_type": "inference",
+          "choices": {
+            "A": "They ignored the problem.",
+            "B": "They were proactive and communicative.",
+            "C": "They only informed a few clients.",
+            "D": "They delayed further shipments."
+          },
+          "correct_answer": "B",
+          "difficulty": "hard"
+        },
+        {
+          "question_number": 172,
+          "question_text": "What is the purpose of the communication in Text 2?",
+          "source": "text_2_only",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To celebrate a company achievement",
+            "B": "To implement contingency plans",
+            "C": "To launch a marketing campaign",
+            "D": "To announce a new partnership"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "logistics",
+        "customer_service",
+        "crisis_management"
+      ]
+    },
+    {
+      "passage_set_number": 9,
+      "passage_type": "single",
+      "text_type": "review",
+      "passage": "Product Review: Noise-Cancelling Headphones\n\nI recently purchased the new SoundWave Pro noise-cancelling headphones and they exceeded my expectations. The sound quality is exceptional, and the noise-cancellation feature works remarkably well even in busy environments. The battery life is also impressive, lasting up to 30 hours on a single charge. However, the ear cups are slightly uncomfortable during extended use. Overall, I would recommend these headphones for anyone looking for top-notch audio quality.",
+      "questions": [
+        {
+          "question_number": 173,
+          "question_text": "What is the main advantage of the headphones according to the review?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Affordability",
+            "B": "Sound quality",
+            "C": "Design",
+            "D": "Color options"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy"
+        },
+        {
+          "question_number": 174,
+          "question_text": "What criticism does the reviewer have?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Short battery life",
+            "B": "Lack of wireless capability",
+            "C": "Uncomfortable ear cups",
+            "D": "Poor noise-cancellation"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 175,
+          "question_text": "Who would the reviewer recommend these headphones to?",
+          "question_type": "inference",
+          "choices": {
+            "A": "Casual listeners",
+            "B": "Frequent travelers",
+            "C": "Audiophiles",
+            "D": "Office workers"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "consumer_review",
+        "electronics",
+        "product_features"
+      ]
+    },
+    {
+      "passage_set_number": 10,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "web page",
+          "text": "Welcome to the EcoTour Adventures!\n\nDiscover breathtaking landscapes and diverse wildlife with our sustainable travel options. Join us for a range of guided tours and eco-friendly activities that support local communities and conservation efforts.",
+          "label": "Text 1"
+        },
+        {
+          "text_type": "customer testimonial",
+          "text": "I had an amazing experience with EcoTour Adventures. The guides were knowledgeable, and I appreciated the focus on sustainability. It was a unique way to see the country while supporting local initiatives.",
+          "label": "Text 2"
+        },
+        {
+          "text_type": "newsletter",
+          "text": "This month, EcoTour Adventures is excited to introduce new wildlife conservation tours. These tours offer opportunities to engage in hands-on conservation projects and learn more about local ecosystems.",
+          "label": "Text 3"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 176,
+          "question_text": "What is the main focus of EcoTour Adventures according to all texts?",
+          "source": "cross_reference",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "Luxury travel",
+            "B": "Adventure sports",
+            "C": "Sustainable tourism",
+            "D": "Historical tours"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 177,
+          "question_text": "What is highlighted in the customer testimonial?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "The luxury accommodations",
+            "B": "The knowledgeable guides",
+            "C": "The cost of tours",
+            "D": "The historical significance"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 178,
+          "question_text": "What new offering is mentioned in the newsletter?",
+          "source": "text_3_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "City tours",
+            "B": "Cultural exchanges",
+            "C": "Wildlife conservation tours",
+            "D": "Photography workshops"
+          },
+          "correct_answer": "C",
+          "difficulty": "medium"
+        },
+        {
+          "question_number": 179,
+          "question_text": "What can be inferred about EcoTour Adventures' impact?",
+          "source": "cross_reference",
+          "question_type": "inference",
+          "choices": {
+            "A": "They prioritize profit over community",
+            "B": "They focus on rapid expansion",
+            "C": "They support local communities",
+            "D": "They only offer tours in urban areas"
+          },
+          "correct_answer": "C",
+          "difficulty": "hard"
+        },
+        {
+          "question_number": 180,
+          "question_text": "Where can potential customers find more information?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "On their website",
+            "B": "In travel magazines",
+            "C": "Through travel agents",
+            "D": "At local tourist offices"
+          },
+          "correct_answer": "A",
+          "difficulty": "medium"
+        }
+      ],
+      "topic_tags": [
+        "sustainable_tourism",
+        "customer_experience",
+        "conservation"
+      ]
+    }
+  ]
+}

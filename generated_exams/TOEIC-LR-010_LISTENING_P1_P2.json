@@ -1,0 +1,1121 @@
+{
+  "exam_id": "TOEIC-LR-010",
+  "exam_type": "TOEIC_LISTENING_READING",
+  "generated_at": "2023-11-24T00:00:00Z",
+  "sections": [
+    {
+      "section": "LISTENING",
+      "time_minutes": 45,
+      "total_questions": 31,
+      "parts": [
+        {
+          "part_number": 1,
+          "part_name": "Photographs",
+          "question_count": 6,
+          "items": [
+            {
+              "part": 1,
+              "question_number": 1,
+              "image_description": "A man is sitting at a desk in an office, typing on a laptop. There is a cup of coffee beside him and a set of headphones resting on the table.",
+              "audio_script": {
+                "A": "A man is typing on a laptop.",
+                "B": "A man is standing with a notebook.",
+                "C": "A man is listening to music.",
+                "D": "A man is drinking coffee."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_action",
+                "C": "plausible_but_unseen",
+                "D": "related_object"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "office",
+                "technology",
+                "daily_routine"
+              ],
+              "audio_direction": {
+                "speaker": "male",
+                "accent": "American",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              }
+            },
+            {
+              "part": 1,
+              "question_number": 2,
+              "image_description": "Two women are having a conversation in a park. One woman is holding a bouquet of flowers, while the other is gesturing with her hands.",
+              "audio_script": {
+                "A": "A woman is reading a book on a bench.",
+                "B": "Two women are discussing with flowers.",
+                "C": "Two women are jogging in the park.",
+                "D": "A woman is sleeping under a tree."
+              },
+              "correct_answer": "B",
+              "distractor_strategies": {
+                "A": "wrong_action",
+                "C": "wrong_action",
+                "D": "plausible_but_unseen"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "outdoors",
+                "leisure",
+                "communication"
+              ],
+              "audio_direction": {
+                "speaker": "female",
+                "accent": "British",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              }
+            },
+            {
+              "part": 1,
+              "question_number": 3,
+              "image_description": "A chef is preparing a dish in a kitchen. He is chopping vegetables on a cutting board, while pots are simmering on the stove behind him.",
+              "audio_script": {
+                "A": "A chef is serving food to customers.",
+                "B": "A chef is chopping vegetables.",
+                "C": "A chef is cleaning the kitchen.",
+                "D": "A chef is tasting soup."
+              },
+              "correct_answer": "B",
+              "distractor_strategies": {
+                "A": "wrong_action",
+                "C": "plausible_but_unseen",
+                "D": "similar_sound_chop_taste"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "cooking",
+                "food",
+                "kitchen"
+              ],
+              "audio_direction": {
+                "speaker": "male",
+                "accent": "Australian",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              }
+            },
+            {
+              "part": 1,
+              "question_number": 4,
+              "image_description": "A construction worker is standing on scaffolding, securing a beam with a wrench. He is wearing a hard hat and safety gear.",
+              "audio_script": {
+                "A": "A worker is painting a wall.",
+                "B": "A worker is using a wrench.",
+                "C": "A worker is carrying bricks.",
+                "D": "A worker is fixing a light bulb."
+              },
+              "correct_answer": "B",
+              "distractor_strategies": {
+                "A": "wrong_action",
+                "C": "wrong_action",
+                "D": "plausible_but_unseen"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "construction",
+                "safety",
+                "industrial"
+              ],
+              "audio_direction": {
+                "speaker": "male",
+                "accent": "Canadian",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              }
+            },
+            {
+              "part": 1,
+              "question_number": 5,
+              "image_description": "A group of people are standing at a bus stop. One person is checking their watch, and another is holding a briefcase.",
+              "audio_script": {
+                "A": "People are waiting at a bus stop.",
+                "B": "People are boarding a train.",
+                "C": "People are sitting in a cafe.",
+                "D": "People are entering a building."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_action",
+                "C": "plausible_but_unseen",
+                "D": "wrong_location"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "transportation",
+                "public",
+                "waiting"
+              ],
+              "audio_direction": {
+                "speaker": "female",
+                "accent": "American",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              }
+            },
+            {
+              "part": 1,
+              "question_number": 6,
+              "image_description": "An artist is painting a landscape on a large canvas set on an easel in a studio. Paint tubes and brushes are scattered around.",
+              "audio_script": {
+                "A": "An artist is painting a landscape.",
+                "B": "An artist is sculpting with clay.",
+                "C": "An artist is organizing art supplies.",
+                "D": "An artist is framing a picture."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_action",
+                "C": "wrong_action",
+                "D": "plausible_but_unseen"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "art",
+                "creative",
+                "studio"
+              ],
+              "audio_direction": {
+                "speaker": "female",
+                "accent": "British",
+                "pace": "moderate",
+                "pause_between_options": "5_seconds"
+              }
+            }
+          ]
+        },
+        {
+          "part_number": 2,
+          "part_name": "Question-Response",
+          "question_count": 25,
+          "items": [
+            {
+              "part": 2,
+              "question_number": 7,
+              "question_type": "yes_no",
+              "audio_script": {
+                "question": "Did you complete the inventory report?",
+                "A": "Yes, I finished it yesterday.",
+                "B": "No, the meeting is at two.",
+                "C": "I will check the inventory room."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "inventory",
+                "report",
+                "office"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_Canadian_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 8,
+              "question_type": "wh_where",
+              "audio_script": {
+                "question": "Where can I find the financial reports?",
+                "A": "They're in the filing cabinet near the entrance.",
+                "B": "The finances are looking good this quarter.",
+                "C": "I find them very useful, too."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift_repeated_word_financial",
+                "C": "repeated_word_find"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "office",
+                "documents",
+                "directions"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 9,
+              "question_type": "statement",
+              "audio_script": {
+                "question": "The projector isn't working.",
+                "A": "I can help fix it.",
+                "B": "The presentation is at three.",
+                "C": "Have you tried the new software?"
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "technology",
+                "office",
+                "equipment"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_American_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 10,
+              "question_type": "wh_when",
+              "audio_script": {
+                "question": "When is the team meeting scheduled?",
+                "A": "In the conference room.",
+                "B": "It's set for Thursday at ten.",
+                "C": "The agenda is not ready yet."
+              },
+              "correct_answer": "B",
+              "distractor_strategies": {
+                "A": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "meetings",
+                "scheduling",
+                "office"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_British_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 11,
+              "question_type": "request",
+              "audio_script": {
+                "question": "Could you send me the client list?",
+                "A": "It's on your desk.",
+                "B": "Yes, I'll email it to you.",
+                "C": "The client is waiting."
+              },
+              "correct_answer": "B",
+              "distractor_strategies": {
+                "A": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "office",
+                "communication",
+                "clients"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 12,
+              "question_type": "choice",
+              "audio_script": {
+                "question": "Should we meet at the office or the cafe?",
+                "A": "Let's go to the cafe.",
+                "B": "I prefer tea.",
+                "C": "I'm working from home today."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "meetings",
+                "location",
+                "choice"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 13,
+              "question_type": "wh_why",
+              "audio_script": {
+                "question": "Why are the lights off in the office?",
+                "A": "They're fixing the wiring.",
+                "B": "The files are organized.",
+                "C": "I left early yesterday."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "office",
+                "maintenance",
+                "utilities"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_British_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 14,
+              "question_type": "tag",
+              "audio_script": {
+                "question": "You're attending the workshop, aren't you?",
+                "A": "Yes, I'm registered.",
+                "B": "The workshop is full.",
+                "C": "I need more information."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "unrelated_but_plausible",
+                "C": "vague_response"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "workshops",
+                "attendance",
+                "confirmation"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Australian_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 15,
+              "question_type": "wh_how",
+              "audio_script": {
+                "question": "How do you prefer to receive the documents?",
+                "A": "Via email, please.",
+                "B": "They're due next week.",
+                "C": "I will review them."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "communication",
+                "preferences",
+                "documents"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 16,
+              "question_type": "yes_no",
+              "audio_script": {
+                "question": "Have you visited the new office yet?",
+                "A": "No, I haven't had the time.",
+                "B": "The office is very modern.",
+                "C": "I heard it's nice."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "vague_response"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "office",
+                "visiting",
+                "opinions"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 17,
+              "question_type": "wh_who",
+              "audio_script": {
+                "question": "Who is responsible for the marketing campaign?",
+                "A": "It's managed by Sarah.",
+                "B": "The budget is adequate.",
+                "C": "We need more time."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "vague_response"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "marketing",
+                "responsibility",
+                "team"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_British_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 18,
+              "question_type": "statement",
+              "audio_script": {
+                "question": "The package hasn't arrived yet.",
+                "A": "I'll contact the courier.",
+                "B": "It's scheduled for delivery.",
+                "C": "The package is damaged."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "unrelated_but_plausible"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "shipping",
+                "logistics",
+                "communication"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Australian_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 19,
+              "question_type": "choice",
+              "audio_script": {
+                "question": "Do you want tea or coffee?",
+                "A": "I'll have coffee, thank you.",
+                "B": "I'm not thirsty right now.",
+                "C": "The machine is broken."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "topic_shift"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "beverages",
+                "preferences",
+                "office"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 20,
+              "question_type": "request",
+              "audio_script": {
+                "question": "Can you update the software today?",
+                "A": "I'll take care of it this afternoon.",
+                "B": "The software is new.",
+                "C": "We'll need a meeting."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "tasks",
+                "office"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 21,
+              "question_type": "wh_how",
+              "audio_script": {
+                "question": "How was the presentation received?",
+                "A": "The feedback was very positive.",
+                "B": "It started at nine.",
+                "C": "The projector wasn't working."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "wrong_question_type",
+                "C": "topic_shift"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "presentations",
+                "feedback",
+                "office"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 22,
+              "question_type": "yes_no",
+              "audio_script": {
+                "question": "Is the new software user-friendly?",
+                "A": "Yes, it's very intuitive.",
+                "B": "It's compatible with all systems.",
+                "C": "The software was installed yesterday."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "usability",
+                "software"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_British_American",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 23,
+              "question_type": "wh_what",
+              "audio_script": {
+                "question": "What time is the flight scheduled to depart?",
+                "A": "It's set for 6:30 PM.",
+                "B": "The tickets are confirmed.",
+                "C": "I'm flying next month."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "travel",
+                "scheduling",
+                "flights"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_Australian_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 24,
+              "question_type": "tag",
+              "audio_script": {
+                "question": "You're coming to the conference, aren't you?",
+                "A": "I'm registered as a speaker.",
+                "B": "The conference is in March.",
+                "C": "I need to check my schedule."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "unrelated_but_plausible",
+                "C": "vague_response"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "conferences",
+                "attendance",
+                "confirmation"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 25,
+              "question_type": "wh_why",
+              "audio_script": {
+                "question": "Why was the meeting postponed?",
+                "A": "The manager was out sick.",
+                "B": "It lasted two hours.",
+                "C": "I wasn't informed."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "vague_response"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "meetings",
+                "scheduling",
+                "office"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_British_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 26,
+              "question_type": "yes_no",
+              "audio_script": {
+                "question": "Has the contract been signed?",
+                "A": "Yes, it was signed this morning.",
+                "B": "The contract is on my desk.",
+                "C": "I'll review it later."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "vague_response"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "contracts",
+                "office",
+                "confirmation"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_Canadian_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 27,
+              "question_type": "wh_what",
+              "audio_script": {
+                "question": "What is the deadline for the project?",
+                "A": "By the end of this month.",
+                "B": "The team is working hard.",
+                "C": "I'll update the timeline."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "vague_response"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "projects",
+                "deadlines",
+                "scheduling"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_Australian_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 28,
+              "question_type": "choice",
+              "audio_script": {
+                "question": "Would you like soup or salad with your meal?",
+                "A": "I'll have the salad, please.",
+                "B": "The meal comes with bread.",
+                "C": "I'm not having a meal."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "topic_shift"
+              },
+              "difficulty": "easy",
+              "topic_tags": [
+                "dining",
+                "preferences",
+                "food"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_American_Canadian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 29,
+              "question_type": "wh_why",
+              "audio_script": {
+                "question": "Why did you choose this candidate?",
+                "A": "She has excellent qualifications.",
+                "B": "The interview was yesterday.",
+                "C": "We need to fill the position."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "topic_shift"
+              },
+              "difficulty": "hard",
+              "topic_tags": [
+                "hiring",
+                "qualifications",
+                "HR"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_British_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 30,
+              "question_type": "request",
+              "audio_script": {
+                "question": "Please send the updated document.",
+                "A": "I'll email it right away.",
+                "B": "The document is lengthy.",
+                "C": "I need to edit it first."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "topic_shift",
+                "C": "plausible_but_off"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "documents",
+                "tasks",
+                "office"
+              ],
+              "audio_direction": {
+                "question_speaker": "male",
+                "response_speakers": [
+                  "female",
+                  "male",
+                  "female"
+                ],
+                "accent": "mixed_American_British",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            },
+            {
+              "part": 2,
+              "question_number": 31,
+              "question_type": "wh_when",
+              "audio_script": {
+                "question": "When will the report be ready?",
+                "A": "By the end of the week.",
+                "B": "The report is thorough.",
+                "C": "I'm still working on it."
+              },
+              "correct_answer": "A",
+              "distractor_strategies": {
+                "B": "plausible_but_off",
+                "C": "vague_response"
+              },
+              "difficulty": "medium",
+              "topic_tags": [
+                "reports",
+                "deadlines",
+                "scheduling"
+              ],
+              "audio_direction": {
+                "question_speaker": "female",
+                "response_speakers": [
+                  "male",
+                  "female",
+                  "male"
+                ],
+                "accent": "mixed_Canadian_Australian",
+                "pace": "natural",
+                "pause_after_question": "3_seconds",
+                "pause_between_responses": "5_seconds"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feedback_bundle": {
+    "explanations_count": 31,
+    "includes_distractor_analysis": true,
+    "includes_skill_tags": true,
+    "includes_tips": true,
+    "ai_coach_ready": true
+  },
+  "metadata": {
+    "difficulty_distribution": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "topic_tags": [
+      "office",
+      "technology",
+      "daily_routine",
+      "outdoors",
+      "leisure",
+      "communication",
+      "cooking",
+      "food",
+      "kitchen",
+      "construction",
+      "safety",
+      "industrial",
+      "transportation",
+      "public",
+      "waiting",
+      "art",
+      "creative",
+      "studio",
+      "inventory",
+      "report",
+      "documents",
+      "directions",
+      "equipment",
+      "scheduling",
+      "maintenance",
+      "utilities",
+      "workshops",
+      "attendance",
+      "confirmation",
+      "preferences",
+      "clients",
+      "responsibility",
+      "team",
+      "shipping",
+      "logistics",
+      "beverages",
+      "tasks",
+      "presentations",
+      "feedback",
+      "usability",
+      "software",
+      "travel",
+      "flights",
+      "conferences",
+      "contracts",
+      "projects",
+      "deadlines",
+      "dining",
+      "food",
+      "hiring",
+      "qualifications",
+      "HR"
+    ],
+    "generation_seed": "unique-seed-for-reproducibility"
+  }
+}

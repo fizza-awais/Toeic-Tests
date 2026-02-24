@@ -1,0 +1,1255 @@
+{
+  "exam_id": "TOEIC-LR-004",
+  "exam_type": "TOEIC_LISTENING_READING",
+  "generated_at": "2023-10-25T00:00:00Z",
+  "sections": [
+    {
+      "section": "READING",
+      "time_minutes": 75,
+      "total_questions": 46,
+      "parts": [
+        {
+          "part_number": 5,
+          "part_name": "Incomplete Sentences",
+          "question_count": 30,
+          "items": [
+            {
+              "question_number": 101,
+              "category": "word_form",
+              "sentence": "The project is expected to be ------- by the end of the month.",
+              "blank_position": "before_end_of_sentence",
+              "choices": {
+                "A": "completion",
+                "B": "complete",
+                "C": "completing",
+                "D": "completed"
+              },
+              "correct_answer": "D",
+              "explanation": "The sentence requires a past participle to indicate the project will be finished.",
+              "grammar_point": "passive_voice",
+              "difficulty": "easy",
+              "topic_tags": [
+                "project_management"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (D) 'completed'. The sentence uses passive voice to indicate the project will be finished, requiring the past participle 'completed'.",
+                "distractor_analysis": {
+                  "A": "Completion is a noun and does not fit the verb requirement.",
+                  "B": "Complete is an adjective, but the sentence requires a verb form.",
+                  "C": "Completing is a present participle and does not fit the passive construction."
+                }
+              }
+            },
+            {
+              "question_number": 102,
+              "category": "vocabulary",
+              "sentence": "The manager was pleased to see a significant ------- in employee productivity.",
+              "blank_position": "before_end_of_sentence",
+              "choices": {
+                "A": "increase",
+                "B": "increased",
+                "C": "increasing",
+                "D": "increases"
+              },
+              "correct_answer": "A",
+              "explanation": "The sentence requires a noun to describe the change in productivity.",
+              "grammar_point": "noun_usage",
+              "difficulty": "medium",
+              "topic_tags": [
+                "management",
+                "productivity"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (A) 'increase'. The sentence needs a noun to describe the change in productivity.",
+                "distractor_analysis": {
+                  "B": "Increased is a verb form, not suitable here.",
+                  "C": "Increasing is a present participle, does not fit as a noun.",
+                  "D": "Increases is a plural noun or a verb, does not fit in singular noun position."
+                }
+              }
+            },
+            {
+              "question_number": 103,
+              "category": "prepositions",
+              "sentence": "Please submit the report ------- the end of the week.",
+              "blank_position": "before_end_of_sentence",
+              "choices": {
+                "A": "by",
+                "B": "on",
+                "C": "in",
+                "D": "at"
+              },
+              "correct_answer": "A",
+              "explanation": "'By' indicates the deadline up to which the report can be submitted.",
+              "grammar_point": "preposition_usage",
+              "difficulty": "easy",
+              "topic_tags": [
+                "reporting",
+                "deadlines"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (A) 'by'. It indicates the deadline up to which the report can be submitted.",
+                "distractor_analysis": {
+                  "B": "On is used for specific days, not suitable for deadlines.",
+                  "C": "In does not convey the sense of deadline appropriately.",
+                  "D": "At is used for specific times, not end of a week."
+                }
+              }
+            },
+            {
+              "question_number": 104,
+              "category": "conjunctions",
+              "sentence": "The team decided to continue the project ------- the unforeseen difficulties.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "although",
+                "B": "because",
+                "C": "despite",
+                "D": "since"
+              },
+              "correct_answer": "C",
+              "explanation": "'Despite' is used to indicate that something happened even though there were difficulties.",
+              "grammar_point": "conjunctions",
+              "difficulty": "medium",
+              "topic_tags": [
+                "project_management",
+                "challenges"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (C) 'despite'. It indicates continuation in the face of difficulties.",
+                "distractor_analysis": {
+                  "A": "Although is followed by a clause, not suitable here.",
+                  "B": "Because indicates reason, not contrast.",
+                  "D": "Since indicates time or reason, not contrast."
+                }
+              }
+            },
+            {
+              "question_number": 105,
+              "category": "subject_verb_agreement",
+              "sentence": "Neither the manager nor the employees ------- aware of the new policy.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "is",
+                "B": "are",
+                "C": "was",
+                "D": "were"
+              },
+              "correct_answer": "B",
+              "explanation": "With 'neither...nor,' the verb agrees with the closest subject, which is plural 'employees.'",
+              "grammar_point": "subject_verb_agreement",
+              "difficulty": "hard",
+              "topic_tags": [
+                "policy",
+                "awareness"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (B) 'are'. The verb agrees with the nearest noun 'employees,' which is plural.",
+                "distractor_analysis": {
+                  "A": "'Is' is singular, not matching 'employees.'",
+                  "C": "'Was' is singular and past tense, not matching 'employees.'",
+                  "D": "'Were' is past tense and does not explain the current state."
+                }
+              }
+            },
+            {
+              "question_number": 106,
+              "category": "verb_tense",
+              "sentence": "By the time the meeting started, the participants ------- the proposal thoroughly.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "review",
+                "B": "reviewed",
+                "C": "have reviewed",
+                "D": "had reviewed"
+              },
+              "correct_answer": "D",
+              "explanation": "'Had reviewed' is the past perfect tense used to indicate an action completed before another past action.",
+              "grammar_point": "past_perfect_tense",
+              "difficulty": "medium",
+              "topic_tags": [
+                "meetings",
+                "preparation"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (D) 'had reviewed'. It indicates an action completed before another past action.",
+                "distractor_analysis": {
+                  "A": "'Review' is present tense, inappropriate here.",
+                  "B": "Simple past 'reviewed' does not show sequence.",
+                  "C": "'Have reviewed' is present perfect, not used with 'by the time'."
+                }
+              }
+            },
+            {
+              "question_number": 107,
+              "category": "comparatives",
+              "sentence": "The new model is ------- than the previous one.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "efficient",
+                "B": "more efficient",
+                "C": "most efficient",
+                "D": "efficiently"
+              },
+              "correct_answer": "B",
+              "explanation": "Comparing two items requires the comparative form 'more efficient.'",
+              "grammar_point": "comparatives",
+              "difficulty": "easy",
+              "topic_tags": [
+                "product_comparison",
+                "features"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (B) 'more efficient'. Comparative form is used for comparing two items.",
+                "distractor_analysis": {
+                  "A": "'Efficient' is not comparative.",
+                  "C": "'Most efficient' is superlative, used for three or more items.",
+                  "D": "'Efficiently' is an adverb, not suitable here."
+                }
+              }
+            },
+            {
+              "question_number": 108,
+              "category": "pronouns",
+              "sentence": "Each employee must complete ------- own performance review.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "their",
+                "B": "his",
+                "C": "its",
+                "D": "his or her"
+              },
+              "correct_answer": "D",
+              "explanation": "'His or her' is used to match the singular antecedent 'employee'.",
+              "grammar_point": "pronoun_agreement",
+              "difficulty": "medium",
+              "topic_tags": [
+                "hr",
+                "reviews"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (D) 'his or her'. It matches the singular 'employee' and avoids gender bias.",
+                "distractor_analysis": {
+                  "A": "'Their' is plural, doesn't match singular 'employee'.",
+                  "B": "'His' is singular but not gender-inclusive.",
+                  "C": "'Its' is used for non-human objects, not people."
+                }
+              }
+            },
+            {
+              "question_number": 109,
+              "category": "word_choice",
+              "sentence": "The financial report will be released ------- next week.",
+              "blank_position": "before_end_of_sentence",
+              "choices": {
+                "A": "at",
+                "B": "in",
+                "C": "on",
+                "D": "by"
+              },
+              "correct_answer": "C",
+              "explanation": "'On' is used to specify days, suitable when stating 'next week' as a specific time frame.",
+              "grammar_point": "time_prepositions",
+              "difficulty": "easy",
+              "topic_tags": [
+                "finance",
+                "reporting"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (C) 'on'. It specifies the time when the report will be released.",
+                "distractor_analysis": {
+                  "A": "'At' is used for specific times, not suitable with 'next week'.",
+                  "B": "'In' doesn't specify a day.",
+                  "D": "'By' sets a deadline but doesn't specify release time."
+                }
+              }
+            },
+            {
+              "question_number": 110,
+              "category": "word_form",
+              "sentence": "For the job interview, please dress ------- to make a good impression.",
+              "blank_position": "before_end_of_sentence",
+              "choices": {
+                "A": "appropriateness",
+                "B": "appropriate",
+                "C": "appropriately",
+                "D": "appropriate",
+                "E": "appropriately"
+              },
+              "correct_answer": "C",
+              "explanation": "An adverb is needed to modify the verb 'dress'.",
+              "grammar_point": "adverb_usage",
+              "difficulty": "medium",
+              "topic_tags": [
+                "interviews",
+                "appearance"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (C) 'appropriately'. An adverb modifies the verb 'dress'.",
+                "distractor_analysis": {
+                  "A": "'Appropriateness' is a noun, doesn't fit.",
+                  "B": "'Appropriate' is an adjective, modifies nouns not verbs."
+                }
+              }
+            },
+            {
+              "question_number": 111,
+              "category": "verb_tense",
+              "sentence": "The report ------- completed before the deadline.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "is",
+                "B": "was",
+                "C": "will be",
+                "D": "has been"
+              },
+              "correct_answer": "D",
+              "explanation": "The present perfect 'has been' indicates an action completed at some indefinite time before now.",
+              "grammar_point": "present_perfect_tense",
+              "difficulty": "easy",
+              "topic_tags": [
+                "reporting",
+                "deadlines"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (D) 'has been'. It shows completion before now without specifying when.",
+                "distractor_analysis": {
+                  "A": "'Is' suggests ongoing action, not completed.",
+                  "B": "'Was' is past tense, not indicating completion before now.",
+                  "C": "'Will be' suggests future action, not past completion."
+                }
+              }
+            },
+            {
+              "question_number": 112,
+              "category": "prepositions",
+              "sentence": "We are looking forward ------- your visit next week.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "to",
+                "B": "for",
+                "C": "in",
+                "D": "at"
+              },
+              "correct_answer": "A",
+              "explanation": "The phrase 'looking forward to' requires the preposition 'to'.",
+              "grammar_point": "prepositional_phrases",
+              "difficulty": "easy",
+              "topic_tags": [
+                "meetings",
+                "visits"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (A) 'to'. The phrase 'looking forward to' always uses this preposition.",
+                "distractor_analysis": {
+                  "B": "'For' is not used in this phrase.",
+                  "C": "'In' does not fit grammatically.",
+                  "D": "'At' is used for locations, not suitable here."
+                }
+              }
+            },
+            {
+              "question_number": 113,
+              "category": "vocabulary",
+              "sentence": "The board will meet next Monday to discuss the company's strategic -------.",
+              "blank_position": "before_end_of_sentence",
+              "choices": {
+                "A": "planning",
+                "B": "plan",
+                "C": "plans",
+                "D": "planned"
+              },
+              "correct_answer": "B",
+              "explanation": "The sentence requires a noun to complete the phrase 'strategic plan'.",
+              "grammar_point": "noun_usage",
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate",
+                "strategy"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (B) 'plan'. It completes the phrase 'strategic plan' with a singular noun.",
+                "distractor_analysis": {
+                  "A": "'Planning' is a process, not a specific plan.",
+                  "C": "'Plans' is plural, context suggests singular.",
+                  "D": "'Planned' is a past participle, does not fit as noun."
+                }
+              }
+            },
+            {
+              "question_number": 114,
+              "category": "conjunctions",
+              "sentence": "You should revise the report ------- you present it to the board.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "if",
+                "B": "before",
+                "C": "so",
+                "D": "because"
+              },
+              "correct_answer": "B",
+              "explanation": "'Before' indicates the sequence of actions: revising happens prior to presenting.",
+              "grammar_point": "conjunctive_usage",
+              "difficulty": "medium",
+              "topic_tags": [
+                "reporting",
+                "presentation"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (B) 'before'. It shows sequence: revise first, then present.",
+                "distractor_analysis": {
+                  "A": "'If' suggests condition, not sequence.",
+                  "C": "'So' suggests reason, not sequence.",
+                  "D": "'Because' explains why, not when."
+                }
+              }
+            },
+            {
+              "question_number": 115,
+              "category": "vocabulary",
+              "sentence": "The new software will greatly ------- our processing speed.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "enhance",
+                "B": "enhancement",
+                "C": "enhancing",
+                "D": "enhanced"
+              },
+              "correct_answer": "A",
+              "explanation": "The blank requires a verb to show the action on processing speed.",
+              "grammar_point": "verb_usage",
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "efficiency"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (A) 'enhance'. It acts as a verb to show action.",
+                "distractor_analysis": {
+                  "B": "'Enhancement' is a noun, not suitable here.",
+                  "C": "'Enhancing' is a participle, suggests ongoing action.",
+                  "D": "'Enhanced' is past tense, doesn't fit for future action."
+                }
+              }
+            },
+            {
+              "question_number": 116,
+              "category": "word_form",
+              "sentence": "The team is working hard on the project and is expecting ------- results by the end of the quarter.",
+              "blank_position": "before_end_of_sentence",
+              "choices": {
+                "A": "favor",
+                "B": "favorable",
+                "C": "favorably",
+                "D": "favored"
+              },
+              "correct_answer": "B",
+              "explanation": "An adjective is needed to modify the noun 'results'.",
+              "grammar_point": "adjective_usage",
+              "difficulty": "easy",
+              "topic_tags": [
+                "project_management",
+                "results"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (B) 'favorable'. It modifies 'results' as an adjective.",
+                "distractor_analysis": {
+                  "A": "'Favor' is a noun, doesn't fit here.",
+                  "C": "'Favorably' is an adverb, not suitable.",
+                  "D": "'Favored' is past participle, doesn't fit context."
+                }
+              }
+            },
+            {
+              "question_number": 117,
+              "category": "verb_form",
+              "sentence": "The CEO demanded that the report ------- rewritten immediately.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "is",
+                "B": "be",
+                "C": "was",
+                "D": "were"
+              },
+              "correct_answer": "B",
+              "explanation": "After 'demanded that,' the subjunctive 'be' is used.",
+              "grammar_point": "subjunctive_mood",
+              "difficulty": "hard",
+              "topic_tags": [
+                "corporate",
+                "reporting"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (B) 'be'. The subjunctive mood follows verbs like 'demand'.",
+                "distractor_analysis": {
+                  "A": "'Is' suggests present tense, not subjunctive.",
+                  "C": "'Was' is past tense, not subjunctive.",
+                  "D": "'Were' is plural past, not suitable."
+                }
+              }
+            },
+            {
+              "question_number": 118,
+              "category": "comparatives",
+              "sentence": "This proposal is ------- than the last one.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "better",
+                "B": "more better",
+                "C": "best",
+                "D": "good"
+              },
+              "correct_answer": "A",
+              "explanation": "Correct comparative form 'better' is used for two items.",
+              "grammar_point": "comparatives",
+              "difficulty": "easy",
+              "topic_tags": [
+                "proposal",
+                "comparison"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (A) 'better'. Comparative forms are used for two items.",
+                "distractor_analysis": {
+                  "B": "'More better' is incorrect.",
+                  "C": "'Best' is superlative, not comparative.",
+                  "D": "'Good' is not comparative."
+                }
+              }
+            },
+            {
+              "question_number": 119,
+              "category": "prepositions",
+              "sentence": "The new policy will be effective ------- January 1st.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "since",
+                "B": "from",
+                "C": "on",
+                "D": "at"
+              },
+              "correct_answer": "C",
+              "explanation": "'On' is used to specify the date an action begins.",
+              "grammar_point": "prepositions_of_time",
+              "difficulty": "medium",
+              "topic_tags": [
+                "policy",
+                "implementation"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (C) 'on'. It specifies the start date.",
+                "distractor_analysis": {
+                  "A": "'Since' suggests duration, not start date.",
+                  "B": "'From' could work, but 'on' is more precise.",
+                  "D": "'At' does not specify dates."
+                }
+              }
+            },
+            {
+              "question_number": 120,
+              "category": "word_choice",
+              "sentence": "To ensure accuracy, please ------- the figures before submission.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "check",
+                "B": "checks",
+                "C": "checking",
+                "D": "checked"
+              },
+              "correct_answer": "A",
+              "explanation": "The sentence requires a base form verb following 'please'.",
+              "grammar_point": "imperative_form",
+              "difficulty": "medium",
+              "topic_tags": [
+                "accuracy",
+                "submission"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (A) 'check'. The base form of verb follows imperatives.",
+                "distractor_analysis": {
+                  "B": "'Checks' is present tense, not imperative.",
+                  "C": "'Checking' is gerund/participle, not imperative.",
+                  "D": "'Checked' is past tense, not imperative."
+                }
+              }
+            },
+            {
+              "question_number": 121,
+              "category": "vocabulary",
+              "sentence": "The new regulations will take ------- next month.",
+              "blank_position": "before_end_of_sentence",
+              "choices": {
+                "A": "affect",
+                "B": "effect",
+                "C": "effort",
+                "D": "affection"
+              },
+              "correct_answer": "B",
+              "explanation": "The correct idiom is 'take effect', which means to begin to apply.",
+              "grammar_point": "idiomatic_expressions",
+              "difficulty": "medium",
+              "topic_tags": [
+                "regulations",
+                "policy_change"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (B) 'effect'. The phrase 'take effect' means to start being used.",
+                "distractor_analysis": {
+                  "A": "'Affect' is a verb, not suitable in this noun position.",
+                  "C": "'Effort' does not fit contextually.",
+                  "D": "'Affection' is unrelated."
+                }
+              }
+            },
+            {
+              "question_number": 122,
+              "category": "conjunctions",
+              "sentence": "The meeting was cancelled ------- the CEO could not attend.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "because",
+                "B": "although",
+                "C": "so",
+                "D": "that"
+              },
+              "correct_answer": "A",
+              "explanation": "'Because' introduces a reason for the cancellation.",
+              "grammar_point": "causal_conjunctions",
+              "difficulty": "easy",
+              "topic_tags": [
+                "meetings",
+                "cancellation"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (A) 'because'. It provides the reason for cancellation.",
+                "distractor_analysis": {
+                  "B": "'Although' suggests contrast, not cause.",
+                  "C": "'So' indicates result, not cause.",
+                  "D": "'That' doesn't fit logically."
+                }
+              }
+            },
+            {
+              "question_number": 123,
+              "category": "subject_verb_agreement",
+              "sentence": "Each of the participants ------- given a certificate at the end of the seminar.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "is",
+                "B": "are",
+                "C": "were",
+                "D": "was"
+              },
+              "correct_answer": "A",
+              "explanation": "With 'each of', the verb agrees with 'each' which is singular.",
+              "grammar_point": "subject_verb_agreement",
+              "difficulty": "medium",
+              "topic_tags": [
+                "seminars",
+                "awards"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (A) 'is'. 'Each' is singular, so the verb must be singular.",
+                "distractor_analysis": {
+                  "B": "'Are' is plural, doesn't match 'each'.",
+                  "C": "'Were' is plural past, doesn't match 'each'.",
+                  "D": "'Was' is singular past, proper but present needed."
+                }
+              }
+            },
+            {
+              "question_number": 124,
+              "category": "word_form",
+              "sentence": "The new employee is very ------- and quickly adapted to the work environment.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "adapt",
+                "B": "adaptable",
+                "C": "adapting",
+                "D": "adaptation"
+              },
+              "correct_answer": "B",
+              "explanation": "An adjective is needed to describe 'employee'.",
+              "grammar_point": "adjective_usage",
+              "difficulty": "easy",
+              "topic_tags": [
+                "hr",
+                "traits"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (B) 'adaptable'. It describes the employee as flexible.",
+                "distractor_analysis": {
+                  "A": "'Adapt' is a verb, not suitable here.",
+                  "C": "'Adapting' is a participle, not suitable.",
+                  "D": "'Adaptation' is a noun, not suitable."
+                }
+              }
+            },
+            {
+              "question_number": 125,
+              "category": "pronouns",
+              "sentence": "Neither of the solutions offered ------- satisfactory.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "is",
+                "B": "are",
+                "C": "was",
+                "D": "were"
+              },
+              "correct_answer": "A",
+              "explanation": "With 'neither of', the verb agrees with 'neither' which is singular.",
+              "grammar_point": "subject_verb_agreement",
+              "difficulty": "hard",
+              "topic_tags": [
+                "solutions",
+                "satisfaction"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (A) 'is'. 'Neither' is singular, so the verb must be singular.",
+                "distractor_analysis": {
+                  "B": "'Are' is plural, doesn't match 'neither'.",
+                  "C": "'Was' is past tense, doesn't match present context.",
+                  "D": "'Were' is past tense and plural."
+                }
+              }
+            },
+            {
+              "question_number": 126,
+              "category": "conjunctions",
+              "sentence": "We have completed the project ------- we had several unexpected challenges.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "although",
+                "B": "because",
+                "C": "since",
+                "D": "so"
+              },
+              "correct_answer": "A",
+              "explanation": "'Although' indicates that the challenges did not prevent project completion.",
+              "grammar_point": "contrast_conjunctions",
+              "difficulty": "medium",
+              "topic_tags": [
+                "project_management",
+                "challenges"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (A) 'although'. It shows contrast between the outcome and challenges.",
+                "distractor_analysis": {
+                  "B": "'Because' suggests cause, not contrast.",
+                  "C": "'Since' suggests time, not contrast.",
+                  "D": "'So' suggests result, not contrast."
+                }
+              }
+            },
+            {
+              "question_number": 127,
+              "category": "verb_form",
+              "sentence": "The board of directors ------- to approve the new policy at the meeting yesterday.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "decide",
+                "B": "decides",
+                "C": "decided",
+                "D": "decision"
+              },
+              "correct_answer": "C",
+              "explanation": "Past tense 'decided' is needed for action completed yesterday.",
+              "grammar_point": "past_tense",
+              "difficulty": "medium",
+              "topic_tags": [
+                "board_meeting",
+                "policy_decision"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (C) 'decided'. It reflects the past action taken by the board.",
+                "distractor_analysis": {
+                  "A": "'Decide' is present tense, doesn't fit.",
+                  "B": "'Decides' is present tense, singular.",
+                  "D": "'Decision' is a noun, not a verb."
+                }
+              }
+            },
+            {
+              "question_number": 128,
+              "category": "pronouns",
+              "sentence": "The manager and ------- assistant will attend the conference.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "her",
+                "B": "his",
+                "C": "their",
+                "D": "its"
+              },
+              "correct_answer": "A",
+              "explanation": "The pronoun 'her' matches the singular 'manager' suggesting a female.",
+              "grammar_point": "pronoun_agreement",
+              "difficulty": "easy",
+              "topic_tags": [
+                "meetings",
+                "attendance"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (A) 'her'. It matches the singular 'manager' and suggests a female.",
+                "distractor_analysis": {
+                  "B": "'His' suggests male, doesn't match 'manager' context given.",
+                  "C": "'Their' is plural, doesn't match singular 'manager'.",
+                  "D": "'Its' is used for objects, not people."
+                }
+              }
+            },
+            {
+              "question_number": 129,
+              "category": "word_form",
+              "sentence": "With the new system in place, customer service has become more -------.",
+              "blank_position": "before_end_of_sentence",
+              "choices": {
+                "A": "efficiency",
+                "B": "efficiently",
+                "C": "efficient",
+                "D": "efficiency"
+              },
+              "correct_answer": "C",
+              "explanation": "An adjective 'efficient' is needed to describe customer service.",
+              "grammar_point": "adjective_usage",
+              "difficulty": "medium",
+              "topic_tags": [
+                "customer_service",
+                "efficiency"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (C) 'efficient'. It describes the noun 'customer service'.",
+                "distractor_analysis": {
+                  "A": "'Efficiency' is a noun, not suitable here.",
+                  "B": "'Efficiently' is an adverb, doesn't fit.",
+                  "D": "'Efficiency' is repeated, same issue as choice A."
+                }
+              }
+            },
+            {
+              "question_number": 130,
+              "category": "verb_tense",
+              "sentence": "By the time the manager arrives, the report will ------- completed.",
+              "blank_position": "in_the_middle",
+              "choices": {
+                "A": "be",
+                "B": "have been",
+                "C": "being",
+                "D": "been"
+              },
+              "correct_answer": "B",
+              "explanation": "Future perfect 'will have been' shows action completed before another future action.",
+              "grammar_point": "future_perfect_tense",
+              "difficulty": "hard",
+              "topic_tags": [
+                "project_management",
+                "timelines"
+              ],
+              "feedback": {
+                "correct_answer_explanation": "The correct choice is (B) 'have been'. It indicates the report's completion before the manager's arrival.",
+                "distractor_analysis": {
+                  "A": "'Be' is simple future, doesn't indicate prior action.",
+                  "C": "'Being' is not used with 'will'.",
+                  "D": "'Been' alone is incomplete."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "part_number": 6,
+          "part_name": "Text Completion",
+          "question_count": 16,
+          "items": [
+            {
+              "text_number": 1,
+              "text_type": "email",
+              "text_with_blanks": "To: All Staff\nFrom: HR Department\nSubject: Updated Parking Policy\n\nDear colleagues,\n\nWe are writing to inform you of changes to our parking policy that will take _______(131) on March 1st. Due to the ongoing construction of the new office wing, the number of available parking spaces will be _______(132) reduced.\n\nStarting next month, employees who wish to use the parking garage must register their vehicles through the online portal. _______(133) Please note that priority will be given to employees who carpool.\n\nWe understand this may cause some _______(134), and we appreciate your patience during the construction period.\n\nBest regards,\nHR Department",
+              "questions": [
+                {
+                  "question_number": 131,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "effect",
+                    "B": "effort",
+                    "C": "offer",
+                    "D": "affect"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "The phrase 'take effect' means to become operational. 'Take effort/offer/affect' are not standard English collocations.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (A) 'effect'. The expression 'take effect' is correct for policies starting.",
+                    "distractor_analysis": {
+                      "B": "'Effort' suggests work, not suitable here.",
+                      "C": "'Offer' doesn't fit in context.",
+                      "D": "'Affect' is a verb, not a noun."
+                    }
+                  }
+                },
+                {
+                  "question_number": 132,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "signify",
+                    "B": "significant",
+                    "C": "significantly",
+                    "D": "significance"
+                  },
+                  "correct_answer": "C",
+                  "explanation": "An adverb is needed to modify the verb 'reduced'. 'Significantly' (adverb) correctly modifies the past participle.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (C) 'significantly'. It modifies the verb 'reduced', showing degree.",
+                    "distractor_analysis": {
+                      "A": "'Signify' is a verb, not an adverb.",
+                      "B": "'Significant' is an adjective, not used to modify verbs.",
+                      "D": "'Significance' is a noun, not an adverb."
+                    }
+                  }
+                },
+                {
+                  "question_number": 133,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The construction project is expected to be completed by December.",
+                    "B": "Registration will be available starting February 15th.",
+                    "C": "Our company was founded over twenty years ago.",
+                    "D": "The parking garage has three levels."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "This sentence logically follows the statement about registering vehicles through the portal by providing the specific start date for registration. A is about construction (off-topic at this point). C is completely unrelated. D is irrelevant detail.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (B) 'Registration will be available starting February 15th.' It adds necessary information about the start date of registration, fitting the context.",
+                    "distractor_analysis": {
+                      "A": "'The construction project...' is unrelated to registration.",
+                      "C": "'Our company was founded...' is irrelevant to the policy.",
+                      "D": "'The parking garage has...' is an extra detail, not needed here."
+                    }
+                  }
+                },
+                {
+                  "question_number": 134,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "inconvenience",
+                    "B": "incidence",
+                    "C": "independence",
+                    "D": "intelligence"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Inconvenience' fits the context of apologizing for difficulty caused by parking changes. The expression 'cause some inconvenience' is a standard business phrase.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (A) 'inconvenience'. It matches the expression 'cause some inconvenience', which is commonly used in business contexts.",
+                    "distractor_analysis": {
+                      "B": "'Incidence' does not fit the context of difficulty.",
+                      "C": "'Independence' is unrelated to parking issues.",
+                      "D": "'Intelligence' is not contextually relevant."
+                    }
+                  }
+                }
+              ],
+              "topic_tags": [
+                "workplace_policy",
+                "parking",
+                "email_communication"
+              ],
+              "complete_text_with_answers": "To: All Staff\nFrom: HR Department\nSubject: Updated Parking Policy\n\nDear colleagues,\n\nWe are writing to inform you of changes to our parking policy that will take effect on March 1st. Due to the ongoing construction of the new office wing, the number of available parking spaces will be significantly reduced.\n\nStarting next month, employees who wish to use the parking garage must register their vehicles through the online portal. Registration will be available starting February 15th. Please note that priority will be given to employees who carpool.\n\nWe understand this may cause some inconvenience, and we appreciate your patience during the construction period.\n\nBest regards,\nHR Department"
+            },
+            {
+              "text_number": 2,
+              "text_type": "memo",
+              "text_with_blanks": "MEMO\nTo: All Employees\nFrom: IT Department\nSubject: Scheduled Maintenance\n\nThis is to inform you that there will be a scheduled maintenance of our internal systems on Saturday, March 10th, from 10:00 PM to 2:00 AM. During this period, all company systems will be offline. _______(135) It is important to save all work in progress and log off before this time to prevent any data loss.\n\nPlease ensure that your computers are properly shut down before leaving on Friday. _______(136) If you have any concerns or require assistance during this maintenance window, contact the IT helpdesk at ext. 1234.\n\nWe apologize for any inconvenience this may cause and thank you for your understanding and cooperation. _______(137) We strive to perform these updates during non-peak hours to minimize impact on business operations.\n\nBest regards,\nIT Department",
+              "questions": [
+                {
+                  "question_number": 135,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The maintenance is essential to ensure system security and performance.",
+                    "B": "All employees are required to attend a meeting on Friday.",
+                    "C": "The weather is expected to be stormy this weekend.",
+                    "D": "The cafeteria will offer free coffee on Monday."
+                  },
+                  "correct_answer": "A",
+                  "explanation": "Follows logically from the announcement about scheduled maintenance, emphasizing the importance of the maintenance activity.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (A) 'The maintenance is essential to ensure system security and performance.' It justifies the scheduled downtime.",
+                    "distractor_analysis": {
+                      "B": "Unrelated to IT maintenance.",
+                      "C": "Irrelevant topic.",
+                      "D": "Unrelated to IT maintenance."
+                    }
+                  }
+                },
+                {
+                  "question_number": 136,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "additional",
+                    "B": "technical",
+                    "C": "immediate",
+                    "D": "financial"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Technical' is the appropriate adjective to describe assistance needed for IT-related issues.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (B) 'technical'. It appropriately describes the type of assistance related to IT maintenance.",
+                    "distractor_analysis": {
+                      "A": "'Additional' is vague and not specific to IT.",
+                      "C": "'Immediate' suggests urgency, not the type of assistance.",
+                      "D": "'Financial' is unrelated."
+                    }
+                  }
+                },
+                {
+                  "question_number": 137,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "operations",
+                    "B": "operate",
+                    "C": "operational",
+                    "D": "operation"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "The noun 'operations' fits the context of minimizing impact on business processes.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (A) 'operations'. It is the proper noun form needed here.",
+                    "distractor_analysis": {
+                      "B": "'Operate' is a verb, not suitable.",
+                      "C": "'Operational' is an adjective, doesn't fit.",
+                      "D": "'Operation' singular doesn't match the context."
+                    }
+                  }
+                },
+                {
+                  "question_number": 138,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "cooperation",
+                    "B": "confusion",
+                    "C": "complaint",
+                    "D": "compromise"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Cooperation' fits the context of thanking employees for their understanding and collaboration during the maintenance.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (A) 'cooperation'. It matches the context of thanking for patience and teamwork.",
+                    "distractor_analysis": {
+                      "B": "'Confusion' is negative, doesn't fit thanks.",
+                      "C": "'Complaint' is negative, doesn't fit thanks.",
+                      "D": "'Compromise' doesn't fit context."
+                    }
+                  }
+                }
+              ],
+              "topic_tags": [
+                "IT",
+                "maintenance",
+                "company_operations"
+              ],
+              "complete_text_with_answers": "MEMO\nTo: All Employees\nFrom: IT Department\nSubject: Scheduled Maintenance\n\nThis is to inform you that there will be a scheduled maintenance of our internal systems on Saturday, March 10th, from 10:00 PM to 2:00 AM. During this period, all company systems will be offline. The maintenance is essential to ensure system security and performance. It is important to save all work in progress and log off before this time to prevent any data loss.\n\nPlease ensure that your computers are properly shut down before leaving on Friday. If you have any concerns or require technical assistance during this maintenance window, contact the IT helpdesk at ext. 1234.\n\nWe apologize for any inconvenience this may cause and thank you for your understanding and cooperation. We strive to perform these updates during non-peak hours to minimize impact on business operations.\n\nBest regards,\nIT Department"
+            },
+            {
+              "text_number": 3,
+              "text_type": "advertisement",
+              "text_with_blanks": "Are you looking for reliable and affordable car rental services? Look no further than Speedy Rentals! We offer a wide range of vehicles to suit your travel needs. Whether you need a compact car for city driving or a spacious SUV for a family road trip, we have you covered. _______(139)\n\nBook now and enjoy special discounts for early reservations. We also provide 24/7 roadside assistance and insurance coverage for your peace of mind. _______(140) Our convenient online booking system makes it easy to reserve your vehicle and hit the road without delay.\n\nVisit our website or call our customer service team to learn more about our offers. _______(141) At Speedy Rentals, we aim to make your rental experience as smooth and enjoyable as possible. Don't miss out on our limited-time promotions!\n\n_______(142) Rent a car with us today and explore the world at your own pace with Speedy Rentals!",
+              "questions": [
+                {
+                  "question_number": 139,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "Discover the ultimate driving experience with our luxury car options.",
+                    "B": "All cars are equipped with GPS and air conditioning.",
+                    "C": "We offer flexible rental periods to accommodate your schedule.",
+                    "D": "Our office is located downtown, near the main station."
+                  },
+                  "correct_answer": "C",
+                  "explanation": "Fits contextually as it enhances the service description related to flexible rental solutions.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (C) 'We offer flexible rental periods to accommodate your schedule.' It elaborates on the rental service offerings.",
+                    "distractor_analysis": {
+                      "A": "Focuses on luxury, not mentioned elsewhere.",
+                      "B": "Details about car features, possible fit but less relevant.",
+                      "D": "Location detail, not service related."
+                    }
+                  }
+                },
+                {
+                  "question_number": 140,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Additionally",
+                    "B": "Unfortunately",
+                    "C": "Moreover",
+                    "D": "However"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Additionally' logically connects the benefits of booking with Speedy Rentals, adding to the list.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (A) 'Additionally'. It continues the list of benefits logically.",
+                    "distractor_analysis": {
+                      "B": "'Unfortunately' introduces a negative, doesn't fit.",
+                      "C": "'Moreover' could work, but 'Additionally' fits better.",
+                      "D": "'However' introduces contrast, not suitable here."
+                    }
+                  }
+                },
+                {
+                  "question_number": 141,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Furthermore",
+                    "B": "Finally",
+                    "C": "Meanwhile",
+                    "D": "Therefore"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Furthermore' adds another point to encourage visiting the website, continuing the promotional tone.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (A) 'Furthermore'. It adds to the list of incentives in a promotional tone.",
+                    "distractor_analysis": {
+                      "B": "'Finally' suggests conclusion, doesn't fit.",
+                      "C": "'Meanwhile' indicates time, not additive.",
+                      "D": "'Therefore' indicates result, doesn't fit promotional listing."
+                    }
+                  }
+                },
+                {
+                  "question_number": 142,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "Our customer service team is eager to assist you.",
+                    "B": "Explore our wide range of rental options online.",
+                    "C": "Experience the freedom of driving with no limits.",
+                    "D": "Our vehicles are maintained to the highest standards."
+                  },
+                  "correct_answer": "C",
+                  "explanation": "Complements the call to action encouraging potential customers to rent and explore independently.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (C) 'Experience the freedom of driving with no limits.' It enhances the call to action effectively.",
+                    "distractor_analysis": {
+                      "A": "Customer service is mentioned but less impactful.",
+                      "B": "Encourages action but less emotionally compelling.",
+                      "D": "Details about maintenance, less promotional."
+                    }
+                  }
+                }
+              ],
+              "topic_tags": [
+                "advertisement",
+                "car_rental",
+                "marketing"
+              ],
+              "complete_text_with_answers": "Are you looking for reliable and affordable car rental services? Look no further than Speedy Rentals! We offer a wide range of vehicles to suit your travel needs. Whether you need a compact car for city driving or a spacious SUV for a family road trip, we have you covered. We offer flexible rental periods to accommodate your schedule.\n\nBook now and enjoy special discounts for early reservations. We also provide 24/7 roadside assistance and insurance coverage for your peace of mind. Additionally, our convenient online booking system makes it easy to reserve your vehicle and hit the road without delay.\n\nVisit our website or call our customer service team to learn more about our offers. Furthermore, at Speedy Rentals, we aim to make your rental experience as smooth and enjoyable as possible. Don't miss out on our limited-time promotions!\n\nExperience the freedom of driving with no limits. Rent a car with us today and explore the world at your own pace with Speedy Rentals!"
+            },
+            {
+              "text_number": 4,
+              "text_type": "article",
+              "text_with_blanks": "New Research Highlights Benefits of Remote Work\n\nA recent study conducted by the University of Technology has found that employees who work from home are generally more productive and report higher job satisfaction. The study surveyed over 1,000 remote workers across various industries. _______(143) Results showed that those who work remotely have greater flexibility and a better work-life balance.\n\nDespite these benefits, the study also noted some challenges associated with remote work. _______(144)\n\nAccording to Dr. Emily Carter, lead researcher, the key to successful remote work lies in clear communication and regular check-ins between team members. Technology plays a crucial role in bridging the gap between remote employees and their colleagues. _______(145)\n\nThe findings of this study are expected to influence company policies worldwide as more businesses recognize the potential advantages of remote work. _______(146)",
+              "questions": [
+                {
+                  "question_number": 143,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The data was collected over a period of six months.",
+                    "B": "Remote work has become increasingly popular over the past decade.",
+                    "C": "Many participants expressed a preference for flexible working hours.",
+                    "D": "This has significant implications for corporate strategy."
+                  },
+                  "correct_answer": "C",
+                  "explanation": "The sentence logically follows survey results, highlighting a key benefit of remote work: flexible hours.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (C) 'Many participants expressed a preference for flexible working hours.' It supplements the survey findings discussed.",
+                    "distractor_analysis": {
+                      "A": "Details about data collection, less relevant here.",
+                      "B": "Broad context, may fit but less specific.",
+                      "D": "Implications textually out of place here."
+                    }
+                  }
+                },
+                {
+                  "question_number": 144,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "convenient",
+                    "B": "ambiguous",
+                    "C": "notable",
+                    "D": "technical"
+                  },
+                  "correct_answer": "D",
+                  "explanation": "'Technical' challenges align with common issues faced in remote work settings.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (D) 'technical'. It fits the context of discussing challenges associated with remote work.",
+                    "distractor_analysis": {
+                      "A": "'Convenient' contradicts 'challenges'.",
+                      "B": "'Ambiguous' doesn't fit context.",
+                      "C": "'Notable' is vague, doesn't specify type."
+                    }
+                  }
+                },
+                {
+                  "question_number": 145,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Additionally",
+                    "B": "Unfortunately",
+                    "C": "Because",
+                    "D": "Meanwhile"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Additionally' logically adds to the discussion of technology's importance.",
+                  "difficulty": "easy",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (A) 'Additionally'. It logically connects further discussion about technology.",
+                    "distractor_analysis": {
+                      "B": "'Unfortunately' introduces negativity, doesn't fit.",
+                      "C": "'Because' suggests causality, doesn't fit.",
+                      "D": "'Meanwhile' suggests concurrent events, not logical here."
+                    }
+                  }
+                },
+                {
+                  "question_number": 146,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Although",
+                    "B": "Therefore",
+                    "C": "However",
+                    "D": "For instance"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Therefore' suggests a conclusion that companies will change policies due to study findings.",
+                  "difficulty": "medium",
+                  "feedback": {
+                    "correct_answer_explanation": "The correct choice is (B) 'Therefore'. It indicates the study findings leading to potential policy changes.",
+                    "distractor_analysis": {
+                      "A": "'Although' suggests contrast, not suitable here.",
+                      "C": "'However' introduces contrast, not conclusion.",
+                      "D": "'For instance' is more example-based, not conclusive."
+                    }
+                  }
+                }
+              ],
+              "topic_tags": [
+                "remote_work",
+                "productivity",
+                "corporate_policies"
+              ],
+              "complete_text_with_answers": "New Research Highlights Benefits of Remote Work\n\nA recent study conducted by the University of Technology has found that employees who work from home are generally more productive and report higher job satisfaction. The study surveyed over 1,000 remote workers across various industries. Many participants expressed a preference for flexible working hours. Results showed that those who work remotely have greater flexibility and a better work-life balance.\n\nDespite these benefits, the study also noted some technical challenges associated with remote work.\n\nAccording to Dr. Emily Carter, lead researcher, the key to successful remote work lies in clear communication and regular check-ins between team members. Technology plays a crucial role in bridging the gap between remote employees and their colleagues. Additionally, the findings of this study are expected to influence company policies worldwide as more businesses recognize the potential advantages of remote work. Therefore, companies are likely to adapt their practices accordingly."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "exam_id": "TOEIC-LR-006",
+  "exam_type": "TOEIC_LISTENING_READING",
+  "generated_at": "2026-02-24T00:00:00Z",
+  "sections": [
+    {
+      "section": "READING",
+      "time_minutes": 75,
+      "total_questions": 46,
+      "parts": [
+        {
+          "part_number": 5,
+          "part_name": "Incomplete Sentences",
+          "question_count": 30,
+          "items": [
+            {
+              "question_number": 101,
+              "category": "vocabulary",
+              "sentence": "The financial analyst presented a very detailed ------- to summarize the company's performance.",
+              "blank_position": "end_of_sentence",
+              "choices": {
+                "A": "report",
+                "B": "support",
+                "C": "export",
+                "D": "import"
+              },
+              "correct_answer": "A",
+              "explanation": "A report is a document that summarizes information. It's the right choice to match 'summarize the company's performance.'",
+              "difficulty": "easy",
+              "topic_tags": [
+                "finance",
+                "performance"
+              ]
+            },
+            {
+              "question_number": 102,
+              "category": "word_form",
+              "sentence": "New employees must attend the ------- session on their first day.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "orient",
+                "B": "orientation",
+                "C": "oriented",
+                "D": "orienting"
+              },
+              "correct_answer": "B",
+              "explanation": "An orientation session is a formal introduction to a new place or job, which is what's needed in this context.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "human_resources",
+                "onboarding"
+              ]
+            },
+            {
+              "question_number": 103,
+              "category": "verb_tense",
+              "sentence": "The board of directors ------- the new policy during their last meeting.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "discuss",
+                "B": "discussed",
+                "C": "discusses",
+                "D": "discussing"
+              },
+              "correct_answer": "B",
+              "explanation": "The past tense 'discussed' is needed to indicate that the action happened in the past, during the last meeting.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "corporate_management",
+                "meetings"
+              ]
+            },
+            {
+              "question_number": 104,
+              "category": "prepositions",
+              "sentence": "Please submit your application ------- Friday at the latest.",
+              "blank_position": "before_time",
+              "choices": {
+                "A": "in",
+                "B": "on",
+                "C": "by",
+                "D": "at"
+              },
+              "correct_answer": "C",
+              "explanation": "'By' is used to indicate a deadline, which is appropriate here.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "human_resources",
+                "deadlines"
+              ]
+            },
+            {
+              "question_number": 105,
+              "category": "word_form",
+              "sentence": "The marketing team ------- completed the campaign analysis before the deadline.",
+              "blank_position": "after_adverb",
+              "choices": {
+                "A": "success",
+                "B": "successful",
+                "C": "successfully",
+                "D": "succeed"
+              },
+              "correct_answer": "C",
+              "explanation": "An adverb is needed to modify the verb 'completed.' 'Successfully' is the correct form.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "marketing",
+                "business_strategy"
+              ]
+            },
+            {
+              "question_number": 106,
+              "category": "pronouns_determiners",
+              "sentence": "The CEO announced ------- decision to invest in renewable energy.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "his",
+                "B": "their",
+                "C": "its",
+                "D": "our"
+              },
+              "correct_answer": "A",
+              "explanation": "'His' is used as the pronoun for CEO, assuming the CEO is male.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate_management",
+                "announcements"
+              ]
+            },
+            {
+              "question_number": 107,
+              "category": "conjunctions_connectors",
+              "sentence": "------- the new regulations, all employees must wear safety gear.",
+              "blank_position": "beginning_of_sentence",
+              "choices": {
+                "A": "Although",
+                "B": "Despite",
+                "C": "According to",
+                "D": "Unless"
+              },
+              "correct_answer": "C",
+              "explanation": "'According to' is used to introduce information from a source, which fits here.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "safety",
+                "compliance"
+              ]
+            },
+            {
+              "question_number": 108,
+              "category": "subject_verb_agreement",
+              "sentence": "Either the manager or the employees ------- responsible for the error.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "are",
+                "B": "is",
+                "C": "be",
+                "D": "being"
+              },
+              "correct_answer": "A",
+              "explanation": "When subjects are joined by 'or', the verb agrees with the part of the subject closer to it.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate_management",
+                "responsibility"
+              ]
+            },
+            {
+              "question_number": 109,
+              "category": "comparatives_superlatives",
+              "sentence": "This quarter's sales figures are ------- than expected.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "better",
+                "B": "best",
+                "C": "good",
+                "D": "well"
+              },
+              "correct_answer": "A",
+              "explanation": "Comparative form 'better' is used to compare sales figures with expectations.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "sales",
+                "performance"
+              ]
+            },
+            {
+              "question_number": 110,
+              "category": "vocabulary",
+              "sentence": "The new software program will ------- the efficiency of our data processing.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "enhance",
+                "B": "condense",
+                "C": "pretend",
+                "D": "offend"
+              },
+              "correct_answer": "A",
+              "explanation": "'Enhance' means to improve or increase, which fits improving efficiency.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "technology",
+                "efficiency"
+              ]
+            },
+            {
+              "question_number": 111,
+              "category": "word_form",
+              "sentence": "The project team is working hard to ensure ------- completion of the new headquarters.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "time",
+                "B": "timely",
+                "C": "timeliness",
+                "D": "timer"
+              },
+              "correct_answer": "B",
+              "explanation": "An adjective is needed to modify 'completion.' 'Timely' fits this requirement.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "project_management",
+                "deadlines"
+              ]
+            },
+            {
+              "question_number": 112,
+              "category": "prepositions",
+              "sentence": "Our company is dedicated to providing excellent service ------- our customers.",
+              "blank_position": "before_object",
+              "choices": {
+                "A": "for",
+                "B": "on",
+                "C": "to",
+                "D": "by"
+              },
+              "correct_answer": "C",
+              "explanation": "'To' is the correct preposition to use with 'providing service'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "customer_service",
+                "business_principles"
+              ]
+            },
+            {
+              "question_number": 113,
+              "category": "pronouns_determiners",
+              "sentence": "Each applicant must submit ------- resume by the end of the month.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "its",
+                "B": "their",
+                "C": "his or her",
+                "D": "their own"
+              },
+              "correct_answer": "C",
+              "explanation": "'His or her' is traditionally used as a singular pronoun for 'each applicant'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "human_resources",
+                "recruitment"
+              ]
+            },
+            {
+              "question_number": 114,
+              "category": "comparatives_superlatives",
+              "sentence": "This month's figures are the ------- in the company's history.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "high",
+                "B": "higher",
+                "C": "highest",
+                "D": "highly"
+              },
+              "correct_answer": "C",
+              "explanation": "Superlative form 'highest' is used because it compares figures to the entire history.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "sales",
+                "performance"
+              ]
+            },
+            {
+              "question_number": 115,
+              "category": "vocabulary",
+              "sentence": "The contract includes a ------- that allows either party to terminate the agreement with 30 days' notice.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "clause",
+                "B": "pause",
+                "C": "cause",
+                "D": "applause"
+              },
+              "correct_answer": "A",
+              "explanation": "A 'clause' is a specific section in a legal document, which fits the context here.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "legal",
+                "contracts"
+              ]
+            },
+            {
+              "question_number": 116,
+              "category": "verb_tense",
+              "sentence": "The new procedures ------- put into place by the end of this month.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "have been",
+                "B": "will be",
+                "C": "are",
+                "D": "was"
+              },
+              "correct_answer": "B",
+              "explanation": "Future tense 'will be' is appropriate as it refers to a future action.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate_management",
+                "procedures"
+              ]
+            },
+            {
+              "question_number": 117,
+              "category": "conjunctions_connectors",
+              "sentence": "The meeting was postponed ------- several members were unavailable.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "because",
+                "B": "although",
+                "C": "unless",
+                "D": "despite"
+              },
+              "correct_answer": "A",
+              "explanation": "'Because' is the correct connector to show cause and effect.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "meetings",
+                "scheduling"
+              ]
+            },
+            {
+              "question_number": 118,
+              "category": "subject_verb_agreement",
+              "sentence": "Neither the manager nor the employees ------- aware of the changes.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "is",
+                "B": "are",
+                "C": "was",
+                "D": "were"
+              },
+              "correct_answer": "B",
+              "explanation": "'Are' is used because the verb agrees with the plural noun 'employees'.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "corporate_management",
+                "communications"
+              ]
+            },
+            {
+              "question_number": 119,
+              "category": "vocabulary",
+              "sentence": "The research team will ------- the new findings at the conference next week.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "present",
+                "B": "preserve",
+                "C": "prevent",
+                "D": "pretend"
+              },
+              "correct_answer": "A",
+              "explanation": "'Present' fits the context of showing or explaining findings.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "research",
+                "conference"
+              ]
+            },
+            {
+              "question_number": 120,
+              "category": "word_form",
+              "sentence": "We are looking for a candidate who is ------- in both written and spoken communication.",
+              "blank_position": "before_adjective",
+              "choices": {
+                "A": "proficiency",
+                "B": "proficient",
+                "C": "proficiencies",
+                "D": "proficiently"
+              },
+              "correct_answer": "B",
+              "explanation": "An adjective is needed to describe the candidate, making 'proficient' the correct choice.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "human_resources",
+                "recruitment"
+              ]
+            },
+            {
+              "question_number": 121,
+              "category": "prepositions",
+              "sentence": "Please inform us ------- any potential delays as soon as possible.",
+              "blank_position": "before_object",
+              "choices": {
+                "A": "of",
+                "B": "with",
+                "C": "to",
+                "D": "by"
+              },
+              "correct_answer": "A",
+              "explanation": "'Of' is the correct preposition to use with 'inform'.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "communications",
+                "project_management"
+              ]
+            },
+            {
+              "question_number": 122,
+              "category": "pronouns_determiners",
+              "sentence": "All employees must complete ------- training by the end of this month.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "their",
+                "B": "his",
+                "C": "its",
+                "D": "theirs"
+              },
+              "correct_answer": "A",
+              "explanation": "'Their' is used to refer to 'all employees' in a gender-neutral way.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "training",
+                "compliance"
+              ]
+            },
+            {
+              "question_number": 123,
+              "category": "subject_verb_agreement",
+              "sentence": "A number of options ------- available to improve our logistics.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "is",
+                "B": "are",
+                "C": "be",
+                "D": "being"
+              },
+              "correct_answer": "B",
+              "explanation": "'Are' is used because the subject 'a number of options' is considered plural.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "logistics",
+                "strategy"
+              ]
+            },
+            {
+              "question_number": 124,
+              "category": "comparatives_superlatives",
+              "sentence": "Our product is ------- than that of our competitors.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "good",
+                "B": "better",
+                "C": "best",
+                "D": "most good"
+              },
+              "correct_answer": "B",
+              "explanation": "'Better' is the comparative form used to compare two things.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "sales",
+                "competition"
+              ]
+            },
+            {
+              "question_number": 125,
+              "category": "vocabulary",
+              "sentence": "The workshop will enhance your ability to ------- effectively with clients.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "communicate",
+                "B": "calculate",
+                "C": "navigate",
+                "D": "fabricate"
+              },
+              "correct_answer": "A",
+              "explanation": "'Communicate' fits the context of having interactions with clients.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "training",
+                "client_relations"
+              ]
+            },
+            {
+              "question_number": 126,
+              "category": "word_form",
+              "sentence": "The ------- of the new project was unexpected but welcome.",
+              "blank_position": "beginning_of_sentence",
+              "choices": {
+                "A": "announcing",
+                "B": "announcement",
+                "C": "announce",
+                "D": "announced"
+              },
+              "correct_answer": "B",
+              "explanation": "'Announcement' is needed as a noun to fit the sentence structure.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "corporate_management",
+                "announcements"
+              ]
+            },
+            {
+              "question_number": 127,
+              "category": "verb_tense",
+              "sentence": "By the time the meeting starts, the documents ------- already been reviewed.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "have",
+                "B": "will have",
+                "C": "are",
+                "D": "were"
+              },
+              "correct_answer": "B",
+              "explanation": "The future perfect 'will have' is used to indicate an action completed before a future point.",
+              "difficulty": "hard",
+              "topic_tags": [
+                "meeting",
+                "preparation"
+              ]
+            },
+            {
+              "question_number": 128,
+              "category": "vocabulary",
+              "sentence": "The manager's decision to ------- the deadline was well received by the team.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "extend",
+                "B": "shorten",
+                "C": "attend",
+                "D": "pretend"
+              },
+              "correct_answer": "A",
+              "explanation": "'Extend' means to lengthen the time available, which is appropriate here.",
+              "difficulty": "easy",
+              "topic_tags": [
+                "project_management",
+                "deadlines"
+              ]
+            },
+            {
+              "question_number": 129,
+              "category": "conjunctions_connectors",
+              "sentence": "The report was thorough ------- concise, covering all the necessary points.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "but",
+                "B": "so",
+                "C": "nor",
+                "D": "yet"
+              },
+              "correct_answer": "A",
+              "explanation": "'But' is used to contrast the two qualities of being thorough and concise.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "reporting",
+                "writing"
+              ]
+            },
+            {
+              "question_number": 130,
+              "category": "word_form",
+              "sentence": "The ------- of the conference was a renowned author and speaker.",
+              "blank_position": "middle_of_sentence",
+              "choices": {
+                "A": "attend",
+                "B": "attendance",
+                "C": "attendant",
+                "D": "attendee"
+              },
+              "correct_answer": "D",
+              "explanation": "An 'attendee' is someone who attends an event, fitting the role described.",
+              "difficulty": "medium",
+              "topic_tags": [
+                "conference",
+                "events"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": 6,
+          "part_name": "Text Completion",
+          "question_count": 16,
+          "items": [
+            {
+              "text_number": 1,
+              "text_type": "email",
+              "text_with_blanks": "To: All Staff\nFrom: HR Department\nSubject: Updated Parking Policy\n\nDear colleagues,\n\nWe are writing to inform you of changes to our parking policy that will take _______(131) on March 1st. Due to the ongoing construction of the new office wing, the number of available parking spaces will be _______(132) reduced.\n\nStarting next month, employees who wish to use the parking garage must register their vehicles through the online portal. _______(133) Please note that priority will be given to employees who carpool.\n\nWe understand this may cause some _______(134), and we appreciate your patience during the construction period.\n\nBest regards,\nHR Department",
+              "questions": [
+                {
+                  "question_number": 131,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "effect",
+                    "B": "effort",
+                    "C": "offer",
+                    "D": "affect"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "The phrase 'take effect' means to become operational. 'Take effort/offer/affect' are not standard English collocations.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 132,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "signify",
+                    "B": "significant",
+                    "C": "significantly",
+                    "D": "significance"
+                  },
+                  "correct_answer": "C",
+                  "explanation": "An adverb is needed to modify the verb 'reduced'. 'Significantly' (adverb) correctly modifies the past participle.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 133,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The construction project is expected to be completed by December.",
+                    "B": "Registration will be available starting February 15th.",
+                    "C": "Our company was founded over twenty years ago.",
+                    "D": "The parking garage has three levels."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "This sentence logically follows the statement about registering vehicles through the portal by providing the specific start date for registration. A is about construction (off-topic at this point). C is completely unrelated. D is irrelevant detail.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 134,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "inconvenience",
+                    "B": "incidence",
+                    "C": "independence",
+                    "D": "intelligence"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Inconvenience' fits the context of apologizing for difficulty caused by parking changes. The expression 'cause some inconvenience' is a standard business phrase.",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "workplace_policy",
+                "parking",
+                "email_communication"
+              ],
+              "complete_text_with_answers": "To: All Staff\nFrom: HR Department\nSubject: Updated Parking Policy\n\nDear colleagues,\n\nWe are writing to inform you of changes to our parking policy that will take effect on March 1st. Due to the ongoing construction of the new office wing, the number of available parking spaces will be significantly reduced.\n\nStarting next month, employees who wish to use the parking garage must register their vehicles through the online portal. Registration will be available starting February 15th. Please note that priority will be given to employees who carpool.\n\nWe understand this may cause some inconvenience, and we appreciate your patience during the construction period.\n\nBest regards,\nHR Department"
+            },
+            {
+              "text_number": 2,
+              "text_type": "memo",
+              "text_with_blanks": "NOTICE\n\nTo: All Staff\nSubject: Office Renovation Schedule\n\nPlease be advised that the office renovation will begin on April 5 and is expected to continue until June 15. During this period, certain areas of the office will be inaccessible. We ask that you plan accordingly and make the necessary arrangements to _______(135) any disruption to your work.\n\nAll staff are encouraged to work remotely wherever possible to minimize the impact on productivity. _______(136) In particular, meeting rooms will be unavailable during this time, so please plan to hold meetings online.\n\nWe apologize for any inconvenience this may cause and appreciate your understanding as we work to improve our facilities.\n\nIf you have any concerns or require additional information, please contact your department manager.\n\nThank you,\nManagement",
+              "questions": [
+                {
+                  "question_number": 135,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "optimize",
+                    "B": "minimize",
+                    "C": "maximize",
+                    "D": "realize"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Minimize' is the correct word to use when you want to reduce the amount of disruption.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 136,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The renovation is part of our larger office upgrade plan.",
+                    "B": "This change will affect all departments equally.",
+                    "C": "In particular, meeting rooms will be unavailable during this time.",
+                    "D": "These changes come with challenges that we must face together."
+                  },
+                  "correct_answer": "C",
+                  "explanation": "This sentence logically follows the mention of working remotely, providing a specific detail about what will be unavailable.",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "office_management",
+                "renovation",
+                "notices"
+              ],
+              "complete_text_with_answers": "NOTICE\n\nTo: All Staff\nSubject: Office Renovation Schedule\n\nPlease be advised that the office renovation will begin on April 5 and is expected to continue until June 15. During this period, certain areas of the office will be inaccessible. We ask that you plan accordingly and make the necessary arrangements to minimize any disruption to your work.\n\nAll staff are encouraged to work remotely wherever possible to minimize the impact on productivity. In particular, meeting rooms will be unavailable during this time, so please plan to hold meetings online.\n\nWe apologize for any inconvenience this may cause and appreciate your understanding as we work to improve our facilities.\n\nIf you have any concerns or require additional information, please contact your department manager.\n\nThank you,\nManagement"
+            },
+            {
+              "text_number": 3,
+              "text_type": "advertisement",
+              "text_with_blanks": "Join us at the Annual Business Conference 2026!\n\nWe are excited to invite you to our annual event, which will be held at the Grandview Hotel on May 14th. The conference will feature keynote speakers from leading industries, workshops on the latest business trends, and networking opportunities with professionals from around the world.\n\nEarly registration is highly recommended as spaces are limited. _______(137) Register by April 1st to receive a 20% discount on the registration fee.\n\nFor more information, please visit our website or contact the event coordinator at events@businessconf2026.com.\n\nDon't miss out on this opportunity to enhance your professional skills and expand your network. _______(138)\n\nWe look forward to seeing you there!",
+              "questions": [
+                {
+                  "question_number": 137,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The hotel offers excellent accommodation rates for attendees.",
+                    "B": "This event is geared towards industry leaders and innovators.",
+                    "C": "Register by April 1st to receive a 20% discount on the registration fee.",
+                    "D": "Early registration is crucial to secure your spot."
+                  },
+                  "correct_answer": "D",
+                  "explanation": "This sentence logically follows the mention of early registration being recommended, reinforcing the urgency.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 138,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Engage",
+                    "B": "Mingle",
+                    "C": "Involve",
+                    "D": "Participate"
+                  },
+                  "correct_answer": "D",
+                  "explanation": "'Participate' is the correct term to use here, as it directly relates to attending and engaging in the conference.",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "events",
+                "networking",
+                "conferences"
+              ],
+              "complete_text_with_answers": "Join us at the Annual Business Conference 2026!\n\nWe are excited to invite you to our annual event, which will be held at the Grandview Hotel on May 14th. The conference will feature keynote speakers from leading industries, workshops on the latest business trends, and networking opportunities with professionals from around the world.\n\nEarly registration is highly recommended as spaces are limited. Early registration is crucial to secure your spot. Register by April 1st to receive a 20% discount on the registration fee.\n\nFor more information, please visit our website or contact the event coordinator at events@businessconf2026.com.\n\nDon't miss out on this opportunity to enhance your professional skills and expand your network. Participate.\n\nWe look forward to seeing you there!"
+            },
+            {
+              "text_number": 4,
+              "text_type": "article",
+              "text_with_blanks": "The Impact of Digital Marketing on Small Businesses\n\nIn the last decade, digital marketing has completely transformed the way small businesses operate. With the advent of social media platforms and online advertising tools, businesses can now reach a global audience with ease. This shift has led to increased competition, but it has also opened up new opportunities for growth and innovation.\n\nMany small business owners have embraced digital marketing strategies to enhance their brand visibility and customer engagement. _______(139) As a result, they have seen significant improvements in their sales figures and customer retention rates.\n\nTo stay competitive, it is crucial for businesses to keep up with the latest digital marketing trends and tools. One of the most important aspects of successful digital marketing is understanding your target audience and tailoring your messages to meet their needs. _______(140) Companies that invest in data analysis and consumer insights are better positioned to capitalize on emerging market opportunities.\n\nIn conclusion, digital marketing is not just a trend but a vital component of business strategy that continues to evolve.\n\nFor more insights and resources, visit our website.",
+              "questions": [
+                {
+                  "question_number": 139,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "Businesses must also be careful about online security issues.",
+                    "B": "This strategy has proven effective for many.",
+                    "C": "Digital marketing is often misunderstood by traditional marketers.",
+                    "D": "There are several platforms to consider."
+                  },
+                  "correct_answer": "B",
+                  "explanation": "The sentence 'This strategy has proven effective for many.' logically follows the mention of businesses embracing digital marketing strategies.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 140,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "capitalize",
+                    "B": "synchronize",
+                    "C": "obtain",
+                    "D": "eliminate"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Capitalize' is the correct choice, meaning to take advantage of opportunities.",
+                  "difficulty": "hard"
+                }
+              ],
+              "topic_tags": [
+                "digital_marketing",
+                "small_business",
+                "innovation"
+              ],
+              "complete_text_with_answers": "The Impact of Digital Marketing on Small Businesses\n\nIn the last decade, digital marketing has completely transformed the way small businesses operate. With the advent of social media platforms and online advertising tools, businesses can now reach a global audience with ease. This shift has led to increased competition, but it has also opened up new opportunities for growth and innovation.\n\nMany small business owners have embraced digital marketing strategies to enhance their brand visibility and customer engagement. This strategy has proven effective for many. As a result, they have seen significant improvements in their sales figures and customer retention rates.\n\nTo stay competitive, it is crucial for businesses to keep up with the latest digital marketing trends and tools. One of the most important aspects of successful digital marketing is understanding your target audience and tailoring your messages to meet their needs. Companies that invest in data analysis and consumer insights are better positioned to capitalize on emerging market opportunities.\n\nIn conclusion, digital marketing is not just a trend but a vital component of business strategy that continues to evolve.\n\nFor more insights and resources, visit our website."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feedback_bundle": {
+    "explanations_count": 46,
+    "includes_distractor_analysis": true,
+    "includes_skill_tags": true,
+    "includes_tips": true,
+    "ai_coach_ready": true
+  },
+  "metadata": {
+    "difficulty_distribution": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "topic_tags": [
+      "finance",
+      "human_resources",
+      "corporate_management",
+      "marketing",
+      "project_management",
+      "sales",
+      "legal",
+      "technology",
+      "office_management",
+      "events",
+      "digital_marketing",
+      "small_business"
+    ],
+    "generation_seed": "unique-seed-for-reproducibility"
+  }
+}

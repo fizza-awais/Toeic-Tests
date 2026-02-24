@@ -1,0 +1,1259 @@
+{
+  "exam_id": "TOEIC-LR-010",
+  "exam_type": "TOEIC_LISTENING_READING",
+  "generated_at": "2023-10-01T00:00:00Z",
+  "sections": [
+    {
+      "section": "READING",
+      "time_minutes": 75,
+      "total_questions": 46,
+      "parts": [
+        {
+          "part_number": 5,
+          "part_name": "Incomplete Sentences",
+          "question_count": 30,
+          "items": [
+            {
+              "question_number": 101,
+              "difficulty": "easy",
+              "category": "vocabulary",
+              "sentence": "The new software update will _______ enhance the system's performance and security features.",
+              "blank_position": "before_verb",
+              "choices": {
+                "A": "possibly",
+                "B": "greatly",
+                "C": "reluctantly",
+                "D": "rarely"
+              },
+              "correct_answer": "B",
+              "explanation": "The adverb 'greatly' means significantly, which fits the context of enhancing performance. 'Possibly' implies uncertainty, 'reluctantly' means unwillingly, and 'rarely' doesn't fit the context of enhancement.",
+              "topic_tags": [
+                "technology",
+                "software"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "B",
+                  "text": "'Greatly' is the correct choice because it means to a large extent or significantly, which makes sense in the context of enhancing performance."
+                },
+                "distractor_analysis": {
+                  "A": "'Possibly' implies uncertainty which does not fit the context of certain improvement.",
+                  "C": "'Reluctantly' means unwillingly, which does not fit the context.",
+                  "D": "'Rarely' means infrequently, which is not relevant to enhancement."
+                },
+                "grammar_point": "Adverbs of degree",
+                "tip": "Use adverbs of degree like 'greatly' to modify verbs when indicating extent or intensity."
+              }
+            },
+            {
+              "question_number": 102,
+              "difficulty": "medium",
+              "category": "word_form",
+              "sentence": "The board of directors has shown _______ in approving the budget proposal for next year.",
+              "blank_position": "after_verb",
+              "choices": {
+                "A": "confidence",
+                "B": "confidently",
+                "C": "confident",
+                "D": "confide"
+              },
+              "correct_answer": "A",
+              "explanation": "The noun 'confidence' fits grammatically after the verb 'shown.' 'Confidently' is an adverb, 'confident' is an adjective, and 'confide' is a verb, none of which fit the grammatical structure.",
+              "topic_tags": [
+                "corporate_management",
+                "finance"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Confidence' is the noun form needed here, fitting grammatically to convey the board's feeling towards the approval."
+                },
+                "distractor_analysis": {
+                  "B": "'Confidently' is an adverb, which does not fit after 'shown'.",
+                  "C": "'Confident' is an adjective, not suitable in this grammatical structure.",
+                  "D": "'Confide' is a verb, making it incorrect in this context."
+                },
+                "grammar_point": "Noun usage after verb",
+                "tip": "Remember that nouns often follow verbs in constructions like 'show confidence.'"
+              }
+            },
+            {
+              "question_number": 103,
+              "difficulty": "medium",
+              "category": "verb_tense",
+              "sentence": "By this time next year, the company _______ the construction of its new headquarters.",
+              "blank_position": "before_noun_phrase",
+              "choices": {
+                "A": "will complete",
+                "B": "will have completed",
+                "C": "completes",
+                "D": "completed"
+              },
+              "correct_answer": "B",
+              "explanation": "The future perfect tense 'will have completed' is used to indicate an action that will be finished before a specific future moment.",
+              "topic_tags": [
+                "real_estate",
+                "corporate_management"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "B",
+                  "text": "The future perfect tense 'will have completed' indicates that the action will be finished by a future point."
+                },
+                "distractor_analysis": {
+                  "A": "'Will complete' is future but not perfect aspect, incorrect for this context.",
+                  "C": "'Completes' is present simple, which doesn't fit a future context.",
+                  "D": "'Completed' is past tense, not suitable for future context."
+                },
+                "grammar_point": "Future perfect tense",
+                "tip": "Use the future perfect to talk about actions completed before a certain future time."
+              }
+            },
+            {
+              "question_number": 104,
+              "difficulty": "medium",
+              "category": "conjunctions",
+              "sentence": "Management has decided to renovate the offices _______ improve energy efficiency and reduce operating costs.",
+              "blank_position": "between_verbs",
+              "choices": {
+                "A": "but",
+                "B": "because",
+                "C": "to",
+                "D": "although"
+              },
+              "correct_answer": "C",
+              "explanation": "The infinitive 'to improve' indicates purpose or intent, which suits the context of why the renovation is happening.",
+              "topic_tags": [
+                "environment",
+                "corporate_management"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "C",
+                  "text": "'To improve' expresses the intention behind renovating, fitting the context of expressing purpose."
+                },
+                "distractor_analysis": {
+                  "A": "'But' suggests contrast, not purpose.",
+                  "B": "'Because' indicates reason but requires a complete clause.",
+                  "D": "'Although' suggests concession, not purpose."
+                },
+                "grammar_point": "Infinitive for purpose",
+                "tip": "Use 'to + verb' to indicate purpose or intent, such as 'to improve' indicating why something is done."
+              }
+            },
+            {
+              "question_number": 105,
+              "difficulty": "hard",
+              "category": "prepositions",
+              "sentence": "The company is committed to providing the best service possible, even _______ the increased costs.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "during",
+                "B": "despite",
+                "C": "because",
+                "D": "until"
+              },
+              "correct_answer": "B",
+              "explanation": "'Despite' is used to indicate contrast, showing that service level is maintained in face of opposing cost increases.",
+              "topic_tags": [
+                "customer_service",
+                "finance"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "B",
+                  "text": "'Despite' indicates contrast, fitting the context of maintaining service despite opposing factors like costs."
+                },
+                "distractor_analysis": {
+                  "A": "'During' suggests time, not suitable for showing contrast.",
+                  "C": "'Because' provides reason, not suitable here.",
+                  "D": "'Until' suggests time limitation, irrelevant here."
+                },
+                "grammar_point": "Prepositions indicating contrast",
+                "tip": "Use 'despite' to introduce actions done in opposition to challenges or obstacles."
+              }
+            },
+            {
+              "question_number": 106,
+              "difficulty": "easy",
+              "category": "pronouns",
+              "sentence": "Each employee must submit _______ timesheet by Friday afternoon.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "they",
+                "B": "their",
+                "C": "its",
+                "D": "his or her"
+              },
+              "correct_answer": "B",
+              "explanation": "'Their' is used as a singular pronoun to refer to 'each employee,' gender-neutral and suitable for the context.",
+              "topic_tags": [
+                "human_resources",
+                "corporate_management"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "B",
+                  "text": "'Their' is used here as a singular pronoun, which is appropriate for indefinite singular nouns like 'each employee.'"
+                },
+                "distractor_analysis": {
+                  "A": "'They' is a subject pronoun, not suitable for possession here.",
+                  "C": "'Its' typically refers to non-human singular nouns.",
+                  "D": "'His or her' is correct but less concise and more cumbersome."
+                },
+                "grammar_point": "Singular 'they'",
+                "tip": "Use 'their' as a gender-neutral singular pronoun for indefinite singular nouns."
+              }
+            },
+            {
+              "question_number": 107,
+              "difficulty": "medium",
+              "category": "subject_verb_agreement",
+              "sentence": "The number of applicants _______ increasing steadily over the past few months.",
+              "blank_position": "before_gerund",
+              "choices": {
+                "A": "is",
+                "B": "are",
+                "C": "were",
+                "D": "has been"
+              },
+              "correct_answer": "D",
+              "explanation": "'Has been' is used here for subject 'The number,' which is singular, indicating a continuous action up to the present.",
+              "topic_tags": [
+                "human_resources",
+                "corporate_management"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "D",
+                  "text": "'Has been' correctly agrees with the singular subject 'The number,' and is used for actions continuing up to the present."
+                },
+                "distractor_analysis": {
+                  "A": "'Is' does not indicate continuous action.",
+                  "B": "'Are' incorrectly suggests a plural subject.",
+                  "C": "'Were' indicates past tense, not present perfect continuous."
+                },
+                "grammar_point": "Present perfect continuous",
+                "tip": "When the subject is singular, use singular verbs. 'Has been' is singular and suits ongoing actions."
+              }
+            },
+            {
+              "question_number": 108,
+              "difficulty": "medium",
+              "category": "comparatives_superlatives",
+              "sentence": "Out of all the proposals received, this one is the _______ interesting.",
+              "blank_position": "before_adjective",
+              "choices": {
+                "A": "most",
+                "B": "more",
+                "C": "much",
+                "D": "many"
+              },
+              "correct_answer": "A",
+              "explanation": "'Most' is the correct superlative form used here to indicate the highest degree of interest among a group.",
+              "topic_tags": [
+                "corporate_management",
+                "marketing"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Most' is used to form the superlative when comparing more than two items, indicating the highest degree of a quality."
+                },
+                "distractor_analysis": {
+                  "B": "'More' is comparative, not superlative.",
+                  "C": "'Much' modifies non-comparative adjectives.",
+                  "D": "'Many' is for count nouns, not suitable here."
+                },
+                "grammar_point": "Superlative adjectives",
+                "tip": "Use 'most' for superlatives when comparing more than two items."
+              }
+            },
+            {
+              "question_number": 109,
+              "difficulty": "hard",
+              "category": "verb_form",
+              "sentence": "The consultant recommended that the company _______ its customer service strategy.",
+              "blank_position": "following_verb",
+              "choices": {
+                "A": "revise",
+                "B": "revises",
+                "C": "revised",
+                "D": "revision"
+              },
+              "correct_answer": "A",
+              "explanation": "The subjunctive mood 'revise' is required after verbs like 'recommended' where a suggestion or necessity is expressed.",
+              "topic_tags": [
+                "customer_service",
+                "corporate_management"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "The subjunctive mood 'revise' follows verbs like 'recommend' to indicate suggestions or necessity."
+                },
+                "distractor_analysis": {
+                  "B": "'Revises' is indicative mood, incorrectly following 'recommended.'",
+                  "C": "'Revised' is past tense, not suitable here.",
+                  "D": "'Revision' is a noun, not fitting the verb context."
+                },
+                "grammar_point": "Subjunctive mood",
+                "tip": "After verbs like 'suggest' or 'recommend,' use the base form of the verb (subjunctive)."
+              }
+            },
+            {
+              "question_number": 110,
+              "difficulty": "easy",
+              "category": "prepositions",
+              "sentence": "The event was postponed _______ the heavy rain forecasted for the entire weekend.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "due to",
+                "B": "because",
+                "C": "instead of",
+                "D": "although"
+              },
+              "correct_answer": "A",
+              "explanation": "'Due to' is used to indicate the cause of an action. Here, it shows why the event was postponed.",
+              "topic_tags": [
+                "events",
+                "weather"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Due to' indicates causation, fitting the context of explaining why the event was postponed."
+                },
+                "distractor_analysis": {
+                  "B": "'Because' requires a full clause, not a prepositional phrase.",
+                  "C": "'Instead of' indicates substitution, not causation.",
+                  "D": "'Although' shows contrast, not reason."
+                },
+                "grammar_point": "Prepositions of reason",
+                "tip": "Use 'due to' to introduce reasons or causes for actions or situations."
+              }
+            },
+            {
+              "question_number": 111,
+              "difficulty": "medium",
+              "category": "word_form",
+              "sentence": "The CEO's _______ in leading the company through difficult times has been widely praised.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "decide",
+                "B": "decisive",
+                "C": "decision",
+                "D": "decisiveness"
+              },
+              "correct_answer": "D",
+              "explanation": "The noun 'decisiveness' is needed to describe a quality of the CEO, fitting the context of leadership.",
+              "topic_tags": [
+                "corporate_management",
+                "leadership"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "D",
+                  "text": "'Decisiveness' is the correct noun form needed to describe the CEO's quality of being decisive."
+                },
+                "distractor_analysis": {
+                  "A": "'Decide' is a verb, not suitable here.",
+                  "B": "'Decisive' is an adjective, not a noun.",
+                  "C": "'Decision' is a noun but refers to the result of deciding, not the quality of being decisive."
+                },
+                "grammar_point": "Noun forms to describe qualities",
+                "tip": "For qualities, use nouns like 'decisiveness' to describe traits or characteristics."
+              }
+            },
+            {
+              "question_number": 112,
+              "difficulty": "hard",
+              "category": "conjunctions",
+              "sentence": "The board will approve the proposal, _______ it meets all regulatory standards.",
+              "blank_position": "before_subordinate_clause",
+              "choices": {
+                "A": "unless",
+                "B": "provided that",
+                "C": "because",
+                "D": "when"
+              },
+              "correct_answer": "B",
+              "explanation": "'Provided that' indicates a condition under which the proposal will be approved, which fits the sentence's context.",
+              "topic_tags": [
+                "finance",
+                "corporate_management"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "B",
+                  "text": "'Provided that' introduces a conditional clause, suitable for expressing conditions for approval."
+                },
+                "distractor_analysis": {
+                  "A": "'Unless' suggests an exception, affecting the logic.",
+                  "C": "'Because' gives reason, not condition.",
+                  "D": "'When' indicates time, not condition."
+                },
+                "grammar_point": "Conditional conjunctions",
+                "tip": "Use 'provided that' to express conditions under which something will occur."
+              }
+            },
+            {
+              "question_number": 113,
+              "difficulty": "medium",
+              "category": "vocabulary",
+              "sentence": "The marketing team is working on a campaign that will _______ a new product line next month.",
+              "blank_position": "before_noun_phrase",
+              "choices": {
+                "A": "initiate",
+                "B": "launch",
+                "C": "involve",
+                "D": "dedicate"
+              },
+              "correct_answer": "B",
+              "explanation": "'Launch' means to begin or introduce a new product, which fits the context of a marketing campaign.",
+              "topic_tags": [
+                "marketing",
+                "product_launch"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "B",
+                  "text": "'Launch' means to start or introduce a new product or service, fitting the context of the sentence."
+                },
+                "distractor_analysis": {
+                  "A": "'Initiate' means to begin, but 'launch' is more specific for products.",
+                  "C": "'Involve' means to include, not applicable here.",
+                  "D": "'Dedicate' means to devote time or resources, not suitable."
+                },
+                "grammar_point": "Vocabulary for product introductions",
+                "tip": "Use 'launch' for beginning or introducing new products or services in a market context."
+              }
+            },
+            {
+              "question_number": 114,
+              "difficulty": "medium",
+              "category": "pronouns",
+              "sentence": "The committee must reach _______ decision by the end of the day.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "its",
+                "B": "their",
+                "C": "his",
+                "D": "it's"
+              },
+              "correct_answer": "A",
+              "explanation": "'Its' is the correct possessive pronoun for the singular noun 'committee,' indicating possession.",
+              "topic_tags": [
+                "corporate_management",
+                "decision_making"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Its' is the singular possessive pronoun used for collective nouns like 'committee.'"
+                },
+                "distractor_analysis": {
+                  "B": "'Their' is plural, not suitable here.",
+                  "C": "'His' is singular but suggests a male, not suitable for a group.",
+                  "D": "'It's' is a contraction of 'it is,' not possessive."
+                },
+                "grammar_point": "Possessive pronouns for collective nouns",
+                "tip": "Use 'its' for singular collective nouns to show possession."
+              }
+            },
+            {
+              "question_number": 115,
+              "difficulty": "hard",
+              "category": "comparatives_superlatives",
+              "sentence": "This quarter's sales figures are the _______ they have been in over a decade.",
+              "blank_position": "before_adjective",
+              "choices": {
+                "A": "highest",
+                "B": "higher",
+                "C": "high",
+                "D": "highly"
+              },
+              "correct_answer": "A",
+              "explanation": "'Highest' is the superlative form, used to indicate the topmost level in comparison to all others.",
+              "topic_tags": [
+                "finance",
+                "sales"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Highest' is the superlative form, indicating the maximum level reached as compared to previous data."
+                },
+                "distractor_analysis": {
+                  "B": "'Higher' is comparative, not superlative.",
+                  "C": "'High' is an adjective, not comparative or superlative.",
+                  "D": "'Highly' is an adverb, unsuitable here."
+                },
+                "grammar_point": "Superlative adjectives",
+                "tip": "Use 'highest' when indicating the most extreme level or degree of a quality."
+              }
+            },
+            {
+              "question_number": 116,
+              "difficulty": "easy",
+              "category": "verb_tense",
+              "sentence": "The sales team _______ a new record for the highest monthly sales in April.",
+              "blank_position": "between_subject_object",
+              "choices": {
+                "A": "sets",
+                "B": "set",
+                "C": "setting",
+                "D": "setted"
+              },
+              "correct_answer": "B",
+              "explanation": "'Set' is the simple past tense, appropriate for indicating a completed action in the past.",
+              "topic_tags": [
+                "sales",
+                "records"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "B",
+                  "text": "'Set' is the simple past tense of the verb, indicating a completed action in the past."
+                },
+                "distractor_analysis": {
+                  "A": "'Sets' is present tense, not suitable for past actions.",
+                  "C": "'Setting' is gerund or present continuous, inappropriate here.",
+                  "D": "'Setted' is not a correct form."
+                },
+                "grammar_point": "Simple past tense",
+                "tip": "Use the simple past tense 'set' for actions completed in the past."
+              }
+            },
+            {
+              "question_number": 117,
+              "difficulty": "medium",
+              "category": "verb_form",
+              "sentence": "If the weather _______ improve, we will have to postpone the outdoor event.",
+              "blank_position": "before_verb",
+              "choices": {
+                "A": "does",
+                "B": "did",
+                "C": "do",
+                "D": "doing"
+              },
+              "correct_answer": "A",
+              "explanation": "'Does' is the correct form of the verb for present simple tense in a conditional sentence.",
+              "topic_tags": [
+                "events",
+                "weather"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Does' is the correct auxiliary for forming present simple questions or conditional sentences."
+                },
+                "distractor_analysis": {
+                  "B": "'Did' is past tense, not suitable for present or future conditionals.",
+                  "C": "'Do' does not agree with the singular 'weather.'",
+                  "D": "'Doing' is incorrect in this context."
+                },
+                "grammar_point": "Conditional verb forms",
+                "tip": "Use 'does' in conditional sentences when the subject is singular and you're referring to present or future."
+              }
+            },
+            {
+              "question_number": 118,
+              "difficulty": "hard",
+              "category": "word_form",
+              "sentence": "The manager's _______ to delegate tasks effectively has greatly benefited the team's productivity.",
+              "blank_position": "before_verb",
+              "choices": {
+                "A": "ability",
+                "B": "able",
+                "C": "ably",
+                "D": "abilitying"
+              },
+              "correct_answer": "A",
+              "explanation": "'Ability' is the correct noun form needed to describe the manager's skill.",
+              "topic_tags": [
+                "management",
+                "productivity"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Ability' is the noun form that describes a skill or quality, fitting the context."
+                },
+                "distractor_analysis": {
+                  "B": "'Able' is an adjective, not suitable here.",
+                  "C": "'Ably' is an adverb, incorrect as it modifies verbs.",
+                  "D": "'Abilitying' is not a valid word."
+                },
+                "grammar_point": "Noun forms for skills",
+                "tip": "Use 'ability' as a noun to describe someone's capacity or skill in doing something."
+              }
+            },
+            {
+              "question_number": 119,
+              "difficulty": "easy",
+              "category": "conjunctions",
+              "sentence": "You can return the product for a full refund _______ you have the original receipt.",
+              "blank_position": "before_clause",
+              "choices": {
+                "A": "if",
+                "B": "unless",
+                "C": "although",
+                "D": "despite"
+              },
+              "correct_answer": "A",
+              "explanation": "'If' introduces a conditional clause, which suits the context of a return policy based on having a receipt.",
+              "topic_tags": [
+                "retail",
+                "refunds"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'If' is used to introduce conditional clauses, appropriate for return policies regarding receipts."
+                },
+                "distractor_analysis": {
+                  "B": "'Unless' introduces a negative condition.",
+                  "C": "'Although' indicates contrast, not a condition.",
+                  "D": "'Despite' shows contrast, not suitable here."
+                },
+                "grammar_point": "Conditional conjunctions",
+                "tip": "Use 'if' to introduce conditions that must be met for something to occur."
+              }
+            },
+            {
+              "question_number": 120,
+              "difficulty": "medium",
+              "category": "vocabulary",
+              "sentence": "The new software allows users to _______ data in real-time, improving decision-making processes.",
+              "blank_position": "before_verb",
+              "choices": {
+                "A": "analyze",
+                "B": "promote",
+                "C": "distribute",
+                "D": "withstand"
+              },
+              "correct_answer": "A",
+              "explanation": "'Analyze' means to examine data methodically, fitting the context of improving decision-making.",
+              "topic_tags": [
+                "technology",
+                "decision-making"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Analyze' means to examine data in detail, which fits the context of using software for decision-making."
+                },
+                "distractor_analysis": {
+                  "B": "'Promote' means to advance or elevate, not analyze.",
+                  "C": "'Distribute' means to share or spread out, not analyze.",
+                  "D": "'Withstand' means to endure, not suitable here."
+                },
+                "grammar_point": "Vocabulary for data processing",
+                "tip": "Use 'analyze' when referring to methodical examination or interpretation of data."
+              }
+            },
+            {
+              "question_number": 121,
+              "difficulty": "medium",
+              "category": "prepositions",
+              "sentence": "The report will be finalized _______ the end of the month.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "on",
+                "B": "at",
+                "C": "by",
+                "D": "in"
+              },
+              "correct_answer": "C",
+              "explanation": "'By the end of the month' indicates the latest point when the report will be completed.",
+              "topic_tags": [
+                "corporate_management",
+                "deadlines"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "C",
+                  "text": "'By' is used to indicate a deadline or the latest point in time for something to occur."
+                },
+                "distractor_analysis": {
+                  "A": "'On' refers to specific days or dates.",
+                  "B": "'At' is used for specific points in time, not periods.",
+                  "D": "'In' is used for longer periods, not suitable here."
+                },
+                "grammar_point": "Prepositions of time",
+                "tip": "Use 'by' to indicate deadlines or the latest time for actions to be completed."
+              }
+            },
+            {
+              "question_number": 122,
+              "difficulty": "hard",
+              "category": "pronouns",
+              "sentence": "Neither of the managers could complete _______ reports on time.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "their",
+                "B": "its",
+                "C": "his",
+                "D": "her"
+              },
+              "correct_answer": "A",
+              "explanation": "'Their' is a plural possessive pronoun used for subjects like 'neither,' which collectively refers to multiple entities.",
+              "topic_tags": [
+                "corporate_management",
+                "deadlines"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Their' is the correct possessive pronoun to use with singular nouns that collectively refer to multiple people."
+                },
+                "distractor_analysis": {
+                  "B": "'Its' is singular possessive for non-human subjects.",
+                  "C": "'His' is singular masculine, incorrect here.",
+                  "D": "'Her' is singular feminine, inappropriate here."
+                },
+                "grammar_point": "Possessive pronouns for collective subjects",
+                "tip": "Use 'their' as a possessive pronoun for singular nouns that refer to a group of people or entities."
+              }
+            },
+            {
+              "question_number": 123,
+              "difficulty": "medium",
+              "category": "word_form",
+              "sentence": "Success in international markets requires a deep understanding of cultural _______.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "different",
+                "B": "differ",
+                "C": "difference",
+                "D": "differently"
+              },
+              "correct_answer": "C",
+              "explanation": "'Difference' is a noun used to describe the distinctions between cultures, fitting the context.",
+              "topic_tags": [
+                "international_business",
+                "marketing"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "C",
+                  "text": "'Difference' is a noun that describes the distinctions or variations, fitting the context of cultural understanding."
+                },
+                "distractor_analysis": {
+                  "A": "'Different' is an adjective, not suitable here.",
+                  "B": "'Differ' is a verb, not fitting in a noun context.",
+                  "D": "'Differently' is an adverb, not suitable here."
+                },
+                "grammar_point": "Noun forms",
+                "tip": "Use 'difference' when referring to distinctions or variations, especially culturally."
+              }
+            },
+            {
+              "question_number": 124,
+              "difficulty": "medium",
+              "category": "verb_tense",
+              "sentence": "By the time the seminar begins, all participants _______ their registration.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "will complete",
+                "B": "will have completed",
+                "C": "completes",
+                "D": "completed"
+              },
+              "correct_answer": "B",
+              "explanation": "'Will have completed' is future perfect tense, indicating that the action will be finished before a future point.",
+              "topic_tags": [
+                "corporate_training",
+                "events"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "B",
+                  "text": "'Will have completed' is used for actions that will be finished before a specific future time."
+                },
+                "distractor_analysis": {
+                  "A": "'Will complete' is future simple, not suitable for actions completed by a point in time.",
+                  "C": "'Completes' is present simple, not fitting for future completed actions.",
+                  "D": "'Completed' is past tense, incorrect here."
+                },
+                "grammar_point": "Future perfect tense",
+                "tip": "Use future perfect tense to describe actions that will be completed before a future event begins."
+              }
+            },
+            {
+              "question_number": 125,
+              "difficulty": "easy",
+              "category": "prepositions",
+              "sentence": "The plant manager is responsible _______ overseeing daily operations on the production floor.",
+              "blank_position": "before_verb",
+              "choices": {
+                "A": "for",
+                "B": "to",
+                "C": "by",
+                "D": "with"
+              },
+              "correct_answer": "A",
+              "explanation": "'Responsible for' is a standard collocation indicating duty or obligation.",
+              "topic_tags": [
+                "manufacturing",
+                "management"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Responsible for' is a common expression indicating a person has the duty to perform a task."
+                },
+                "distractor_analysis": {
+                  "B": "'Responsible to' is incorrect; 'responsible for' is the standard expression.",
+                  "C": "'By' suggests means or method, not duty.",
+                  "D": "'With' indicates association, not duty."
+                },
+                "grammar_point": "Prepositional phrases",
+                "tip": "Use 'responsible for' to indicate duties or obligations related to a task."
+              }
+            },
+            {
+              "question_number": 126,
+              "difficulty": "medium",
+              "category": "word_form",
+              "sentence": "The architect's new design was praised for its _______ and functionality.",
+              "blank_position": "after_adjective",
+              "choices": {
+                "A": "elegance",
+                "B": "elegant",
+                "C": "elegantly",
+                "D": "elegantness"
+              },
+              "correct_answer": "A",
+              "explanation": "'Elegance' is the correct noun form that fits the context of design features being praised.",
+              "topic_tags": [
+                "architecture",
+                "design"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Elegance' is a noun that describes the quality of being graceful and stylish, appropriate for design features."
+                },
+                "distractor_analysis": {
+                  "B": "'Elegant' is an adjective, not suitable in this context.",
+                  "C": "'Elegantly' is an adverb, not fitting here.",
+                  "D": "'Elegantness' is not a standard form."
+                },
+                "grammar_point": "Noun forms for qualities",
+                "tip": "Use nouns like 'elegance' to describe qualities of something being praised."
+              }
+            },
+            {
+              "question_number": 127,
+              "difficulty": "hard",
+              "category": "pronouns",
+              "sentence": "Any employee who wants a parking pass must submit _______ application by Friday.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "their",
+                "B": "his or her",
+                "C": "its",
+                "D": "they're"
+              },
+              "correct_answer": "B",
+              "explanation": "'His or her' is a traditional way to refer to singular antecedents like 'any employee,' although 'their' is increasingly accepted.",
+              "topic_tags": [
+                "corporate_policy",
+                "facilities"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "B",
+                  "text": "'His or her' traditionally matches singular antecedents like 'any employee,' although 'their' is a common modern alternative."
+                },
+                "distractor_analysis": {
+                  "A": "'Their' is increasingly common but traditionally avoided with singular nouns.",
+                  "C": "'Its' does not apply to people.",
+                  "D": "'They're' is a contraction of 'they are,' incorrect here."
+                },
+                "grammar_point": "Traditional pronoun agreement",
+                "tip": "Use 'his or her' for singular antecedents, or 'their' in modern usage for gender-neutrality."
+              }
+            },
+            {
+              "question_number": 128,
+              "difficulty": "medium",
+              "category": "conjunctions",
+              "sentence": "The project was completed on time _______ the team's hard work and dedication.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "because",
+                "B": "due to",
+                "C": "instead of",
+                "D": "unless"
+              },
+              "correct_answer": "B",
+              "explanation": "'Due to' indicates the reason for the project's completion, fitting the sentence's context.",
+              "topic_tags": [
+                "project_management",
+                "teamwork"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "B",
+                  "text": "'Due to' is a prepositional phrase indicating reason, suitable for explaining why something happened."
+                },
+                "distractor_analysis": {
+                  "A": "'Because' is typically followed by a clause, not a noun phrase.",
+                  "C": "'Instead of' indicates substitution, not reason.",
+                  "D": "'Unless' introduces a condition, not reason."
+                },
+                "grammar_point": "Prepositional phrases indicating reason",
+                "tip": "Use 'due to' to indicate reasons or causes, especially with nouns."
+              }
+            },
+            {
+              "question_number": 129,
+              "difficulty": "medium",
+              "category": "vocabulary",
+              "sentence": "To ensure a smooth transition, the company needs to _______ comprehensive training for all new software users.",
+              "blank_position": "before_noun",
+              "choices": {
+                "A": "provide",
+                "B": "prohibit",
+                "C": "provoke",
+                "D": "proceed"
+              },
+              "correct_answer": "A",
+              "explanation": "'Provide' means to supply or make available, which fits the context of offering training.",
+              "topic_tags": [
+                "technology",
+                "training"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Provide' means to supply or make available, especially for training or resources."
+                },
+                "distractor_analysis": {
+                  "B": "'Prohibit' means to prevent, not suitable here.",
+                  "C": "'Provoke' means to incite, inappropriate in this context.",
+                  "D": "'Proceed' means to continue or begin, not fitting here."
+                },
+                "grammar_point": "Vocabulary for offering resources",
+                "tip": "Use 'provide' when referring to making resources or services available to others."
+              }
+            },
+            {
+              "question_number": 130,
+              "difficulty": "easy",
+              "category": "verb_tense",
+              "sentence": "The deadline for applications _______ extended until next Friday.",
+              "blank_position": "after_subject",
+              "choices": {
+                "A": "has been",
+                "B": "have been",
+                "C": "are being",
+                "D": "was being"
+              },
+              "correct_answer": "A",
+              "explanation": "'Has been' is correct for indicating a past action with present relevance regarding 'the deadline,' which is singular.",
+              "topic_tags": [
+                "human_resources",
+                "deadlines"
+              ],
+              "feedback": {
+                "correct_answer_explanation": {
+                  "choice": "A",
+                  "text": "'Has been' is the correct form for a singular subject like 'the deadline' indicating past action with present relevance."
+                },
+                "distractor_analysis": {
+                  "B": "'Have been' is plural, not suitable for singular subjects.",
+                  "C": "'Are being' indicates present continuous, not fitting here.",
+                  "D": "'Was being' indicates past continuous, inappropriate in this context."
+                },
+                "grammar_point": "Present perfect tense",
+                "tip": "Use 'has been' for singular subjects referring to actions completed in the past but relevant now."
+              }
+            }
+          ]
+        },
+        {
+          "part_number": 6,
+          "part_name": "Text Completion",
+          "question_count": 16,
+          "items": [
+            {
+              "text_number": 1,
+              "text_type": "email",
+              "text_with_blanks": "To: All Employees\nFrom: IT Department\nSubject: Scheduled System Maintenance\n\nDear Team,\n\nPlease be informed that we will be conducting system maintenance this Saturday, June 3. During this time, our network services will be unavailable, _______ (131) we advise you to save your work in advance. The maintenance is expected to begin at 8:00 AM and conclude by 12:00 PM.\n\n_______(132) This is to ensure better security and improved performance of our network infrastructure. We apologize for any inconvenience this may cause and appreciate your understanding and cooperation.\n\nPlease contact the IT department at support@company.com if you have any questions or concerns.\n\nRegards,\nIT Support Team",
+              "questions": [
+                {
+                  "question_number": 131,
+                  "blank_type": "conjunctions",
+                  "choices": {
+                    "A": "so",
+                    "B": "but",
+                    "C": "although",
+                    "D": "unless"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'So' is the correct conjunction to indicate a result or recommendation based on the situation of system maintenance.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 132,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "The maintenance window was carefully selected to minimize disruption.",
+                    "B": "We have recently upgraded our software systems.",
+                    "C": "The IT department will host a training session next month.",
+                    "D": "Your feedback on this process is highly valued."
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'The maintenance window was carefully selected to minimize disruption.' logically follows the information about the maintenance schedule and fits the context of apologizing for inconvenience.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 133,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "impress",
+                    "B": "emphasize",
+                    "C": "ensure",
+                    "D": "enforce"
+                  },
+                  "correct_answer": "C",
+                  "explanation": "'Ensure' is the correct verb, indicating making certain that security and performance are improved.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 134,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "inconvenience",
+                    "B": "incident",
+                    "C": "interest",
+                    "D": "involvement"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Inconvenience' fits the context of acknowledging potential trouble or annoyance caused by the maintenance.",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "technology",
+                "system_maintenance"
+              ],
+              "complete_text_with_answers": "To: All Employees\nFrom: IT Department\nSubject: Scheduled System Maintenance\n\nDear Team,\n\nPlease be informed that we will be conducting system maintenance this Saturday, June 3. During this time, our network services will be unavailable, so we advise you to save your work in advance. The maintenance is expected to begin at 8:00 AM and conclude by 12:00 PM.\n\nThe maintenance window was carefully selected to minimize disruption. This is to ensure better security and improved performance of our network infrastructure. We apologize for any inconvenience this may cause and appreciate your understanding and cooperation.\n\nPlease contact the IT department at support@company.com if you have any questions or concerns.\n\nRegards,\nIT Support Team"
+            },
+            {
+              "text_number": 2,
+              "text_type": "memo",
+              "text_with_blanks": "MEMO\nTo: All Staff\nFrom: Facilities Management\nDate: July 10\nSubject: Office Renovation Schedule\n\nAs part of our ongoing efforts to improve our workplace environment, the office will undergo renovations starting August 1. _______ (135), we anticipate that the project will be completed by the end of September. The renovation will include new carpeting, upgraded lighting, and a reorganization of workspace layouts.\n\nPlease be advised that certain areas will be restricted during renovation hours, which are 8 AM to 6 PM daily.\n\n_______(136) Your patience and cooperation are appreciated as we work to create a more efficient and pleasant workplace for everyone. We apologize for any inconvenience and will do our best to minimize disruption.\n\nThank you,\nFacilities Management",
+              "questions": [
+                {
+                  "question_number": 135,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Therefore",
+                    "B": "Additionally",
+                    "C": "However",
+                    "D": "Meanwhile"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Additionally' is correct to indicate that more information is being provided about the renovation timeline.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 136,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "Staff will be informed of any changes to the renovation timeline.",
+                    "B": "The decision to renovate was made after evaluating several proposals.",
+                    "C": "We have a dedicated team to handle all renovation inquiries.",
+                    "D": "Employees will be relocated to temporary offices as needed."
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Staff will be informed of any changes to the renovation timeline.' fits logically as it assures staff of continued communication about the process.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 137,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "restricted",
+                    "B": "extended",
+                    "C": "permitted",
+                    "D": "expanded"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Restricted' is appropriate to indicate limited access during renovation hours.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 138,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "environment",
+                    "B": "surface",
+                    "C": "facility",
+                    "D": "infrastructure"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Environment' reflects the context of improving the office atmosphere and work conditions.",
+                  "difficulty": "easy"
+                }
+              ],
+              "topic_tags": [
+                "facilities_management",
+                "office_renovation"
+              ],
+              "complete_text_with_answers": "MEMO\nTo: All Staff\nFrom: Facilities Management\nDate: July 10\nSubject: Office Renovation Schedule\n\nAs part of our ongoing efforts to improve our workplace environment, the office will undergo renovations starting August 1. Additionally, we anticipate that the project will be completed by the end of September. The renovation will include new carpeting, upgraded lighting, and a reorganization of workspace layouts.\n\nPlease be advised that certain areas will be restricted during renovation hours, which are 8 AM to 6 PM daily.\n\nStaff will be informed of any changes to the renovation timeline. Your patience and cooperation are appreciated as we work to create a more efficient and pleasant workplace for everyone. We apologize for any inconvenience and will do our best to minimize disruption.\n\nThank you,\nFacilities Management"
+            },
+            {
+              "text_number": 3,
+              "text_type": "advertisement",
+              "text_with_blanks": "Join Us for the Annual Tech Expo!\n\nDate: November 15\nLocation: Grand Convention Center, Hall A\n\nDon't miss this opportunity to explore the latest advancements in technology. This year's Tech Expo promises to be the largest yet, featuring over 100 exhibitors from around the world. _______ (139) seminars and workshops will be held throughout the day by industry leaders.\n\nEarly registration is recommended as spots fill up quickly. _______ (140) Attendees will have the chance to network with professionals and gain insights into emerging trends.\n\nRegister now at www.techexpo2023.com and use promo code TECH2023 for a 10% discount.\n\n_______(141) We look forward to welcoming you to this exciting event.\n\nSponsored by Tech Innovators Inc.",
+              "questions": [
+                {
+                  "question_number": 139,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Exciting",
+                    "B": "Numerous",
+                    "C": "Limited",
+                    "D": "Occasional"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Numerous' is correct for indicating a large number of seminars and workshops, fitting the context of a large expo.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 140,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "Be sure to check our website for the full schedule of events.",
+                    "B": "Our keynote speaker this year is a renowned tech visionary.",
+                    "C": "The previous expo was a great success.",
+                    "D": "We have partnered with local hotels for special rates."
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Be sure to check our website for the full schedule of events.' logically follows the mention of early registration and fits the context of providing more event details.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 141,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "Therefore",
+                    "B": "Furthermore",
+                    "C": "Finally",
+                    "D": "However"
+                  },
+                  "correct_answer": "C",
+                  "explanation": "'Finally' is used to indicate the concluding part of the advertisement, leading into the closing line.",
+                  "difficulty": "easy"
+                },
+                {
+                  "question_number": 142,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "insights",
+                    "B": "invoices",
+                    "C": "items",
+                    "D": "invitations"
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Insights' fits the context of gaining knowledge or understanding of trends at the expo.",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "technology",
+                "events"
+              ],
+              "complete_text_with_answers": "Join Us for the Annual Tech Expo!\n\nDate: November 15\nLocation: Grand Convention Center, Hall A\n\nDon't miss this opportunity to explore the latest advancements in technology. This year's Tech Expo promises to be the largest yet, featuring over 100 exhibitors from around the world. Numerous seminars and workshops will be held throughout the day by industry leaders.\n\nEarly registration is recommended as spots fill up quickly. Be sure to check our website for the full schedule of events. Attendees will have the chance to network with professionals and gain insights into emerging trends.\n\nRegister now at www.techexpo2023.com and use promo code TECH2023 for a 10% discount.\n\nFinally, we look forward to welcoming you to this exciting event.\n\nSponsored by Tech Innovators Inc."
+            },
+            {
+              "text_number": 4,
+              "text_type": "report",
+              "text_with_blanks": "Quarterly Financial Summary\n\nThe second quarter has shown positive growth across all sectors. The company's revenue _______ (143) by 12% compared to the previous quarter. This increase _______ (144) mainly due to the successful launch of our new product line.\n\nIn addition, cost-saving measures implemented in the first quarter have continued to yield results, _______ (145) overall profitability.\n\n_______(146) We expect this positive trend to continue into the third quarter, supported by our strategic initiatives and market expansion.\n\nPrepared by: Financial Analyst Team",
+              "questions": [
+                {
+                  "question_number": 143,
+                  "blank_type": "grammar_word_form",
+                  "choices": {
+                    "A": "increase",
+                    "B": "increased",
+                    "C": "increases",
+                    "D": "increasing"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Increased' is the correct past tense verb form, indicating a completed action.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 144,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "is",
+                    "B": "was",
+                    "C": "were",
+                    "D": "are"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Was' is correct for the past tense context provided by the rest of the report.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 145,
+                  "blank_type": "vocabulary",
+                  "choices": {
+                    "A": "improves",
+                    "B": "improving",
+                    "C": "improved",
+                    "D": "improvement"
+                  },
+                  "correct_answer": "B",
+                  "explanation": "'Improving' is correct as a gerund, indicating an ongoing result of actions taken.",
+                  "difficulty": "medium"
+                },
+                {
+                  "question_number": 146,
+                  "blank_type": "sentence_insertion",
+                  "choices": {
+                    "A": "Our market analysis supports these findings.",
+                    "B": "The third-quarter forecast will be released next month.",
+                    "C": "This achievement has strengthened our market position.",
+                    "D": "Employee satisfaction is at an all-time high."
+                  },
+                  "correct_answer": "A",
+                  "explanation": "'Our market analysis supports these findings.' logically follows the projection of continued positive trends.",
+                  "difficulty": "medium"
+                }
+              ],
+              "topic_tags": [
+                "finance",
+                "corporate_management"
+              ],
+              "complete_text_with_answers": "Quarterly Financial Summary\n\nThe second quarter has shown positive growth across all sectors. The company's revenue increased by 12% compared to the previous quarter. This increase was mainly due to the successful launch of our new product line.\n\nIn addition, cost-saving measures implemented in the first quarter have continued to yield results, improving overall profitability.\n\nOur market analysis supports these findings. We expect this positive trend to continue into the third quarter, supported by our strategic initiatives and market expansion.\n\nPrepared by: Financial Analyst Team"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "difficulty_distribution": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "topic_tags": [
+      "technology",
+      "corporate_management",
+      "finance",
+      "events",
+      "facilities_management"
+    ],
+    "generation_seed": "unique-seed-for-reproducibility"
+  }
+}

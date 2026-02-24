@@ -1,0 +1,386 @@
+{
+  "exam_id": "TOEIC-LR-007",
+  "part": 7,
+  "questions": [
+    {
+      "passage_set_number": 1,
+      "passage_type": "single",
+      "text_type": "email",
+      "passage": "From: Michael Anderson <m.anderson@techinnovations.com>\nTo: Team\nSubject: Project Timeline Update\nDate: March 1\n\nDear Team,\n\nI wanted to inform you of the updated timeline for our current project. Due to unforeseen delays, the completion deadline has been extended by two weeks. The new deadline is now set for March 30. Please adjust your schedules accordingly and ensure that all tasks are completed by this date. If you have any concerns or require additional resources, feel free to reach out.\n\nBest regards,\nMichael Anderson\nProject Manager",
+      "questions": [
+        {
+          "question_number": 147,
+          "question_text": "What is the purpose of the email?",
+          "question_type": "main_purpose",
+          "choices": {
+            "A": "To announce a new project",
+            "B": "To cancel a scheduled meeting",
+            "C": "To update the project timeline",
+            "D": "To request feedback on a report"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The email's purpose is to inform the team about the updated project timeline. The key sentence is 'Due to unforeseen delays, the completion deadline has been extended by two weeks.'"
+            },
+            "distractor_analysis": {
+              "A": {
+                "text": "'To announce a new project.' — The email discusses an existing project, not a new one.",
+                "trap_type": "unrelated_topic"
+              },
+              "B": {
+                "text": "'To cancel a scheduled meeting.' — There is no mention of any meeting cancellation.",
+                "trap_type": "irrelevant_action"
+              },
+              "D": {
+                "text": "'To request feedback on a report.' — Feedback is not requested in the email.",
+                "trap_type": "irrelevant_action"
+              }
+            },
+            "skill_tested": "Main purpose identification in written communication",
+            "tip": "Look for sentences that describe changes or updates in informational emails."
+          }
+        },
+        {
+          "question_number": 148,
+          "question_text": "What is the new project completion date?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 15",
+            "B": "March 30",
+            "C": "March 1",
+            "D": "April 15"
+          },
+          "correct_answer": "B",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The new project completion date is March 30, as stated: 'The new deadline is now set for March 30.'"
+            },
+            "distractor_analysis": {
+              "A": {
+                "text": "'March 15.' — This date is not mentioned in the email.",
+                "trap_type": "random_date"
+              },
+              "C": {
+                "text": "'March 1.' — This is the email's date, not the completion date.",
+                "trap_type": "misreading"
+              },
+              "D": {
+                "text": "'April 15.' — This date is not mentioned in the email.",
+                "trap_type": "random_date"
+              }
+            },
+            "skill_tested": "Detail retrieval from written text",
+            "tip": "Dates in emails are often crucial; double-check them for accuracy."
+          }
+        }
+      ],
+      "topic_tags": [
+        "corporate_management",
+        "project_management"
+      ]
+    },
+    {
+      "passage_set_number": 2,
+      "passage_type": "single",
+      "text_type": "advertisement",
+      "passage": "Join us at the Annual Tech Expo on April 10-12 at the Downtown Convention Center. Discover the latest in technology innovation, meet industry leaders, and gain insights into upcoming trends. Register now and take advantage of early bird discounts until March 25. Whether you're a tech enthusiast or a professional, the Tech Expo is the place to be.",
+      "questions": [
+        {
+          "question_number": 149,
+          "question_text": "When is the Annual Tech Expo scheduled to take place?",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 10-12",
+            "B": "March 25",
+            "C": "April 10-12",
+            "D": "April 25-27"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The Tech Expo is scheduled for April 10-12, as clearly stated at the beginning of the advertisement."
+            },
+            "distractor_analysis": {
+              "A": {
+                "text": "'March 10-12.' — This date is not mentioned in the advertisement.",
+                "trap_type": "random_date"
+              },
+              "B": {
+                "text": "'March 25.' — This is the early bird discount deadline, not the event date.",
+                "trap_type": "date_confusion"
+              },
+              "D": {
+                "text": "'April 25-27.' — This date is not mentioned in the advertisement.",
+                "trap_type": "random_date"
+              }
+            },
+            "skill_tested": "Date identification in event announcements",
+            "tip": "Check the beginning of an announcement for scheduled dates."
+          }
+        }
+      ],
+      "topic_tags": [
+        "marketing",
+        "events"
+      ]
+    },
+    {
+      "passage_set_number": 3,
+      "passage_type": "double",
+      "passages": [
+        {
+          "text_type": "job_advertisement",
+          "text": "Position: Marketing Specialist\nLocation: New York Office\nResponsibilities: Develop marketing strategies, manage social media channels, and analyze market trends. Required: Bachelor's degree in Marketing or related field, 3+ years of experience, proficiency in SEO.\nBenefits: Health insurance, 401(k), flexible hours."
+        },
+        {
+          "text_type": "cover_letter",
+          "text": "Dear Hiring Manager,\n\nI am writing to express my interest in the Marketing Specialist position advertised on your website. With over four years of experience in digital marketing and a proven track record of successful campaigns, I am confident in my ability to contribute to your team. My expertise in SEO and social media management aligns well with the job requirements. I look forward to the opportunity to discuss how I can contribute to your marketing department.\n\nSincerely,\nJessica Lee"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 150,
+          "question_text": "What is one of the responsibilities of the Marketing Specialist position?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Oversee product development",
+            "B": "Develop marketing strategies",
+            "C": "Manage financial reports",
+            "D": "Lead IT support teams"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The responsibility includes 'Develop marketing strategies,' as listed in the job advertisement."
+            },
+            "distractor_analysis": {
+              "A": {
+                "text": "'Oversee product development.' — This responsibility is not mentioned in the job advertisement.",
+                "trap_type": "unrelated_task"
+              },
+              "C": {
+                "text": "'Manage financial reports.' — This is not relevant to the Marketing Specialist role.",
+                "trap_type": "unrelated_task"
+              },
+              "D": {
+                "text": "'Lead IT support teams.' — This is not a marketing responsibility.",
+                "trap_type": "unrelated_task"
+              }
+            },
+            "skill_tested": "Job responsibility identification in job descriptions",
+            "tip": "Focus on verbs that describe key duties in job ads."
+          }
+        },
+        {
+          "question_number": 151,
+          "question_text": "What qualification does Jessica Lee mention in her cover letter?",
+          "source": "text_2_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "A degree in computer science",
+            "B": "Four years of experience",
+            "C": "Experience in financial analysis",
+            "D": "A role in project management"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "Jessica Lee mentions 'With over four years of experience in digital marketing,' highlighting her experience."
+            },
+            "distractor_analysis": {
+              "A": {
+                "text": "'A degree in computer science.' — This is not mentioned in her cover letter.",
+                "trap_type": "unmentioned_qualification"
+              },
+              "C": {
+                "text": "'Experience in financial analysis.' — This is not relevant to her stated experience.",
+                "trap_type": "unrelated_experience"
+              },
+              "D": {
+                "text": "'A role in project management.' — This is not discussed in her cover letter.",
+                "trap_type": "unrelated_experience"
+              }
+            },
+            "skill_tested": "Qualification identification in cover letters",
+            "tip": "Look for specific phrases that highlight key experiences."
+          }
+        },
+        {
+          "question_number": 152,
+          "question_text": "What benefit is offered to the Marketing Specialist?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Stock options",
+            "B": "Company car",
+            "C": "Health insurance",
+            "D": "Gym membership"
+          },
+          "correct_answer": "C",
+          "difficulty": "easy",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The job advertisement lists 'Health insurance' as one of the benefits."
+            },
+            "distractor_analysis": {
+              "A": {
+                "text": "'Stock options.' — This benefit is not mentioned in the job advertisement.",
+                "trap_type": "unmentioned_benefit"
+              },
+              "B": {
+                "text": "'Company car.' — This is not listed as a benefit.",
+                "trap_type": "unmentioned_benefit"
+              },
+              "D": {
+                "text": "'Gym membership.' — This benefit is not provided according to the ad.",
+                "trap_type": "unmentioned_benefit"
+              }
+            },
+            "skill_tested": "Benefit identification in job advertisements",
+            "tip": "Benefits are often listed at the end of job ads; check there first."
+          }
+        }
+      ],
+      "topic_tags": [
+        "human_resources",
+        "job_applications"
+      ]
+    },
+    {
+      "passage_set_number": 4,
+      "passage_type": "triple",
+      "passages": [
+        {
+          "text_type": "email",
+          "text": "From: Lisa Tran <l.tran@greenenergy.com>\nTo: Supply Chain Team\nSubject: Meeting Follow-Up\n\nDear Team,\n\nFollowing our meeting on March 5, please find attached the minutes and the revised checklist for the upcoming project. All team members need to review the checklist and provide feedback by March 12. Let's ensure we stay on track for our April launch.\n\nBest,\nLisa"
+        },
+        {
+          "text_type": "meeting_minutes",
+          "text": "Meeting Date: March 5\nAttendees: Lisa Tran, Supply Chain Team\nAgenda: Project Timeline, Responsibilities, Resource Allocation\nKey Points:\n- Discussed project timeline adjustments\n- Revised checklist drafted\n- Resource needs identified"
+        },
+        {
+          "text_type": "checklist",
+          "text": "Project Launch Preparation Checklist:\n1. Confirm supplier agreements\n2. Finalize resource allocation\n3. Conduct system tests\n4. Schedule team training"
+        }
+      ],
+      "questions": [
+        {
+          "question_number": 153,
+          "question_text": "What is the deadline for team members to provide feedback on the checklist?",
+          "source": "text_1_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "March 5",
+            "B": "March 12",
+            "C": "March 15",
+            "D": "April 1"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The deadline is March 12, mentioned in the email: 'All team members need to review the checklist and provide feedback by March 12.'"
+            },
+            "distractor_analysis": {
+              "A": {
+                "text": "'March 5.' — This is the meeting date, not the feedback deadline.",
+                "trap_type": "date_confusion"
+              },
+              "C": {
+                "text": "'March 15.' — This date is not mentioned as a deadline.",
+                "trap_type": "random_date"
+              },
+              "D": {
+                "text": "'April 1.' — This is after the feedback deadline.",
+                "trap_type": "random_date"
+              }
+            },
+            "skill_tested": "Deadline identification in business emails",
+            "tip": "Deadlines are often clearly stated in the middle or end of emails."
+          }
+        },
+        {
+          "question_number": 154,
+          "question_text": "What was NOT a topic in the meeting?",
+          "source": "text_2_only",
+          "question_type": "NOT/EXCEPT",
+          "choices": {
+            "A": "Project Timeline",
+            "B": "Resource Allocation",
+            "C": "Supplier Agreements",
+            "D": "Checklist Revision"
+          },
+          "correct_answer": "C",
+          "difficulty": "hard",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "The meeting did not discuss 'Supplier Agreements,' as it is not listed in the meeting minutes."
+            },
+            "distractor_analysis": {
+              "A": {
+                "text": "'Project Timeline.' — This was discussed as per the meeting agenda.",
+                "trap_type": "mentioned_topic"
+              },
+              "B": {
+                "text": "'Resource Allocation.' — This was a key point at the meeting.",
+                "trap_type": "mentioned_topic"
+              },
+              "D": {
+                "text": "'Checklist Revision.' — The checklist was revised according to the minutes.",
+                "trap_type": "mentioned_topic"
+              }
+            },
+            "skill_tested": "Meeting content identification from meeting minutes",
+            "tip": "Focus on listed agenda topics to identify what was discussed."
+          }
+        },
+        {
+          "question_number": 155,
+          "question_text": "What task is included in the Project Launch Preparation Checklist?",
+          "source": "text_3_only",
+          "question_type": "specific_detail",
+          "choices": {
+            "A": "Hire new staff",
+            "B": "Schedule team training",
+            "C": "Approve budget increases",
+            "D": "Design marketing materials"
+          },
+          "correct_answer": "B",
+          "difficulty": "medium",
+          "feedback": {
+            "correct_answer_explanation": {
+              "text": "'Schedule team training' is point 4 on the checklist."
+            },
+            "distractor_analysis": {
+              "A": {
+                "text": "'Hire new staff.' — This task is not part of the checklist.",
+                "trap_type": "unrelated_task"
+              },
+              "C": {
+                "text": "'Approve budget increases.' — This is not mentioned in the checklist.",
+                "trap_type": "unrelated_task"
+              },
+              "D": {
+                "text": "'Design marketing materials.' — This is not included in the checklist.",
+                "trap_type": "unrelated_task"
+              }
+            },
+            "skill_tested": "Task identification in preparatory checklists",
+            "tip": "Checklists are often concise; look for action verbs."
+          }
+        }
+      ],
+      "topic_tags": [
+        "project_management",
+        "supply_chain"
+      ]
+    }
+  ]
+}
